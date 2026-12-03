@@ -1,0 +1,10 @@
+# Decisions
+
+Accepted decisions for the command system. An item points at its ADR when one exists.
+
+- **Replacing actions with commands.** The command system fully replaces actions. A command returns a result and can return data, declares an input schema, and there is one implementation instead of the two action implementations. See [ADR-00101: Commands: Replacing actions with commands](../../../muse_framework/docs/adr/00101-Commands-Replacing-actions-with-commands.md).
+- **Command-First Architecture.** Only a command has a declaration (name, description, icon) and state. A query with parameters does not. See [ADR-00104: Commands: Command-First Architecture](../../../muse_framework/docs/adr/00104-Commands-Command-first.md).
+- **Mnemonics in command titles.** The `&` mnemonic and the `…` marker are part of the command title. Where they are not needed, the title is read through `MnemonicString`, which can omit them. See [ADR-00106: Commands: Mnemonics in command titles](../../../muse_framework/docs/adr/00106-Commands-Mnemonics-in-command-titles.md).
+- **Availability.** A command can be available to different areas, such as UI, shortcuts, extensions, and MCP. Command info carries an `Availability` flag, and a command stays disabled until that flag is set explicitly. See [ADR-00107: Commands: Availability](../../../muse_framework/docs/adr/00107-Commands-Availability.md).
+- **Typed commands.** A command is a typed structure. Its URI, meta-information, and parameters are declared in one place, and the same structure is used to build the registry and to send and receive the command. Serialization and deserialization are automatic. See [ADR-00109: Typed commands](../../../muse_framework/docs/adr/00109-Commands-Typed-commands.md).
+- **Command aliases for the UI.** The UI uses alias commands. An alias is usually a command with no parameters that redirects to another command with fixed parameters, so the menu or toolbar item is its own command. See [ADR-00111: Commands: Aliases](../../../muse_framework/docs/adr/00111-Commands-Aliases.md).
