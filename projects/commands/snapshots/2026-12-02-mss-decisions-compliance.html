@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snapshot: command decisions compliance, 2 December 2026</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4ddd2;
+      --paper: #faf7f2;
+      --card: #fff;
+      --partial: #8a5a12;
+      --partial-bg: #f8efd8;
+      --met: #1f6b45;
+      --met-bg: #e5f4eb;
+      --accent: #3f4f3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    }
+    main {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.25rem;
+    }
+    .kicker {
+      margin: 0 0 0.4rem;
+      color: var(--accent);
+      font: 0.75rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    h2 {
+      margin: 2.25rem 0 0.6rem;
+      font-size: 1.35rem;
+      line-height: 1.25;
+    }
+    h3 {
+      margin: 1.25rem 0 0.35rem;
+      font-size: 1.05rem;
+    }
+    p, li { orphans: 3; widows: 3; }
+    a { color: #1e4d36; }
+    code, .path {
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.86em;
+    }
+    .lead { font-size: 1.08rem; }
+    .meta {
+      margin: 0.8rem 0 0;
+      color: var(--muted);
+      font: 0.92rem/1.45 ui-sans-serif, system-ui, sans-serif;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      font: 0.92rem/1.4 ui-sans-serif, system-ui, sans-serif;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .verdict {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 0.1rem 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 650;
+      white-space: nowrap;
+    }
+    .partial { color: var(--partial); background: var(--partial-bg); }
+    .met { color: var(--met); background: var(--met-bg); }
+    .note {
+      margin: 1rem 0;
+      padding: 0.75rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #fff;
+      font: 0.92rem/1.45 ui-sans-serif, system-ui, sans-serif;
+    }
+    ul { padding-left: 1.2rem; }
+    li + li { margin-top: 0.3rem; }
+    footer {
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font: 0.85rem/1.45 ui-sans-serif, system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Snapshot · 2 December 2026</p>
+    <h1>How the code matches the command decisions</h1>
+    <p class="lead">The command system can already express every accepted decision. MuseScore Studio is part-way through adopting it. Notation is the furthest along. The old actions stack is still loaded beside commands, and outside notation most commands are still declared the untyped way.</p>
+    <p class="meta">Compared with <a href="../refs/decisions.md">refs/decisions.md</a>. Counts exclude test directories. This is a static reading of declarations and call sites, not a runtime pass.</p>
+  </header>
+
+  <section>
+    <h2>Scope</h2>
+    <p>The product under review is MuseScore Studio plus the framework it actually builds.</p>
+    <ul>
+      <li><strong>MSS</strong> <code>c768ccf29e</code> — 2 December 2026, “improved notation commands”. Application code is <span class="path">MuseScore/src</span>.</li>
+      <li><strong>Framework submodule</strong> <code>b2bbc9f27f</code> — 30 November 2026, at <span class="path">MuseScore/muse</span>. This is the muse_framework commit MSS links.</li>
+      <li><strong>Standalone MF</strong> <code>a68553723b</code> on <span class="path">w/docs/adr_109</span> — 12 November 2026. That commit is an ancestor of the submodule. The submodule is 118 commits ahead. The command shape is the same, except the standalone tree still contains <span class="path">dockwindow_v2</span>, which the submodule no longer has. The verdict below follows the submodule plus <span class="path">src</span>. Standalone MF does not contain the notation migration.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Summary</h2>
+    <table>
+      <thead>
+        <tr><th>Decision</th><th>Verdict</th><th>What the code does now</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Replacing actions with commands<br><a href="../../../muse_framework/docs/adr/00101-Commands-Replacing-actions-with-commands.md">ADR-00101</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>Commands are a real, loaded system and return a <code>Ret</code>. The actions module is still loaded, and six framework modules still bridge action codes to commands.</td>
+        </tr>
+        <tr>
+          <td>Command-first architecture<br><a href="../../../muse_framework/docs/adr/00104-Commands-Command-first.md">ADR-00104</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>Info and state are keyed by command. Extensions are one command per action. Workspace items, and a few other menus, still share one command and keep title or checked state on the menu item.</td>
+        </tr>
+        <tr>
+          <td>Mnemonics in command titles<br><a href="../../../muse_framework/docs/adr/00106-Commands-Mnemonics-in-command-titles.md">ADR-00106</a></td>
+          <td><span class="verdict met">Largely met</span></td>
+          <td><code>&amp;</code> and <code>…</code> live in the title. Menus, toolbars, and shortcuts read them through <code>MnemonicString</code>.</td>
+        </tr>
+        <tr>
+          <td>Availability<br><a href="../../../muse_framework/docs/adr/00107-Commands-Availability.md">ADR-00107</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>The flag exists and MCP checks it. The default is <code>Availability::All</code>, not <code>Disabled</code>. 128 of 603 static commands omit the flag and therefore inherit <code>All</code>.</td>
+        </tr>
+        <tr>
+          <td>Typed commands<br><a href="../../../muse_framework/docs/adr/00109-Commands-Typed-commands.md">ADR-00109</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>The mechanism is in place. 401 notation commands use it. The other 202 static commands are still a <code>Command</code> constant plus a hand-written <code>CommandInfo</code>.</td>
+        </tr>
+        <tr>
+          <td>Command aliases for the UI<br>No ADR</td>
+          <td><span class="verdict met">Largely met</span></td>
+          <td>Notation declares 280 alias commands, and the app menu uses them. Other modules do not. Workspace uses a query instead of an alias.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Replacing actions with commands</h2>
+    <p>ADR-00101 says the command system fully replaces actions: one implementation, a result on every call, data when needed, and an input schema. Register and state are separate services.</p>
+    <h3>In place</h3>
+    <ul>
+      <li>The GUI and console apps both load <code>RCommandModule</code> and <code>RControlModule</code> from <span class="path">src/app/appfactory.cpp</span>.</li>
+      <li><code>CommandDispatcher::dispatch</code> returns <code>async::Promise&lt;Response&gt;</code>. <code>Response</code> carries a <code>Ret</code> and a <code>Params</code> result. Notation’s registration helpers return <code>make_ok()</code> or a failure <code>Ret</code>, including <code>NotAllowed</code> when the command state is disabled.</li>
+      <li>One typed command returns data: <code>RequestNoteInputStateCommand</code> declares an <code>Output</code> with <code>enabled</code> and <code>method</code>. Serialization helpers (<code>toInputParams</code>, <code>fromInputParams</code>, <code>toOutputParams</code>) live in <span class="path">rcommand/typedcommand.h</span>.</li>
+      <li>Untyped commands pass an <code>InputSchema</code>, often empty. Typed commands that take arguments declare <code>cprop_decl input</code> (47 of them).</li>
+      <li>Every module that registers commands also has a <code>*commandsstate</code> class. Register and state are separate. MSS application controllers that still have “actions” in the class name (<code>NotationActionController</code>, <code>ProjectActionsController</code>, <code>PaletteActionsController</code>, <code>InstrumentsActionsController</code>) are <code>Commandable</code> and use <code>ICommandDispatcher</code>. <span class="path">src</span> does not call <code>registerActionToCommand</code> and has no <code>IUiActionsModule</code>.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>Both apps also load <code>ActionsModule</code>. The actions dispatcher, <code>ActionToCommand</code> bridge, and UI-actions register are still in the framework.</li>
+      <li>Six framework modules still register action-code bridges: dock window, MuseSampler, test flow, update, VST, and workspace.</li>
+      <li>Three modules still implement <code>IUiActionsModule</code>: navigation, update, and workspace.</li>
+      <li>The shortcuts register still resolves an <code>ActionCode</code>. A <span class="path">shortcuts_v2</span> model already reads command titles through <code>MnemonicString</code>.</li>
+      <li>Almost no command returns data. Output is declared once, on the note-input state command. MCP knows how to publish an output schema, and there is almost nothing to publish.</li>
+    </ul>
+    <p class="note">The decision asked for one implementation. The tree still contains two: <span class="path">framework/actions</span> and <span class="path">framework/rcommand</span>, wired together by <span class="path">actiontocommand.h</span>.</p>
+  </section>
+
+  <section>
+    <h2>Command-first architecture</h2>
+    <p>ADR-00104 says only a command has a declaration and state. A query passes data. It does not identify a menu item, a shortcut, or a state.</p>
+    <h3>In place</h3>
+    <ul>
+      <li><code>commandInfo</code> and <code>commandState</code> take a <code>Command</code>. There is no query key.</li>
+      <li>Extensions follow the ADR example. <code>makeCommand</code> turns <code>extension://some/uri</code> plus an action code into <code>command://extension/some/uri/action</code>. The extensions register builds one <code>CommandInfo</code> per action, with that action’s title and icon.</li>
+      <li>Notation’s UI aliases (below) give each menu item its own command instead of a parameterized query.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>Workspaces are the case the ADR called out. There is one command, <code>command://workspace/select</code>, with a <code>name</code> parameter. <span class="path">workspacesmenumodel.cpp</span> copies that single <code>CommandInfo</code> onto every workspace, then sets the title, selected flag, and checked flag on the menu item and dispatches <code>command://workspace/select?name=…</code>. The workspace action controller still bridges the old <code>select-workspace</code> action onto that command.</li>
+      <li>The same shape appears in a few other menus: recent files in the app menu, mixer sections and aux channels, and automation type in the notation context menu. Each item shares one command and stores its own title or checked state.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mnemonics in command titles</h2>
+    <p>ADR-00106 puts <code>&amp;</code> and <code>…</code> in the command title. Callers that do not want them use <code>MnemonicString</code>.</p>
+    <ul>
+      <li><code>MnemonicString</code> stores the raw title and exposes <code>qTranslatedWithMnemonicAmpersand</code>, <code>qTranslatedWithMnemonicUnderline</code>, <code>qTranslatedWithoutMnemonic</code>, and <code>qTranslatedPlain</code>.</li>
+      <li>Menu items use the with-mnemonic and without-mnemonic forms. Toolbar items use the plain form. The command list and the shortcuts models use the form without the mnemonic. That matches the ADR’s split: menus keep <code>&amp;</code> and <code>…</code>, toolbars and shortcut lists drop <code>&amp;</code>.</li>
+      <li>Typed notation titles are <code>MnemonicString</code>. At least 108 of them contain <code>&amp;</code>, and at least 18 contain <code>…</code>. Untyped registers pass a <code>TranslatableString</code>, which <code>MnemonicString</code> can wrap, and those strings already include the markers. Palette titles such as <code>&amp;Master palette…</code> are written that way.</li>
+    </ul>
+    <p>The mechanism matches the decision. What varies is only whether the call site names <code>MnemonicString</code> or passes a <code>TranslatableString</code> into that field.</p>
+  </section>
+
+  <section>
+    <h2>Availability</h2>
+    <p>ADR-00107 adds an <code>Availability</code> flag and says a command stays disabled until the flag is set explicitly. The enum is <code>Internal</code>, <code>Shortcut</code>, <code>Extension</code>, <code>MCP</code>, with <code>UI = Internal | Shortcut</code>, <code>API = Extension | MCP</code>, and <code>All = UI | API</code>.</p>
+    <h3>In place</h3>
+    <ul>
+      <li>The flag is on <code>CommandInfo</code>. The MCP controller skips a command unless <code>Availability::MCP</code> is set.</li>
+      <li>475 of 603 static commands set the flag. Typed notation uses <code>UI</code> (286 mentions), <code>All</code> (89), and <code>API</code> (45). Appshell and instruments set it on every command. Every static framework register sets it too. Appshell uses <code>Internal</code> for about-dialogs and <code>All</code> for commands such as quit.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>The field default is <code>Availability::All</code>, with a comment in <span class="path">commandtypes.h</span> that this is temporary and should become <code>Disabled</code>. <code>All</code> includes MCP, so an omitted flag publishes the command.</li>
+      <li>128 static commands omit the flag: 73 untyped notation commands, all 26 playback commands, all 17 project commands, all 11 palette commands, and the typed <code>FlipCommand</code>. No registered command uses <code>Availability::Disabled</code>.</li>
+      <li>Dynamically registered extension commands are built without an availability argument, so they inherit <code>All</code> as well.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Typed commands</h2>
+    <p>ADR-00109 says a command is one typed structure: URI, meta-information, and parameters in one place, used both to build the registry and to send and receive the call. Serialization is automatic.</p>
+    <h3>In place</h3>
+    <ul>
+      <li><span class="path">typedcommand.h</span> defines the concepts, <code>makeCommandInfo</code>, input and output schemas, and redirect expansion. <code>ICommandDispatcher</code> can dispatch a typed value and can register a handler as <code>Ret(const C&amp;)</code> or <code>RetVal&lt;Output&gt;(const C&amp;)</code>.</li>
+      <li>Notation is on this path. <span class="path">src/notation/notationcommands.h</span> has 401 typed commands, and the register lists 401 <code>makeCommandInfo&lt;…&gt;()</code> calls. 47 declare input, 1 declares output, 12 declare annotations, 280 declare a redirect.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>The same notation header still has 74 untyped <code>Command</code> constants, from <code>MOVE_RIGHT_COMMAND</code> onward. 73 of them are registered with a hand-written <code>CommandInfo</code> and no availability flag.</li>
+      <li>Appshell, playback, project, palette, instruments, and every framework module still split the URI (<span class="path">*commands.h</span>) from the info (<span class="path">*commandsregister.cpp</span>). Standalone MF has the typed machinery and the comment example, and no product command uses it, because notation lives in MSS.</li>
+      <li>Returning data through a typed <code>Output</code> is demonstrated once. The automatic serialization path is real and almost unused.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Command aliases for the UI</h2>
+    <p>There is no ADR. The decision is that the UI uses alias commands: usually a command with no parameters that redirects to another command with fixed parameters, so the menu or toolbar item is its own command.</p>
+    <ul>
+      <li><code>CommandInfo::redirect</code> and <code>HasRedirect</code> implement this. The dispatcher replaces the alias with the target command and the fixed parameters before calling the handler.</li>
+      <li>Notation declares 280 redirects. Paste, selection, fret, and clef aliases are typical: <code>PasteDefaultCommand</code> redirects to <code>PasteCommand(PastingType::Default)</code>, and <code>AddBassClef</code> redirects to <code>AddClefCommand(ClefType::F)</code>. The app menu calls <code>PasteDefaultCommand::id</code>, <code>PasteHalfCommand::id</code>, and the other alias ids.</li>
+      <li>No other module declares a redirect. Workspace selection is a query on one command, which is the pattern aliases were meant to avoid for UI items that need their own title and state.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Static commands by module</h2>
+    <p>603 commands are registered as static lists. Extension actions are registered later, one command per action, and are not in this table.</p>
+    <table>
+      <thead>
+        <tr><th>Module</th><th>Typed</th><th>Untyped</th><th>Availability omitted</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>notation</td><td>401</td><td>73</td><td>74, including <code>FlipCommand</code></td></tr>
+        <tr><td>appshell</td><td>0</td><td>26</td><td>0</td></tr>
+        <tr><td>playback</td><td>0</td><td>26</td><td>26</td></tr>
+        <tr><td>project</td><td>0</td><td>17</td><td>17</td></tr>
+        <tr><td>palette</td><td>0</td><td>11</td><td>11</td></tr>
+        <tr><td>instrumentsscene</td><td>0</td><td>2</td><td>0</td></tr>
+        <tr><td>framework modules</td><td>0</td><td>47</td><td>0</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>401</strong></td><td><strong>202</strong></td><td><strong>128</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="meta">Framework static registers: navigation 16, diagnostics 12, dock window 4, VST 4, workspace 3, audio 2, MuseSampler 2, and one each for extensions (the API dump), multiwindows, test flow, and update.</p>
+  </section>
+
+  <footer>
+    <p>Snapshot taken 2 December 2026 from the working trees above. A later check should be a new dated file, so this one stays a record of this tree.</p>
+  </footer>
+</main>
+</body>
+</html>

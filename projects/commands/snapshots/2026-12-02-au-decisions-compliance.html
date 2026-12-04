@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snapshot: Audacity command decisions, 2 December 2026</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4ddd2;
+      --paper: #faf7f2;
+      --card: #fff;
+      --partial: #8a5a12;
+      --partial-bg: #f8efd8;
+      --met: #1f6b45;
+      --met-bg: #e5f4eb;
+      --gap: #8a2e2e;
+      --gap-bg: #f8e6e4;
+      --accent: #3f4f3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    }
+    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header { border-bottom: 1px solid var(--line); margin-bottom: 1.75rem; padding-bottom: 1.25rem; }
+    .kicker {
+      margin: 0 0 0.4rem;
+      color: var(--accent);
+      font: 0.75rem/1.4 ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0 0 0.6rem; font-size: 2rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+    h2 { margin: 2.25rem 0 0.6rem; font-size: 1.35rem; line-height: 1.25; }
+    h3 { margin: 1.25rem 0 0.35rem; font-size: 1.05rem; }
+    p, li { orphans: 3; widows: 3; }
+    a { color: #1e4d36; }
+    code, .path { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.86em; }
+    .lead { font-size: 1.08rem; }
+    .meta { margin: 0.8rem 0 0; color: var(--muted); font: 0.92rem/1.45 ui-sans-serif, system-ui, sans-serif; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); font: 0.92rem/1.4 ui-sans-serif, system-ui, sans-serif; }
+    th, td { border-bottom: 1px solid var(--line); padding: 0.55rem 0.65rem; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-size: 0.75rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; }
+    .verdict { display: inline-block; border-radius: 999px; padding: 0.1rem 0.55rem; font-size: 0.78rem; font-weight: 650; white-space: nowrap; }
+    .partial { color: var(--partial); background: var(--partial-bg); }
+    .met { color: var(--met); background: var(--met-bg); }
+    .gap { color: var(--gap); background: var(--gap-bg); }
+    .note { margin: 1rem 0; padding: 0.75rem 0.9rem; border-left: 3px solid var(--accent); background: #fff; font: 0.92rem/1.45 ui-sans-serif, system-ui, sans-serif; }
+    ul { padding-left: 1.2rem; }
+    li + li { margin-top: 0.3rem; }
+    footer { margin-top: 2.5rem; color: var(--muted); font: 0.85rem/1.45 ui-sans-serif, system-ui, sans-serif; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Snapshot · Audacity · 2 December 2026</p>
+    <h1>How Audacity matches the command decisions</h1>
+    <p class="lead">Audacity’s new shell is on the command system, and it is behind MuseScore on the parts that go past a command constant and a hand-written info record. Ten commands are typed. None are aliases. The old Audacity scripting commands are still in the tree, and the app still loads the actions module.</p>
+    <p class="meta">Compared with <a href="../refs/decisions.md">refs/decisions.md</a>. Counts exclude test directories. This is a static reading of declarations and call sites, not a runtime pass. The framework half is the same commit already described in the <a href="2026-12-02-mss-decisions-compliance.html">MuseScore snapshot</a>.</p>
+  </header>
+
+  <section>
+    <h2>Scope</h2>
+    <ul>
+      <li><strong>AU</strong> <code>b07d114150</code> — 30 November 2026, “Move ValueTooltip to framework”. Application code is <span class="path">audacity/src</span>. The legacy scripting commands live in <span class="path">audacity/au3</span>.</li>
+      <li><strong>Framework submodule</strong> <code>b2bbc9f27</code> — 30 November 2026, at <span class="path">audacity/muse</span>. This is the same commit MuseScore Studio builds. The framework findings below are that tree, not a second reading of a different framework.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Summary</h2>
+    <table>
+      <thead>
+        <tr><th>Decision</th><th>Verdict</th><th>What the Audacity tree does now</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Replacing actions with commands<br><a href="../../../muse_framework/docs/adr/00101-Commands-Replacing-actions-with-commands.md">ADR-00101</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>The new shell registers commands and command state. The app also loads <code>ActionsModule</code>. <span class="path">au3</span> still has its own <code>AudacityCommand</code> scripting commands. The app does not load <code>RControlModule</code>.</td>
+        </tr>
+        <tr>
+          <td>Command-first architecture<br><a href="../../../muse_framework/docs/adr/00104-Commands-Command-first.md">ADR-00104</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>Each effect is its own command. Device, track-property, and cloud menus still share one command and keep title or checked state on the menu item.</td>
+        </tr>
+        <tr>
+          <td>Mnemonics in command titles<br><a href="../../../muse_framework/docs/adr/00106-Commands-Mnemonics-in-command-titles.md">ADR-00106</a></td>
+          <td><span class="verdict met">Largely met</span></td>
+          <td><code>&amp;</code> and <code>…</code> are written into command titles. The shared menu and toolbar code reads them through <code>MnemonicString</code>.</td>
+        </tr>
+        <tr>
+          <td>Availability<br><a href="../../../muse_framework/docs/adr/00107-Commands-Availability.md">ADR-00107</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>Almost every Audacity command sets the flag, including <code>MCP</code> on the export commands. The framework default is still <code>All</code>, not <code>Disabled</code>. <code>PlayFromStartCommand</code> omits the flag.</td>
+        </tr>
+        <tr>
+          <td>Typed commands<br><a href="../../../muse_framework/docs/adr/00109-Commands-Typed-commands.md">ADR-00109</a></td>
+          <td><span class="verdict partial">Partial</span></td>
+          <td>Ten commands are typed: four export settings, five track-edit selections, and play-from-start. The other 251 application commands are a <code>Command</code> constant plus a hand-written <code>CommandInfo</code>. None declare an output.</td>
+        </tr>
+        <tr>
+          <td>Command aliases for the UI<br><a href="../../../muse_framework/docs/adr/00111-Commands-Aliases.md">ADR-00111</a></td>
+          <td><span class="verdict gap">Not met</span></td>
+          <td>Audacity source has no <code>redirect</code>. Menu items that fix a parameter are queries, not alias commands. The framework can follow a redirect; this application does not declare one.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Replacing actions with commands</h2>
+    <p>ADR-00101 says one command implementation replaces actions: a result on every call, data when needed, an input schema, and separate register and state.</p>
+    <h3>In place</h3>
+    <ul>
+      <li>The GUI app loads <code>RCommandModule</code> from <span class="path">src/app/appfactory.cpp</span>. Twelve modules register commands. Eleven of them also have a <code>*commandsstate</code> class. Export registers four typed commands and has no state class of its own.</li>
+      <li>Dispatch, <code>Ret</code>, and <code>async::Promise&lt;Response&gt;</code> come from the shared framework. Audacity controllers that still say “actions” in the name (<code>ProjectActionsController</code>, <code>TrackeditActionsController</code>, and the others under <span class="path">src</span>) sit on that command stack. <span class="path">src</span> does not call <code>registerActionToCommand</code> and has no <code>IUiActionsModule</code>.</li>
+      <li>Untyped commands pass an <code>InputSchema</code>, often empty. The ten typed commands that take arguments declare <code>cprop_decl input</code>.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>The same app factory loads <code>ActionsModule</code> for both the GUI app and the console app. The framework still contains the actions dispatcher, the action-to-command bridge, and three <code>IUiActionsModule</code> implementations (navigation, update, workspace). That is the same framework commit as the MuseScore snapshot.</li>
+      <li><span class="path">au3/src/commands</span> is a second command stack: <code>AudacityCommand</code> with <code>Apply</code>, settings visitors, and symbols such as <code>OpenProjectCommand</code>. It is the old scripting surface, and it is still in the tree.</li>
+      <li>The application does not load <code>RControlModule</code>, so the MCP server module is not part of this app even though the framework contains it.</li>
+      <li>No Audacity command declares an output. Commands can return a <code>Ret</code> through the framework, and none of the application commands return data through an output schema.</li>
+    </ul>
+    <p class="note">The decision asked for one implementation. This tree has three: <span class="path">framework/actions</span>, <span class="path">framework/rcommand</span>, and <span class="path">au3</span> <code>AudacityCommand</code>.</p>
+  </section>
+
+  <section>
+    <h2>Command-first architecture</h2>
+    <p>Only a command has a declaration and state. A query passes data. It does not identify a menu item.</p>
+    <h3>In place</h3>
+    <ul>
+      <li>Info and state in the framework are keyed by <code>Command</code>.</li>
+      <li>Effects follow the ADR’s dynamic-command example. <code>makeEffectCommand</code> builds <code>command://effects/&lt;open|apply|configure&gt;/&lt;effectId&gt;</code>. The effects register creates one <code>CommandInfo</code> per loaded effect for each of those three, with that effect’s title.</li>
+    </ul>
+    <h3>Still open</h3>
+    <ul>
+      <li>The audio-setup menu builds one item per host or device from a single command such as <code>command://playback/change-api</code>, then sets the item title and checked flag locally. Track color, format, and rate, clip color, cloud projects, and effect presets do the same with <code>make_query</code>.</li>
+      <li>Those items are the case aliases are for. Audacity did not make them aliases. See below.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mnemonics in command titles</h2>
+    <p>The mechanism is the shared <code>MnemonicString</code>. Menus, toolbars, and shortcut lists already use it in the framework.</p>
+    <ul>
+      <li>Untyped registers pass a <code>TranslatableString</code> into the title field. That string is where <code>&amp;</code> and <code>…</code> live. Appshell, project, trackedit, and effects do this. Effects uses titles such as <code>&amp;Import…</code> and <code>&amp;Export…</code>.</li>
+      <li>The ten typed commands construct a <code>MnemonicString</code> around a <code>TranslatableString</code>. Their current titles have neither marker.</li>
+    </ul>
+    <p>The decision is met in the mechanism and in the untyped titles that need a mnemonic. It is not a separate Audacity subsystem.</p>
+  </section>
+
+  <section>
+    <h2>Availability</h2>
+    <p>ADR-00107 adds an <code>Availability</code> flag and says a command stays disabled until the flag is set. The framework default is still <code>Availability::All</code>, with a comment that this should become <code>Disabled</code>. <code>All</code> includes MCP.</p>
+    <ul>
+      <li>The Audacity registers set the flag on the static commands and on each generated effect command. Export uses <code>Internal | MCP</code>. Appshell uses <code>UI</code>. Effects use <code>UI</code> for a usable effect and <code>Internal</code> otherwise.</li>
+      <li><code>PlayFromStartCommand</code> is the typed command that omits the flag, so it inherits <code>All</code>.</li>
+      <li>No application command uses <code>Availability::Disabled</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Typed commands</h2>
+    <p>ADR-00109 says one typed structure holds the URI, the meta-information, and the parameters, and that structure is what the registry and the call use.</p>
+    <ul>
+      <li>The framework support is present: <code>makeCommandInfo</code>, input schemas, and enum contracts. Export WAV, MP3, FLAC, and Ogg, plus the track-edit select commands, are written that way and registered with <code>makeCommandInfo</code>.</li>
+      <li>Everything else in <span class="path">src</span> splits the URI (<span class="path">*commands.h</span>) from the info (<span class="path">*commandsregister.cpp</span>). Parameters on those commands are string constants such as <code>PLAYBACK_SEEK_TIME_PARAM</code>, not fields on a struct.</li>
+      <li>None of the ten typed commands declare an output. Serialization of output is unused in this application.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Command aliases for the UI</h2>
+    <p>ADR-00111 says a menu or toolbar item that fixes a parameter is its own command, and that command redirects to the parameterized command. Dispatch follows the redirect once.</p>
+    <ul>
+      <li>A search of <span class="path">audacity/src</span> finds no <code>redirect</code> on a command.</li>
+      <li>The menus that would be aliases — one host, one device, one track format — are <code>CommandQuery</code> values. The item carries the title and the checked state. The command does not.</li>
+    </ul>
+    <p>The framework can do what the decision describes. Audacity’s UI does not use it yet.</p>
+  </section>
+
+  <section>
+    <h2>Audacity commands by module</h2>
+    <p>261 commands are declared in <span class="path">src</span> as static lists. Effects then add three commands per loaded effect (open, apply, configure). Those are not in the table. Framework modules add the same 47 static commands described in the MuseScore snapshot.</p>
+    <table>
+      <thead>
+        <tr><th>Module</th><th>Typed</th><th>Untyped</th><th>Availability omitted</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>trackedit</td><td>5</td><td>99</td><td>0</td></tr>
+        <tr><td>projectscene</td><td>0</td><td>49</td><td>0</td></tr>
+        <tr><td>playback</td><td>1</td><td>35</td><td>1, <code>PlayFromStartCommand</code></td></tr>
+        <tr><td>project</td><td>0</td><td>20</td><td>0</td></tr>
+        <tr><td>appshell</td><td>0</td><td>19</td><td>0</td></tr>
+        <tr><td>record</td><td>0</td><td>12</td><td>0</td></tr>
+        <tr><td>effects, static list</td><td>0</td><td>9</td><td>0</td></tr>
+        <tr><td>au3cloud</td><td>0</td><td>5</td><td>0</td></tr>
+        <tr><td>importexport</td><td>4</td><td>0</td><td>0</td></tr>
+        <tr><td>musehub</td><td>0</td><td>1</td><td>0</td></tr>
+        <tr><td>macromanager</td><td>0</td><td>1</td><td>0</td></tr>
+        <tr><td>spectrogram</td><td>0</td><td>1</td><td>0</td></tr>
+        <tr><td><strong>Total</strong></td><td><strong>10</strong></td><td><strong>251</strong></td><td><strong>1</strong></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>Snapshot taken 2 December 2026 from the Audacity working tree above. A later check should be a new dated file, so this one stays a record of this tree.</p>
+  </footer>
+</main>
+</body>
+</html>
