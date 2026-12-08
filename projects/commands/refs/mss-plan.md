@@ -2,7 +2,7 @@
 
 How MSS reaches the accepted decisions and the still-open direction: commands as the shared API for MCP, extensions, and other clients.
 
-This is a plan, not a decision. Steps in section 2 wait until the open question is written down as a decision. Tree the status was read from: MSS `c768ccf29e`, framework `b2bbc9f27f`. Counts are in [mss-commands-by-availability.md](mss-commands-by-availability.md). The compliance reading is the [2 December 2026 snapshot](../snapshots/2026-12-02-mss-decisions-compliance.html).
+This is a plan, not a decision. Steps in section 2 wait until the open question is written down as a decision. Tree the status was read from: MSS `c768ccf29e`, framework `b2bbc9f27f`. Counts are in the [2 December 2026 command census](../snapshots/2026-12-02-mss-commands-by-availability.md). The compliance reading is the [2 December 2026 snapshot](../snapshots/2026-12-02-mss-decisions-compliance.html).
 
 ## Already done
 
