@@ -2,7 +2,7 @@
 
 Actions from MuseScore Studio 4.7.8 that have no pair in [mss-4.7-actions-to-main-commands.md](mss-4.7-actions-to-main-commands.md). The current command catalog keeps only commands whose availability is `UI`, `All`, or unset, so these actions have no corresponding command there. They are the removed actions. The same rows are in [mss-4.7-actions-removed.csv](mss-4.7-actions-removed.csv).
 
-48 actions. Order follows the 4.7 action catalog.
+59 actions. Order follows the 4.7 action catalog.
 
 ## Fields
 
@@ -32,6 +32,17 @@ Actions from MuseScore Studio 4.7.8 that have no pair in [mss-4.7-actions-to-mai
 | `nat-post` | Add natural | Add accidental: natural |
 | `flat-post` | Add flat | Add accidental: flat |
 | `flat2-post` | Add double-flat | Add accidental: double-flat |
+| `pad-note-1-TAB` | Whole note (TAB) | Set duration: whole note (TAB) |
+| `pad-note-2-TAB` | Half note (TAB) | Set duration: half note (TAB) |
+| `pad-note-4-TAB` | Quarter note (TAB) | Set duration: quarter note (TAB) |
+| `pad-note-8-TAB` | Eighth note (TAB) | Set duration: eighth note (TAB) |
+| `pad-note-16-TAB` | 16th note (TAB) | Set duration: 16th note (TAB) |
+| `pad-note-32-TAB` | 32nd note (TAB) | Set duration: 32nd note (TAB) |
+| `pad-note-64-TAB` | 64th note (TAB) | Set duration: 64th note (TAB) |
+| `pad-note-128-TAB` | 128th note (TAB) | Set duration: 128th note (TAB) |
+| `pad-note-256-TAB` | 256th note (TAB) | Set duration: 256th note (TAB) |
+| `pad-note-512-TAB` | 512th note (TAB) | Set duration: 512th note (TAB) |
+| `pad-note-1024-TAB` | 1024th note (TAB) | Set duration: 1024th note (TAB) |
 | `cross-staff-beaming` | Cross-staff beaming | |
 | `tuplet` | Tuplet | |
 | `insert-staff-type-change` | Staff type change | Insert staff type change |
@@ -64,7 +75,7 @@ Actions from MuseScore Studio 4.7.8 that have no pair in [mss-4.7-actions-to-mai
 | module | actions |
 | --- | ---: |
 | Application | 8 |
-| Notation | 16 |
+| Notation | 27 |
 | Navigation | 1 |
 | Workspace | 1 |
 | Extensions | 2 |

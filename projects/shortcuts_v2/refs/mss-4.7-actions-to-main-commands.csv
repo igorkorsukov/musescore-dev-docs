@@ -381,17 +381,6 @@ pad-note-128,command://notation/set-duration/128th,title+description+call,durati
 pad-note-256,command://notation/set-duration/256th,title+description+call,duration:256th
 pad-note-512,command://notation/set-duration/512th,title+description+call,duration:512th
 pad-note-1024,command://notation/set-duration/1024th,title+description+call,duration:1024th
-pad-note-1-TAB,command://notation/set-duration/whole,title+description+call,duration:whole
-pad-note-2-TAB,command://notation/set-duration/half,title+description+call,duration:half
-pad-note-4-TAB,command://notation/set-duration/quarter,title+description+call,duration:quarter
-pad-note-8-TAB,command://notation/set-duration/eighth,title+description+call,duration:eighth
-pad-note-16-TAB,command://notation/set-duration/16th,title+description+call,duration:16th
-pad-note-32-TAB,command://notation/set-duration/32nd,title+description+call,duration:32nd
-pad-note-64-TAB,command://notation/set-duration/64th,title+description+call,duration:64th
-pad-note-128-TAB,command://notation/set-duration/128th,title+description+call,duration:128th
-pad-note-256-TAB,command://notation/set-duration/256th,title+description+call,duration:256th
-pad-note-512-TAB,command://notation/set-duration/512th,title+description+call,duration:512th
-pad-note-1024-TAB,command://notation/set-duration/1024th,title+description+call,duration:1024th
 pad-dot,command://notation/toggle-dots/1,title+description+call,dots:1
 pad-dot2,command://notation/toggle-dots/2,title+description+call,dots:2
 pad-dot3,command://notation/toggle-dots/3,title+description+call,dots:3

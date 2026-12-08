@@ -4,9 +4,7 @@ Commands in the current tree whose display title is not the same string as the t
 
 A command is listed when `show(command title)` differs from `show(action title)`. `show` only collapses whitespace and treats `…` and `...` as the same character. Letter case is kept, so `Show skylines` / `Show Skylines` is included. An empty action title counts as a difference: the command now has a title the action did not.
 
-82 commands, 83 rows. `command://notation/cancel` is two rows because both `action://cancel` and `action://notation/cancel` have no title.
-
-11 duration rows are the tablature action only. The staff action keeps the command title (`Whole note`, `Half note`, and so on). Both actions share that one command, and the tablature title drops `(TAB)`.
+71 commands, 72 rows. `command://notation/cancel` is two rows because both `action://cancel` and `action://notation/cancel` have no title.
 
 20 rows had no action title: both cancel actions, the notation context menu, Edit strings, and the 16 navigation actions.
 
@@ -55,17 +53,6 @@ A command is listed when `show(command title)` differs from `show(action title)`
 | `command://notation/toggle-note-input/by-note-name` | Note input by note name | `note-input-by-note-name` | Input by note name |
 | `command://notation/toggle-note-input/by-duration` | Note input by duration | `note-input-by-duration` | Input by duration |
 | `command://notation/set-duration/breve` | Breve | `note-breve` | Double whole note |
-| `command://notation/set-duration/whole` | Whole note | `pad-note-1-TAB` | Whole note (TAB) |
-| `command://notation/set-duration/half` | Half note | `pad-note-2-TAB` | Half note (TAB) |
-| `command://notation/set-duration/quarter` | Quarter note | `pad-note-4-TAB` | Quarter note (TAB) |
-| `command://notation/set-duration/eighth` | Eighth note | `pad-note-8-TAB` | Eighth note (TAB) |
-| `command://notation/set-duration/16th` | 16th note | `pad-note-16-TAB` | 16th note (TAB) |
-| `command://notation/set-duration/32nd` | 32nd note | `pad-note-32-TAB` | 32nd note (TAB) |
-| `command://notation/set-duration/64th` | 64th note | `pad-note-64-TAB` | 64th note (TAB) |
-| `command://notation/set-duration/128th` | 128th note | `pad-note-128-TAB` | 128th note (TAB) |
-| `command://notation/set-duration/256th` | 256th note | `pad-note-256-TAB` | 256th note (TAB) |
-| `command://notation/set-duration/512th` | 512th note | `pad-note-512-TAB` | 512th note (TAB) |
-| `command://notation/set-duration/1024th` | 1024th note | `pad-note-1024-TAB` | 1024th note (TAB) |
 | `command://notation/select/next-segment` | Next segment element | `next-segment-element` | Accessibility: Next segment element |
 | `command://notation/select/prev-segment` | Previous segment element | `prev-segment-element` | Accessibility: Previous segment element |
 | `command://notation/view/context-menu-of-selection` | Context menu of selection | `notation-context-menu` | — |

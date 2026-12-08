@@ -894,6 +894,14 @@ def match():
         if len(hits) == 1 or len(tokens(hits[0]["title"])) > len(tokens(hits[1]["title"])):
             take(action["code"], hits[0]["id"], akeys.get(action["code"]) == ckeys.get(hits[0]["id"]) and bool(akeys.get(action["code"])))
 
+    # Tablature duration actions are removed. The staff pad-note-* actions keep the duration commands.
+    for code in (
+        "pad-note-1-TAB", "pad-note-2-TAB", "pad-note-4-TAB", "pad-note-8-TAB",
+        "pad-note-16-TAB", "pad-note-32-TAB", "pad-note-64-TAB", "pad-note-128-TAB",
+        "pad-note-256-TAB", "pad-note-512-TAB", "pad-note-1024-TAB",
+    ):
+        chosen.pop(code, None)
+
     rows = []
     for action in actions:
         command_id = chosen.get(action["code"])
@@ -956,7 +964,7 @@ def main():
         "file-open": "command://project/open",
         "action://copy": "command://notation/copy",
         "note-breve": "command://notation/set-duration/breve",
-        "pad-note-1-TAB": "command://notation/set-duration/whole",
+        "pad-note-1": "command://notation/set-duration/whole",
         "nav-up": "command://navigation/up",
         "select-similar": "command://notation/select/similar",
         "notation-swap": "command://notation/copy-paste-swap",

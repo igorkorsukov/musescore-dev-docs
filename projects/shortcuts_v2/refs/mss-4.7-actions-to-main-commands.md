@@ -25,15 +25,15 @@ When several commands share one signature, the title and the description pick am
 
 `action://copy`, `cut`, `paste`, `undo`, `redo`, `delete`, and `cancel` delegate to the notation action of the same name, so they receive that action's command.
 
-Staff and tablature duration actions share one command. `pad-note-1` and `pad-note-1-TAB` both map to `command://notation/set-duration/whole`. The current shortcut file distinguishes them by scope.
+The tablature duration actions `pad-note-*-TAB` are not paired. The staff actions `pad-note-*` keep `command://notation/set-duration/...`.
 
 ## Counts
 
-500 of 548 actions are paired, with 482 of 512 commands. Some commands have two actions (the appshell alias and the notation action, or the staff duration and the tablature duration).
+489 of 548 actions are paired, with 482 of 512 commands. Some commands have two actions: the appshell alias and the notation action.
 
 | basis | pairs |
 | --- | ---: |
-| title + description + call | 386 |
+| title + description + call | 375 |
 | title + description | 59 |
 | title + call | 19 |
 | description + call | 4 |
@@ -66,7 +66,9 @@ These 32 pairs are matched by the invocation. The 4.7 title is empty, or the Eng
 
 ## Actions with no command
 
-48 actions have no pair in the filtered command catalog.
+59 actions have no pair in the filtered command catalog.
+
+The eleven tablature duration actions `pad-note-1-TAB`, `pad-note-2-TAB`, `pad-note-4-TAB`, `pad-note-8-TAB`, `pad-note-16-TAB`, `pad-note-32-TAB`, `pad-note-64-TAB`, `pad-note-128-TAB`, `pad-note-256-TAB`, `pad-note-512-TAB`, and `pad-note-1024-TAB` are removed. The staff actions of the same durations stay paired with `command://notation/set-duration/...`.
 
 The current UI command does not implement that call:
 
