@@ -1,0 +1,549 @@
+code,title,description,ui_context,sc_context,shortcut,module
+quit,Quit,Quit,UiCtxAny,any,Ctrl+Q,appshell
+restart,Restart,,UiCtxAny,any,,appshell
+fullscreen,Full screen,Full screen,UiCtxAny,any,F11,appshell
+about-musescore,About MuseScore Studio…,,UiCtxAny,any,,appshell
+about-qt,About Qt…,,UiCtxAny,any,,appshell
+about-musicxml,About MusicXML…,,UiCtxAny,any,,appshell
+online-handbook,Online handbook,Open online handbook,UiCtxAny,any,,appshell
+ask-help,Ask for help,,UiCtxAny,any,,appshell
+accessibility-statement,Accessibility statement,,UiCtxAny,any,,appshell
+revert-factory,Revert to factory settings,Revert to factory settings,UiCtxAny,any,,appshell
+dock-restore-default-layout,Restore the default layout,Restore the default layout,UiCtxAny,any,,appshell
+toggle-transport,Playback controls,Show/hide playback controls,UiCtxProjectOpened,project-opened,,appshell
+toggle-noteinput,Note input,Show/hide note input toolbar,UiCtxProjectOpened,any,,appshell
+toggle-palettes,Palettes,Show/hide palettes,UiCtxProjectOpened,any,F9,appshell
+toggle-instruments,Layout,Show/hide layout panel,UiCtxProjectOpened,any,F7,appshell
+inspector,Properties,Show/hide properties,UiCtxProjectOpened,any,F8,appshell
+toggle-selection-filter,Selection filter,Show/hide selection filter,UiCtxProjectOpened,project-opened,,appshell
+toggle-undo-history-panel,History,Show/hide undo history,UiCtxProjectOpened,project-opened,,appshell
+toggle-navigator,Navigator,Show/hide navigator,UiCtxProjectOpened,any,,appshell
+toggle-braille-panel,Braille,Show/hide braille panel,UiCtxProjectOpened,any,Alt+F11,appshell
+toggle-timeline,Timeline,Show/hide timeline,UiCtxProjectOpened,any,F12,appshell
+toggle-mixer,Mixer,Show/hide mixer,UiCtxProjectOpened,any,F10,appshell
+toggle-piano-keyboard,Piano keyboard,Show/hide piano keyboard,UiCtxProjectOpened,any,P,appshell
+toggle-percussion-panel,Percussion,Show/hide percussion panel,UiCtxProjectOpened,project-opened,O,appshell
+toggle-scorecmp-tool,Score comparison tool,,UiCtxProjectOpened,project-opened,,appshell
+toggle-statusbar,Status bar,Show/hide status bar,UiCtxProjectOpened,project-opened,,appshell
+preference-dialog,Preferences…,Preferences,UiCtxAny,any,,appshell
+action://copy,Copy,Copy,UiCtxAny,any,Ctrl+C,appshell
+action://cut,Cut,Cut,UiCtxAny,any,Ctrl+X,appshell
+action://paste,Paste,Paste,UiCtxAny,any,Ctrl+V,appshell
+action://undo,Undo,Undo,UiCtxAny,any,Undo,appshell
+action://redo,Redo,Redo,UiCtxAny,any,Redo,appshell
+action://delete,Delete,Delete,UiCtxAny,any,"Del, Backspace",appshell
+action://cancel,,,UiCtxAny,any,Esc,appshell
+file-open,Open…,Open,UiCtxAny,any,Open,project
+file-new,New…,New,UiCtxAny,any,Ctrl+N,project
+file-close,Close,Close,UiCtxAny,any,Close,project
+file-save,Save,Save,UiCtxAny,any,Save,project
+file-save-as,Save as…,Save as,UiCtxAny,any,Ctrl+Shift+S,project
+file-save-a-copy,Save a copy…,Save a copy,UiCtxAny,any,,project
+file-save-selection,Save selection…,Save selection,UiCtxAny,any,,project
+file-save-to-cloud,Save to cloud…,Save to cloud,UiCtxAny,any,,project
+file-publish,Publish to MuseScore.com…,Publish to MuseScore.com,UiCtxAny,any,,project
+file-share-audio,Share on Audio.com…,Share on Audio.com,UiCtxAny,any,,project
+file-export,Export…,Export,UiCtxAny,any,,project
+file-convert-to-score,Convert file…,Convert file,UiCtxAny,any,,project
+project-properties,Project properties…,Project properties,UiCtxAny,any,,project
+print,Print…,Print,UiCtxAny,any,Ctrl+P,project
+clear-recent,Clear list of recent files,Clear list of recent files,UiCtxAny,any,,project
+action://notation/copy,Copy,Copy,UiCtxProjectOpened,disabled,,notation
+action://notation/cut,Cut,Cut,UiCtxProjectOpened,disabled,,notation
+action://notation/paste,Paste,Paste,UiCtxProjectOpened,disabled,,notation
+action://notation/delete,Delete,Delete,UiCtxProjectOpened,disabled,,notation
+action://notation/cancel,,,UiCtxProjectOpened,disabled,,notation
+put-note,Put note,,UiCtxProjectOpened,project-opened,,notation
+remove-note,Remove note,,UiCtxProjectOpened,project-opened,,notation
+next-element,Next element,Select next element in score,UiCtxProjectOpened,project-focused,Alt+Right,notation
+prev-element,Previous element,Select previous element in score,UiCtxProjectOpened,project-focused,Alt+Left,notation
+notation-move-right,Next chord / Shift text right,Select next chord / move text right,UiCtxProjectOpened,project-focused,Right,notation
+notation-move-left,Previous chord / Shift text left,Select previous chord / move text left,UiCtxProjectOpened,project-focused,Left,notation
+notation-move-right-quickly,Next measure / Shift text right quickly,Go to next measure / move text right quickly,UiCtxProjectOpened,project-focused,Ctrl+Right,notation
+notation-move-left-quickly,Previous measure / Shift text left quickly,Go to previous measure / move text left quickly,UiCtxProjectOpened,project-focused,Ctrl+Left,notation
+up-chord,Up note in chord,Select note/rest above,UiCtxProjectOpened,notation-list-selection,Alt+Up,notation
+down-chord,Down note in chord,Select note/rest below,UiCtxProjectOpened,notation-list-selection,Alt+Down,notation
+top-chord,Top note in chord,Select top note in chord,UiCtxProjectOpened,project-focused,Ctrl+Alt+Up,notation
+bottom-chord,Bottom note in chord,Select bottom note in chord,UiCtxProjectOpened,project-focused,Ctrl+Alt+Down,notation
+first-element,First element,Go to first element in score,UiCtxProjectOpened,project-focused,Ctrl+Home,notation
+last-element,Last element,Go to last element in score,UiCtxProjectOpened,project-focused,Ctrl+End,notation
+move-up,Move to staff above,Move selected note/rest to staff above,UiCtxProjectOpened,project-focused,Ctrl+Shift+Up,notation
+move-down,Move to staff below,Move selected note/rest to staff below,UiCtxProjectOpened,project-focused,Ctrl+Shift+Down,notation
+next-track,Next staff or voice,Go to next staff or voice,UiCtxProjectOpened,project-focused,,notation
+prev-track,Previous staff or voice,Go to previous staff or voice,UiCtxProjectOpened,project-focused,,notation
+next-frame,Next frame,Go to next frame,UiCtxProjectOpened,project-focused,,notation
+prev-frame,Previous frame,Go to previous frame,UiCtxProjectOpened,project-focused,,notation
+next-system,Next system,Go to next system,UiCtxProjectOpened,project-focused,,notation
+prev-system,Previous system,Go to previous system,UiCtxProjectOpened,project-focused,,notation
+select-next-chord,Add next chord to selection,Add to selection: next note/rest,UiCtxProjectOpened,project-opened,Shift+Right,notation
+select-prev-chord,Add previous chord to selection,Add to selection: previous note/rest,UiCtxProjectOpened,project-opened,Shift+Left,notation
+move-left,Move chord/rest left,Move chord/rest left,UiCtxProjectOpened,project-focused,Shift+Left,notation
+move-right,Move chord/rest right,Move chord/rest right,UiCtxProjectOpened,project-focused,Shift+Right,notation
+toggle-snap-to-previous,Snap to previous,Snap to previous,UiCtxProjectOpened,project-opened,,notation
+toggle-snap-to-next,Snap to next,Snap to next,UiCtxProjectOpened,project-opened,,notation
+pitch-up,Up,Move pitch/selection up,UiCtxProjectOpened,notation-not-note-input-staff-tab,Up,notation
+pitch-down,Down,Move pitch/selection down,UiCtxProjectOpened,notation-not-note-input-staff-tab,Down,notation
+pitch-down-octave,Down octave,Move pitch down an octave,UiCtxProjectOpened,project-focused,Ctrl+Down,notation
+pitch-up-octave,Up octave,Move pitch up an octave,UiCtxProjectOpened,project-focused,Ctrl+Up,notation
+double-duration,Double duration,Double selected duration,UiCtxProjectOpened,project-opened,W,notation
+half-duration,Halve duration,Halve selected duration,UiCtxProjectOpened,project-opened,Q,notation
+inc-duration-dotted,Double selected duration (dotted),Double selected duration (includes dotted values),UiCtxProjectOpened,project-opened,Shift+W,notation
+dec-duration-dotted,Halve selected duration (dotted),Halve selected duration (includes dotted values),UiCtxProjectOpened,project-opened,Shift+Q,notation
+notation-paste-half,Paste half duration,Paste half duration,UiCtxProjectOpened,project-focused,Ctrl+Shift+Q,notation
+notation-paste-double,Paste double duration,Paste double duration,UiCtxProjectOpened,project-focused,Ctrl+Shift+W,notation
+notation-paste-special,Paste special,Paste special,UiCtxProjectOpened,project-opened,,notation
+notation-swap,Swap with clipboard,Copy/paste: swap with clipboard,UiCtxProjectOpened,project-focused,Ctrl+Shift+X,notation
+toggle-visible,Toggle visibility of elements,Toggle visibility of elements,UiCtxProjectOpened,project-opened,V,notation
+notation-select-all,Select all,Select all,UiCtxProjectOpened,project-opened,Ctrl+A,notation
+notation-select-section,Select section,Select section,UiCtxProjectOpened,project-opened,,notation
+select-similar,Similar,Select similar elements,UiCtxProjectOpened,project-opened,,notation
+select-similar-staff,Similar on this staff,Select similar elements on the same staff,UiCtxProjectOpened,project-opened,,notation
+select-similar-range,Similar in this range,Select similar elements in the selected range,UiCtxProjectOpened,project-opened,,notation
+select-dialog,More…,Select similar elements with more options,UiCtxProjectOpened,project-opened,,notation
+edit-style,Style…,Format style,UiCtxProjectOpened,project-opened,,notation
+page-settings,Page settings…,Page settings,UiCtxProjectOpened,project-opened,,notation
+load-style,Load style…,Load style,UiCtxProjectOpened,project-opened,,notation
+save-style,Save style…,Save style,UiCtxProjectOpened,project-opened,,notation
+transpose,Transpose…,Transpose,UiCtxProjectOpened,project-opened,,notation
+explode,Explode,Explode,UiCtxProjectOpened,project-opened,,notation
+implode,Implode,Implode,UiCtxProjectOpened,project-opened,,notation
+add-fretboard-diagram,Add fretboard diagram,Add fretboard diagram,UiCtxProjectOpened,project-focused,,notation
+realize-chord-symbols,Realize chord symbols,Realize chord symbols,UiCtxProjectOpened,project-opened,,notation
+extend-to-next-note,Extend to next note,Extend to next note,UiCtxProjectOpened,project-opened,Alt+W,notation
+time-delete,Remove selected range,Delete selected measures,UiCtxProjectOpened,project-opened,"Ctrl+Del, Ctrl+Backspace",notation
+slash-fill,Fill with slashes,Fill with slashes,UiCtxProjectOpened,project-opened,,notation
+slash-rhythm,Toggle rhythmic slash notation,Toggle rhythmic slash notation,UiCtxProjectOpened,project-opened,,notation
+pitch-spell,Optimize enharmonic spelling,Optimize enharmonic spelling,UiCtxProjectOpened,project-opened,,notation
+pitch-spell-sharps,Respell pitches with sharps,Respell pitches with sharps,UiCtxProjectOpened,project-opened,,notation
+pitch-spell-flats,Respell pitches with flats,Respell pitches with flats,UiCtxProjectOpened,project-opened,,notation
+reset-groupings,Regroup rhythms,Regroup rhythms,UiCtxProjectOpened,project-opened,,notation
+resequence-rehearsal-marks,Resequence rehearsal marks,Resequence rehearsal marks,UiCtxProjectOpened,project-opened,,notation
+unroll-repeats,Unroll repeats,Unroll repeats,UiCtxProjectOpened,project-opened,,notation
+copy-lyrics-to-clipboard,Copy lyrics to clipboard,Copy lyrics,UiCtxProjectOpened,project-opened,,notation
+del-empty-measures,Remove empty trailing measures,Remove empty trailing measures,UiCtxProjectOpened,project-opened,,notation
+parts,Parts,Manage parts,UiCtxProjectOpened,project-opened,,notation
+view-mode-page,Page view,Display page view,UiCtxProjectOpened,project-opened,,notation
+view-mode-float,Floating,Floating,UiCtxProjectOpened,project-opened,,notation
+view-mode-continuous,Continuous view (horizontal),Display continuous view (horizontal),UiCtxProjectOpened,project-opened,,notation
+view-mode-single,Continuous view (vertical),Display continuous view (vertical),UiCtxProjectOpened,project-opened,,notation
+find,Find / Go to,Find / Go to,UiCtxProjectOpened,project-opened,Find,notation
+staff-properties,Staff/Part properties…,Staff/Part properties,UiCtxProjectOpened,project-opened,,notation
+staff-text-properties,Staff text properties…,Staff text properties,UiCtxProjectOpened,project-opened,,notation
+system-text-properties,System text properties…,System text properties,UiCtxProjectOpened,project-opened,,notation
+measure-properties,Measure properties…,Measure properties,UiCtxProjectOpened,project-opened,,notation
+measures-per-system,Measures per system…,Measures per system,UiCtxProjectOpened,project-opened,,notation
+voice-x12,Exchange voice 1-2,Exchange voice 1-2,UiCtxProjectOpened,project-opened,,notation
+voice-x13,Exchange voice 1-3,Exchange voice 1-3,UiCtxProjectOpened,project-opened,,notation
+voice-x14,Exchange voice 1-4,Exchange voice 1-4,UiCtxProjectOpened,project-opened,,notation
+voice-x23,Exchange voice 2-3,Exchange voice 2-3,UiCtxProjectOpened,project-opened,,notation
+voice-x24,Exchange voice 2-4,Exchange voice 2-4,UiCtxProjectOpened,project-opened,,notation
+voice-x34,Exchange voice 3-4,Exchange voice 3-4,UiCtxProjectOpened,project-opened,,notation
+system-break,Add/remove system break,Add/remove system break,UiCtxProjectOpened,project-focused,"Return, Enter",notation
+page-break,Add/remove page break,Add/remove page break,UiCtxProjectOpened,project-opened,"Ctrl+Return, Ctrl+Enter",notation
+apply-system-lock,Add/remove system lock,Add/remove system lock,UiCtxProjectOpened,project-focused,"Alt+Return, Alt+Enter",notation
+move-measure-to-prev-system,Move measure to previous system,Move measure to previous system,UiCtxProjectOpened,project-focused,Alt+Up,notation
+move-measure-to-next-system,Move measure to next system,Move measure to next system,UiCtxProjectOpened,project-focused,Alt+Down,notation
+make-into-system,Create system from selection,Create system from selection,UiCtxProjectOpened,project-focused,Alt+S,notation
+section-break,Add/remove section break,Add/remove section break,UiCtxProjectOpened,project-opened,,notation
+split-measure,Split measure before selected note/rest,Split measure before selected note/rest,UiCtxProjectOpened,project-opened,,notation
+join-measures,Join selected measures,Join selected measures,UiCtxProjectOpened,project-opened,,notation
+insert-measure,Insert one measure before selection,Insert one measure before selection,UiCtxProjectOpened,project-opened,Ins,notation
+insert-measures,Insert before selection…,Insert measures before selection,UiCtxProjectOpened,project-opened,Ctrl+Ins,notation
+insert-measures-after-selection,Insert after selection…,Insert measures after selection,UiCtxProjectOpened,project-opened,,notation
+insert-measures-at-start-of-score,Insert at start of score…,Insert measures at start of score,UiCtxProjectOpened,project-opened,,notation
+append-measure,Insert one measure at end of score,Insert one measure at end of score,UiCtxProjectOpened,project-opened,Ctrl+B,notation
+append-measures,Insert at end of score…,Insert measures at end of score,UiCtxProjectOpened,project-opened,Alt+Shift+B,notation
+insert-hbox,Insert horizontal frame,Insert horizontal frame,UiCtxProjectOpened,project-opened,,notation
+insert-vbox,Insert vertical frame,Insert vertical frame,UiCtxProjectOpened,project-opened,,notation
+insert-textframe,Insert text frame,Insert text frame,UiCtxProjectOpened,project-opened,,notation
+insert-fretframe,Insert fretboard diagram legend,Insert fretboard diagram legend,UiCtxProjectOpened,project-opened,,notation
+append-hbox,Horizontal frame,Insert horizontal frame at end of score,UiCtxProjectOpened,project-opened,,notation
+append-vbox,Vertical frame,Insert vertical frame at end of score,UiCtxProjectOpened,project-opened,,notation
+append-textframe,Text frame,Insert text frame at end of score,UiCtxProjectOpened,project-opened,,notation
+append-fretframe,Fretboard diagram legend,Insert fretboard diagram legend at end of score,UiCtxProjectOpened,project-opened,,notation
+acciaccatura,Acciaccatura,Add grace note: acciaccatura,UiCtxProjectOpened,project-opened,"/, Num+/",notation
+appoggiatura,Appoggiatura,Add grace note: appoggiatura,UiCtxProjectOpened,project-opened,,notation
+grace4,Grace: quarter,Add grace note: quarter,UiCtxProjectOpened,project-opened,,notation
+grace16,Grace: 16th,Add grace note: 16th,UiCtxProjectOpened,project-opened,,notation
+grace32,Grace: 32nd,Add grace note: 32nd,UiCtxProjectOpened,project-opened,,notation
+grace8after,Grace: 8th after,Add grace note: eighth after,UiCtxProjectOpened,project-opened,,notation
+grace16after,Grace: 16th after,Add grace note: 16th after,UiCtxProjectOpened,project-opened,,notation
+grace32after,Grace: 32nd after,Add grace note: 32nd after,UiCtxProjectOpened,project-opened,,notation
+beam-auto,Auto beam,Auto beam,UiCtxProjectOpened,project-opened,,notation
+beam-none,No beam,No beam,UiCtxProjectOpened,project-opened,,notation
+beam-break-left,Break beam left,Break beam left,UiCtxProjectOpened,project-opened,,notation
+beam-break-inner-8th,Break inner beams (8th),Break inner beams (eighth),UiCtxProjectOpened,project-opened,,notation
+beam-break-inner-16th,Break inner beams (16th),Break inner beams (16th),UiCtxProjectOpened,project-opened,,notation
+beam-join,Join beams,Join beams,UiCtxProjectOpened,project-opened,,notation
+beam-feathered-decelerate,"Feathered beam, decelerate",Add feathered beam: decelerate,UiCtxProjectOpened,project-opened,,notation
+beam-feathered-accelerate,"Feathered beam, accelerate",Add feathered beam: accelerate,UiCtxProjectOpened,project-opened,,notation
+add-brackets,Add brackets to accidental,Add brackets to accidental,UiCtxProjectOpened,project-opened,,notation
+add-braces,Add braces to element,Add braces to element,UiCtxProjectOpened,project-opened,,notation
+add-parentheses,Add parentheses to element,Add parentheses to element,UiCtxProjectOpened,project-opened,Shift+9,notation
+interval1,Unison,Enter interval: unison,UiCtxProjectOpened,project-opened,Alt+1,notation
+interval2,Second above,Enter interval: second above,UiCtxProjectOpened,project-opened,Alt+2,notation
+interval3,Third above,Enter interval: third above,UiCtxProjectOpened,project-opened,Alt+3,notation
+interval4,Fourth above,Enter interval: fourth above,UiCtxProjectOpened,project-opened,Alt+4,notation
+interval5,Fifth above,Enter interval: fifth above,UiCtxProjectOpened,project-opened,Alt+5,notation
+interval6,Sixth above,Enter interval: sixth above,UiCtxProjectOpened,project-opened,Alt+6,notation
+interval7,Seventh above,Enter interval: seventh above,UiCtxProjectOpened,project-opened,Alt+7,notation
+interval8,Octave above,Enter interval: octave above,UiCtxProjectOpened,project-opened,Alt+8,notation
+interval9,Ninth above,Enter interval: ninth above,UiCtxProjectOpened,project-opened,Alt+9,notation
+interval10,Tenth above,Enter interval: tenth above,UiCtxProjectOpened,project-opened,Alt+0,notation
+interval-2,Second below,Enter interval: second below,UiCtxProjectOpened,project-opened,Alt+Shift+2,notation
+interval-3,Third below,Enter interval: third below,UiCtxProjectOpened,project-opened,Alt+Shift+3,notation
+interval-4,Fourth below,Enter interval: fourth below,UiCtxProjectOpened,project-opened,Alt+Shift+4,notation
+interval-5,Fifth below,Enter interval: fifth below,UiCtxProjectOpened,project-opened,Alt+Shift+5,notation
+interval-6,Sixth below,Enter interval: sixth below,UiCtxProjectOpened,project-opened,Alt+Shift+6,notation
+interval-7,Seventh below,Enter interval: seventh below,UiCtxProjectOpened,project-opened,Alt+Shift+7,notation
+interval-8,Octave below,Enter interval: octave below,UiCtxProjectOpened,project-opened,Alt+Shift+8,notation
+interval-9,Ninth below,Enter interval: ninth below,UiCtxProjectOpened,project-opened,Alt+Shift+9,notation
+interval-10,Tenth below,Enter interval: tenth below,UiCtxProjectOpened,project-opened,Alt+Shift+0,notation
+note-c,C,Enter note C,UiCtxProjectOpened,project-opened,C,notation
+note-d,D,Enter note D,UiCtxProjectOpened,project-opened,D,notation
+note-e,E,Enter note E,UiCtxProjectOpened,project-opened,E,notation
+note-f,F,Enter note F,UiCtxProjectOpened,project-opened,F,notation
+note-g,G,Enter note G,UiCtxProjectOpened,project-opened,G,notation
+note-a,A,Enter note A,UiCtxProjectOpened,project-opened,A,notation
+note-b,B,Enter note B,UiCtxProjectOpened,project-opened,"B, H",notation
+chord-c,Add C to chord,Add note C to chord,UiCtxProjectOpened,project-opened,Shift+C,notation
+chord-d,Add D to chord,Add note D to chord,UiCtxProjectOpened,project-opened,Shift+D,notation
+chord-e,Add E to chord,Add note E to chord,UiCtxProjectOpened,project-opened,Shift+E,notation
+chord-f,Add F to chord,Add note F to chord,UiCtxProjectOpened,project-opened,Shift+F,notation
+chord-g,Add G to chord,Add note G to chord,UiCtxProjectOpened,project-opened,Shift+G,notation
+chord-a,Add A to chord,Add note A to chord,UiCtxProjectOpened,project-opened,Shift+A,notation
+chord-b,Add B to chord,Add note B to chord,UiCtxProjectOpened,project-opened,"Shift+B, Shift+H",notation
+insert-c,Insert C,,UiCtxProjectOpened,project-opened,Ctrl+Shift+C,notation
+insert-d,Insert D,,UiCtxProjectOpened,project-opened,Ctrl+Shift+D,notation
+insert-e,Insert E,,UiCtxProjectOpened,project-opened,Ctrl+Shift+E,notation
+insert-f,Insert F,,UiCtxProjectOpened,project-opened,Ctrl+Shift+F,notation
+insert-g,Insert G,,UiCtxProjectOpened,project-opened,Ctrl+Shift+G,notation
+insert-a,Insert A,,UiCtxProjectOpened,project-opened,Ctrl+Shift+A,notation
+insert-b,Insert B,,UiCtxProjectOpened,project-opened,"Ctrl+Shift+B, Ctrl+Shift+H",notation
+rest,Rest,Enter rest,UiCtxProjectOpened,notation-not-note-input-staff-tab,"0, Num+0",notation
+rest-TAB,Rest (TAB),Enter rest (TAB),UiCtxProjectOpened,notation-note-input-staff-tab,;,notation
+fret-0,Fret 0 (TAB),Enter TAB: fret 0,UiCtxProjectOpened,notation-note-input-staff-tab,"0, A",notation
+fret-1,Fret 1 (TAB),Enter TAB: fret 1,UiCtxProjectOpened,notation-note-input-staff-tab,"1, B",notation
+fret-2,Fret 2 (TAB),Enter TAB: fret 2,UiCtxProjectOpened,notation-note-input-staff-tab,"2, C",notation
+fret-3,Fret 3 (TAB),Enter TAB: fret 3,UiCtxProjectOpened,notation-note-input-staff-tab,"3, D",notation
+fret-4,Fret 4 (TAB),Enter TAB: fret 4,UiCtxProjectOpened,notation-note-input-staff-tab,"4, E",notation
+fret-5,Fret 5 (TAB),Enter TAB: fret 5,UiCtxProjectOpened,notation-note-input-staff-tab,"5, F",notation
+fret-6,Fret 6 (TAB),Enter TAB: fret 6,UiCtxProjectOpened,notation-note-input-staff-tab,"6, G",notation
+fret-7,Fret 7 (TAB),Enter TAB: fret 7,UiCtxProjectOpened,notation-note-input-staff-tab,"7, H",notation
+fret-8,Fret 8 (TAB),Enter TAB: fret 8,UiCtxProjectOpened,notation-note-input-staff-tab,"8, J",notation
+fret-9,Fret 9 (TAB),Enter TAB: fret 9,UiCtxProjectOpened,notation-note-input-staff-tab,"9, K",notation
+fret-10,Fret 10 (TAB),Enter TAB: fret 10,UiCtxProjectOpened,notation-note-input-staff-tab,,notation
+fret-11,Fret 11 (TAB),Enter TAB: fret 11,UiCtxProjectOpened,notation-note-input-staff-tab,,notation
+fret-12,Fret 12 (TAB),Enter TAB: fret 12,UiCtxProjectOpened,notation-note-input-staff-tab,,notation
+fret-13,Fret 13 (TAB),Enter TAB: fret 13,UiCtxProjectOpened,notation-note-input-staff-tab,,notation
+fret-14,Fret 14 (TAB),Enter TAB: fret 14,UiCtxProjectOpened,notation-note-input-staff-tab,,notation
+add-8va,Ottava 8va alta,Add ottava 8va alta,UiCtxProjectOpened,project-opened,,notation
+add-8vb,Ottava 8va bassa,Add ottava 8va bassa,UiCtxProjectOpened,project-opened,,notation
+add-dynamic,Dynamic,Add dynamic,UiCtxProjectOpened,project-opened,Ctrl+D,notation
+add-hairpin,Crescendo,Add hairpin: crescendo,UiCtxProjectOpened,project-opened,"Shift+,",notation
+add-hairpin-reverse,Diminuendo,Add hairpin: diminuendo,UiCtxProjectOpened,project-opened,Shift+.,notation
+add-noteline,Note-anchored line,Add note-anchored line,UiCtxProjectOpened,project-opened,,notation
+chord-tie,Add tied note to chord,,UiCtxProjectOpened,project-opened,Alt++,notation
+add-image,Image,,UiCtxProjectOpened,project-focused,,notation
+title-text,Title,Add text: title,UiCtxProjectOpened,project-opened,,notation
+subtitle-text,Subtitle,Add text: subtitle,UiCtxProjectOpened,project-opened,,notation
+composer-text,Composer,Add text: composer,UiCtxProjectOpened,project-opened,,notation
+poet-text,Lyricist,Add text: lyricist,UiCtxProjectOpened,project-opened,,notation
+part-text,Part name,Add text: part name,UiCtxProjectOpened,project-opened,,notation
+frame-text,Text,Add frame text,UiCtxProjectOpened,project-opened,,notation
+system-text,System text,Add text: system text,UiCtxProjectOpened,project-opened,Ctrl+Shift+T,notation
+staff-text,Staff text,Add text: staff text,UiCtxProjectOpened,project-opened,Ctrl+T,notation
+expression-text,Expression text,Add text: expression text,UiCtxProjectOpened,project-opened,Ctrl+E,notation
+rehearsalmark-text,Rehearsal mark,Add text: rehearsal mark,UiCtxProjectOpened,project-opened,Ctrl+M,notation
+instrument-change-text,Instrument change,Add text: instrument change,UiCtxProjectOpened,project-opened,,notation
+fingering-text,Fingering,Add text: fingering,UiCtxProjectOpened,project-opened,,notation
+sticking-text,Sticking,Add text: sticking,UiCtxProjectOpened,project-opened,,notation
+chord-text,Chord symbol,Add text: chord symbol,UiCtxProjectOpened,project-opened,Ctrl+K,notation
+roman-numeral-text,Roman numeral analysis,Add text: Roman numeral analysis,UiCtxProjectOpened,project-opened,,notation
+nashville-number-text,Nashville number,Add text: Nashville number,UiCtxProjectOpened,project-opened,,notation
+lyrics,Lyrics,Add text: lyrics,UiCtxProjectOpened,project-opened,Ctrl+L,notation
+figured-bass,Figured bass,Add text: figured bass,UiCtxProjectOpened,project-opened,Ctrl+G,notation
+tempo,Tempo marking,Add text: tempo marking,UiCtxProjectOpened,project-opened,Alt+Shift+T,notation
+duplet,Duplet,Enter tuplet: duplet,UiCtxProjectOpened,project-focused,Ctrl+2,notation
+triplet,Triplet,Enter tuplet: triplet,UiCtxProjectOpened,project-focused,Ctrl+3,notation
+quadruplet,Quadruplet,Enter tuplet: quadruplet,UiCtxProjectOpened,project-focused,Ctrl+4,notation
+quintuplet,Quintuplet,Enter tuplet: quintuplet,UiCtxProjectOpened,project-focused,Ctrl+5,notation
+sextuplet,Sextuplet,Enter tuplet: sextuplet,UiCtxProjectOpened,project-focused,Ctrl+6,notation
+septuplet,Septuplet,Enter tuplet: septuplet,UiCtxProjectOpened,project-focused,Ctrl+7,notation
+octuplet,Octuplet,Enter tuplet: octuplet,UiCtxProjectOpened,project-focused,Ctrl+8,notation
+nonuplet,Nonuplet,Enter tuplet: nonuplet,UiCtxProjectOpened,project-focused,Ctrl+9,notation
+tuplet-dialog,Other…,Enter tuplet: other,UiCtxProjectOpened,project-focused,,notation
+stretch-,Decrease layout stretch,Decrease layout stretch,UiCtxProjectOpened,project-opened,{,notation
+stretch+,Increase layout stretch,Increase layout stretch,UiCtxProjectOpened,project-opened,},notation
+reset-stretch,Reset layout stretch,Reset layout stretch,UiCtxProjectOpened,project-opened,,notation
+reset-text-style-overrides,Reset text style overrides,Reset all text style overrides to default,UiCtxProjectOpened,project-opened,,notation
+reset-beammode,Reset beams,Reset beams to default grouping,UiCtxProjectOpened,project-opened,,notation
+reset,Reset shapes and positions,Reset shapes and positions,UiCtxProjectOpened,project-opened,Ctrl+R,notation
+reset-to-default-layout,Reset entire score to default layout,Reset entire score to default layout,UiCtxProjectOpened,project-opened,,notation
+zoomin,Zoom in,Zoom in,UiCtxProjectOpened,project-opened,"Ctrl++, Ctrl+=",notation
+zoomout,Zoom out,Zoom out,UiCtxProjectOpened,project-opened,"Ctrl+-, Ctrl+Shift+-",notation
+zoom100,Zoom to 100%,Zoom to 100%,UiCtxProjectOpened,project-opened,Ctrl+0,notation
+zoom-page-width,Zoom to page width,Zoom to page width,UiCtxProjectOpened,project-opened,,notation
+zoom-whole-page,Zoom to whole page,Zoom to whole page,UiCtxProjectOpened,project-opened,,notation
+zoom-two-pages,Zoom to two pages,Zoom to two pages,UiCtxProjectOpened,project-opened,,notation
+get-location,Accessibility: Get location,Accessibility: get location,UiCtxProjectOpened,project-opened,Shift+L,notation
+edit-element,Edit element,Edit element,UiCtxProjectOpened,project-opened,"F2, Alt+Shift+E",notation
+select-prev-measure,Select to beginning of measure,Select to beginning of measure,UiCtxProjectOpened,project-opened,Ctrl+Shift+Left,notation
+select-next-measure,Select to end of measure,Select to end of measure,UiCtxProjectOpened,project-opened,Ctrl+Shift+Right,notation
+select-begin-line,Select to beginning of line,Select to beginning of line,UiCtxProjectOpened,project-opened,Shift+Home,notation
+select-end-line,Select to end of line,Select to end of line,UiCtxProjectOpened,project-opened,Shift+End,notation
+select-begin-score,Select to beginning of score,Select to beginning of score,UiCtxProjectOpened,project-opened,Ctrl+Shift+Home,notation
+select-end-score,Select to end of score,Select to end of score,UiCtxProjectOpened,project-opened,Ctrl+Shift+End,notation
+select-staff-above,Add staff above to selection,Add to selection: staff above,UiCtxProjectOpened,project-opened,Shift+Up,notation
+select-staff-below,Add staff below to selection,Add to selection: staff below,UiCtxProjectOpened,project-opened,Shift+Down,notation
+scr-prev,Screen: Previous,Jump to previous screen,UiCtxProjectOpened,project-opened,PgUp,notation
+scr-next,Screen: Next,Jump to next screen,UiCtxProjectOpened,project-opened,PgDown,notation
+page-prev,Page: Previous,Jump to previous page,UiCtxProjectOpened,project-opened,Ctrl+PgUp,notation
+page-next,Page: Next,Jump to next page,UiCtxProjectOpened,project-opened,Ctrl+PgDown,notation
+page-top,Page: Top of first,Jump to top of first page,UiCtxProjectOpened,project-opened,Home,notation
+page-end,Page: Bottom of last,Jump to bottom of last page,UiCtxProjectOpened,project-opened,End,notation
+help,Context sensitive help,,UiCtxProjectOpened,project-opened,F1,notation
+repeat-sel,Repeat selection,Repeat selection,UiCtxProjectOpened,project-opened,R,notation
+toggle-score-lock,Lock/unlock all systems,Lock/unlock all systems,UiCtxProjectOpened,project-opened,Ctrl+Alt+L,notation
+toggle-system-lock,Lock/unlock selected system(s),Lock/unlock selected system(s),UiCtxProjectOpened,project-opened,Alt+L,notation
+enh-both,Change enharmonic spelling (concert and transposed pitch),Change enharmonic spelling (concert and transposed pitch),UiCtxProjectOpened,project-opened,J,notation
+enh-current,Change enharmonic spelling (current pitch mode only),Change enharmonic spelling (current pitch mode only),UiCtxProjectOpened,project-opened,Ctrl+J,notation
+flip,Flip direction,Flip direction,UiCtxProjectOpened,project-opened,X,notation
+flip-horizontally,Flip horizontally,Flip horizontally,UiCtxProjectOpened,project-opened,Alt+X,notation
+concert-pitch,Concert pitch,Toggle concert pitch,UiCtxProjectOpened,project-opened,,notation
+next-word,Next word,Go to next word,UiCtxProjectFocused,notation-text-editing,Space,notation
+next-text-element,Next text element,Go to next text element,UiCtxProjectFocused,notation-text-editing,Right,notation
+prev-text-element,Previous text element,Go to previous text element,UiCtxProjectFocused,notation-text-editing,"Shift+Space, Left, Backspace",notation
+next-beat-TEXT,Advance cursor: next beat (chord symbols),Advance cursor: next beat (chord symbols),UiCtxProjectFocused,project-opened,;,notation
+prev-beat-TEXT,Advance cursor: previous beat (chord symbols),Advance cursor: previous beat (chord symbols),UiCtxProjectFocused,project-opened,Shift+;,notation
+advance-longa,Advance cursor: longa (chord symbols/figured bass),Advance cursor: longa (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+9,notation
+advance-breve,Advance cursor: breve (chord symbols/figured bass),Advance cursor: breve (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+8,notation
+advance-1,Advance cursor: whole note (chord symbols/figured bass),Advance cursor: whole note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+7,notation
+advance-2,Advance cursor: half note (chord symbols/figured bass),Advance cursor: half note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+6,notation
+advance-4,Advance cursor: quarter note (chord symbols/figured bass),Advance cursor: quarter note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+5,notation
+advance-8,Advance cursor: eighth note (chord symbols/figured bass),Advance cursor: eighth note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+4,notation
+advance-16,Advance cursor: 16th note (chord symbols/figured bass),Advance cursor: 16th note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+3,notation
+advance-32,Advance cursor: 32nd note (chord symbols/figured bass),Advance cursor: 32nd note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+2,notation
+advance-64,Advance cursor: 64th note (chord symbols/figured bass),Advance cursor: 64th note (chord symbols/figured bass),UiCtxProjectFocused,project-opened,Ctrl+1,notation
+next-lyric-verse,Next lyric verse,Move text/go to next lyric verse,UiCtxProjectOpened,notation-text-editing,Down,notation
+prev-lyric-verse,Previous lyric verse,Move text/go to previous lyric verse,UiCtxProjectOpened,notation-text-editing,Up,notation
+next-syllable,Next syllable,Lyrics: enter hyphen,UiCtxProjectOpened,notation-text-editing,"-, Num+-",notation
+add-melisma,Add extension line,Lyrics: enter extension line,UiCtxProjectOpened,notation-text-editing,Shift+-,notation
+add-lyric-verse,Add lyrics verse,Add lyrics verse,UiCtxProjectOpened,project-opened,"Return, Enter",notation
+text-b,Bold face,Format text: bold,UiCtxProjectOpened,notation-text-editing,Ctrl+B,notation
+text-i,Italic,Format text: italic,UiCtxProjectOpened,notation-text-editing,Ctrl+I,notation
+text-u,Underline,Format text: underline,UiCtxProjectOpened,notation-text-editing,Ctrl+U,notation
+text-s,Strikethrough,Format text: strikethrough,UiCtxProjectOpened,notation-text-editing,,notation
+text-sub,Subscript,Format text: subscript,UiCtxProjectOpened,notation-text-editing,,notation
+text-sup,Superscript,Format text: superscript,UiCtxProjectOpened,notation-text-editing,,notation
+pitch-up-diatonic,Diatonic pitch up,Move pitch up diatonically,UiCtxProjectOpened,project-opened,Alt+Shift+Up,notation
+pitch-down-diatonic,Diatonic pitch down,Move pitch down diatonically,UiCtxProjectOpened,project-opened,Alt+Shift+Down,notation
+top-staff,Go to top staff,Go to top staff,UiCtxProjectOpened,project-focused,,notation
+empty-trailing-measure,Go to first empty trailing measure,Go to first empty trailing measure,UiCtxProjectOpened,project-opened,,notation
+mirror-note,Mirror notehead,Mirror notehead,UiCtxProjectOpened,project-opened,Shift+X,notation
+add-turn,Toggle turn,Add ornament: turn,UiCtxProjectOpened,project-opened,,notation
+add-turn-inverted,Toggle inverted turn,Add ornament: inverted turn,UiCtxProjectOpened,project-opened,,notation
+add-turn-slash,Toggle turn with slash,Add ornament: turn with slash,UiCtxProjectOpened,project-opened,,notation
+add-turn-up,Toggle vertical turn,Add ornament: vertical turn,UiCtxProjectOpened,project-opened,,notation
+add-turn-inverted-up,Toggle vertical inverted turn,Add ornament: vertical inverted turn,UiCtxProjectOpened,project-opened,,notation
+add-trill,Toggle trill,Add ornament: trill,UiCtxProjectOpened,project-opened,,notation
+add-short-trill,Toggle short trill,Add ornament: short trill,UiCtxProjectOpened,project-opened,,notation
+add-mordent,Toggle mordent,Add ornament: mordent,UiCtxProjectOpened,project-opened,,notation
+add-haydn,Toggle Haydn ornament,Add ornament: Haydn ornament,UiCtxProjectOpened,project-opened,,notation
+add-tremblement,Toggle tremblement,Add ornament: tremblement,UiCtxProjectOpened,project-opened,,notation
+add-prall-mordent,Toggle prall mordent,Add ornament: prall mordent,UiCtxProjectOpened,project-opened,,notation
+add-shake,Toggle shake,Add ornament: shake,UiCtxProjectOpened,project-opened,,notation
+add-shake-muffat,Toggle shake (Muffat),Add ornament: shake (Muffat),UiCtxProjectOpened,project-opened,,notation
+add-tremblement-couperin,Toggle tremblement appuyé (Couperin),Add ornament: tremblement appuyé (Couperin),UiCtxProjectOpened,project-opened,,notation
+add-up-bow,Toggle up bow,Add bowing: up bow,UiCtxProjectOpened,project-opened,,notation
+add-down-bow,Toggle down bow,Add bowing: down bow,UiCtxProjectOpened,project-opened,,notation
+reset-style,Reset style,Reset all style values to default,UiCtxProjectOpened,project-opened,,notation
+clef-violin,Add treble clef,Add clef: treble,UiCtxProjectOpened,project-opened,,notation
+clef-bass,Add bass clef,Add clef: bass,UiCtxProjectOpened,project-opened,,notation
+sharp2-post,Add double-sharp,Add accidental: double-sharp,UiCtxProjectOpened,project-opened,,notation
+sharp-post,Add sharp,Add accidental: sharp,UiCtxProjectOpened,project-opened,,notation
+nat-post,Add natural,Add accidental: natural,UiCtxProjectOpened,project-opened,,notation
+flat-post,Add flat,Add accidental: flat,UiCtxProjectOpened,project-opened,,notation
+flat2-post,Add double-flat,Add accidental: double-flat,UiCtxProjectOpened,project-opened,,notation
+transpose-up,Transpose up,Transpose up a semitone,UiCtxProjectOpened,project-opened,,notation
+transpose-down,Transpose down,Transpose down a semitone,UiCtxProjectOpened,project-opened,,notation
+pitch-up-diatonic-alterations,Diatonic pitch up (keep degree alterations),Move pitch up diatonically (keep degree alterations),UiCtxProjectOpened,project-opened,,notation
+pitch-down-diatonic-alterations,Diatonic pitch down (keep degree alterations),Move pitch down diatonically (keep degree alterations),UiCtxProjectOpened,project-opened,,notation
+full-measure-rest,Full measure rest,Insert full measure rest,UiCtxProjectOpened,project-opened,"Ctrl+Shift+Del, Ctrl+Shift+Backspace",notation
+toggle-mmrest,Toggle multimeasure rests,Toggle multimeasure rests,UiCtxProjectOpened,project-opened,Ctrl+Shift+M,notation
+toggle-hide-empty,Toggle empty staves,Show/hide empty staves,UiCtxProjectOpened,project-opened,,notation
+set-visible,Set visible,Make selected element(s) visible,UiCtxProjectOpened,project-opened,,notation
+unset-visible,Set invisible,Make selected element(s) invisible,UiCtxProjectOpened,project-opened,,notation
+toggle-autoplace,Toggle automatic placement for selected elements,Toggle automatic placement for selected elements,UiCtxProjectOpened,project-opened,,notation
+autoplace-enabled,Toggle automatic placement for entire score,Toggle automatic placement for entire score,UiCtxProjectOpened,project-opened,,notation
+string-above,String above (TAB),Go to string above (TAB),UiCtxProjectOpened,notation-note-input-staff-tab,Up,notation
+string-below,String below (TAB),Go to string below (TAB),UiCtxProjectOpened,notation-note-input-staff-tab,Down,notation
+note-input,Note input,Toggle note input mode,UiCtxProjectOpened,project-opened,,notation
+toggle-insert-mode,Insert/overwrite,Toggle note input mode: insert/overwrite,UiCtxProjectOpened,project-opened,Ctrl+I,notation
+note-input-by-note-name,Input by note name,Toggle note input mode: input by note name,UiCtxProjectOpened,project-opened,N,notation
+note-input-by-duration,Input by duration,Toggle note input mode: input by duration,UiCtxProjectOpened,project-opened,M,notation
+note-input-rhythm,Rhythm only (not pitch),Toggle note input mode: rhythm only (not pitch),UiCtxProjectOpened,project-opened,,notation
+note-input-repitch,Re-pitch existing notes,Toggle note input mode: re-pitch existing notes,UiCtxProjectOpened,project-opened,Ctrl+Shift+I,notation
+note-input-realtime-auto,Real-time (metronome),Toggle note input mode: real-time (metronome),UiCtxProjectOpened,project-opened,,notation
+note-input-realtime-manual,Real-time (foot pedal),Toggle note input mode: real-time (foot pedal),UiCtxProjectOpened,project-opened,,notation
+note-input-timewise,Insert,Toggle note input mode: insert (increases measure duration),UiCtxProjectOpened,project-opened,,notation
+realtime-advance,Real-time advance,Real-time advance,UiCtxProjectOpened,project-opened,Enter,notation
+note-longa,Longa,Set duration: longa,UiCtxProjectOpened,notation-not-note-input-staff-tab,"9, Num+9",notation
+note-breve,Double whole note,Set duration: double whole note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"8, Num+8",notation
+pad-note-1,Whole note,Set duration: whole note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"7, Num+7",notation
+pad-note-2,Half note,Set duration: half note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"6, Num+6",notation
+pad-note-4,Quarter note,Set duration: quarter note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"5, Num+5",notation
+pad-note-8,Eighth note,Set duration: eighth note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"4, Num+4",notation
+pad-note-16,16th note,Set duration: 16th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"3, Num+3",notation
+pad-note-32,32nd note,Set duration: 32nd note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"2, Num+2",notation
+pad-note-64,64th note,Set duration: 64th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,"1, Num+1",notation
+pad-note-128,128th note,Set duration: 128th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,,notation
+pad-note-256,256th note,Set duration: 256th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,,notation
+pad-note-512,512th note,Set duration: 512th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,,notation
+pad-note-1024,1024th note,Set duration: 1024th note,UiCtxProjectOpened,notation-not-note-input-staff-tab,,notation
+pad-note-1-TAB,Whole note (TAB),Set duration: whole note (TAB),UiCtxProjectOpened,project-opened,"Shift+7, Num+7",notation
+pad-note-2-TAB,Half note (TAB),Set duration: half note (TAB),UiCtxProjectOpened,project-opened,"Shift+6, Num+6",notation
+pad-note-4-TAB,Quarter note (TAB),Set duration: quarter note (TAB),UiCtxProjectOpened,project-opened,"Shift+5, Num+5",notation
+pad-note-8-TAB,Eighth note (TAB),Set duration: eighth note (TAB),UiCtxProjectOpened,project-opened,"Shift+4, Num+4",notation
+pad-note-16-TAB,16th note (TAB),Set duration: 16th note (TAB),UiCtxProjectOpened,project-opened,"Shift+3, Num+3",notation
+pad-note-32-TAB,32nd note (TAB),Set duration: 32nd note (TAB),UiCtxProjectOpened,project-opened,"Shift+2, Num+2",notation
+pad-note-64-TAB,64th note (TAB),Set duration: 64th note (TAB),UiCtxProjectOpened,project-opened,"Shift+1, Num+1",notation
+pad-note-128-TAB,128th note (TAB),Set duration: 128th note (TAB),UiCtxProjectOpened,project-opened,"Shift+0, Num+0",notation
+pad-note-256-TAB,256th note (TAB),Set duration: 256th note (TAB),UiCtxProjectOpened,project-opened,,notation
+pad-note-512-TAB,512th note (TAB),Set duration: 512th note (TAB),UiCtxProjectOpened,project-opened,,notation
+pad-note-1024-TAB,1024th note (TAB),Set duration: 1024th note (TAB),UiCtxProjectOpened,project-opened,,notation
+pad-dot,Augmentation dot,Toggle duration dot,UiCtxProjectOpened,project-opened,"., Num+., Num+,",notation
+pad-dot2,Double augmentation dot,Toggle duration dot: double,UiCtxProjectOpened,project-opened,,notation
+pad-dot3,Triple augmentation dot,Toggle duration dot: triple,UiCtxProjectOpened,project-opened,,notation
+pad-dot4,Quadruple augmentation dot,Toggle duration dot: quadruple,UiCtxProjectOpened,project-opened,,notation
+pad-rest,Rest,Toggle rest,UiCtxProjectOpened,project-opened,,notation
+next-segment-element,Accessibility: Next segment element,Select next in-staff element,UiCtxProjectOpened,project-opened,Ctrl+Alt+Shift+Right,notation
+prev-segment-element,Accessibility: Previous segment element,Select previous in-staff element,UiCtxProjectOpened,project-opened,Ctrl+Alt+Shift+Left,notation
+flat,Toggle flat,Toggle accidental: flat,UiCtxProjectOpened,project-opened,"-, Num+-",notation
+flat2,Toggle double-flat,Toggle accidental: double-flat,UiCtxProjectOpened,project-opened,,notation
+nat,Toggle natural,Toggle accidental: natural,UiCtxProjectOpened,project-opened,=,notation
+sharp,Toggle sharp,Toggle accidental: sharp,UiCtxProjectOpened,project-opened,"+, Num++",notation
+sharp2,Toggle double-sharp,Toggle accidental: double-sharp,UiCtxProjectOpened,project-opened,,notation
+tie,Tie,Add tied note,UiCtxProjectOpened,project-opened,T,notation
+lv,Laissez vibrer,Add laissez vibrer,UiCtxProjectOpened,project-opened,,notation
+add-slur,Slur,Add slur,UiCtxProjectOpened,project-opened,S,notation
+add-marcato,Marcato,Add articulation: marcato,UiCtxProjectOpened,project-opened,Shift+O,notation
+add-sforzato,Accent,Add articulation: accent,UiCtxProjectOpened,project-opened,Shift+V,notation
+add-tenuto,Tenuto,Add articulation: tenuto,UiCtxProjectOpened,project-opened,Shift+N,notation
+add-staccato,Staccato,Add articulation: staccato,UiCtxProjectOpened,project-opened,Shift+S,notation
+cross-staff-beaming,Cross-staff beaming,,UiCtxProjectOpened,project-opened,,notation
+tuplet,Tuplet,,UiCtxProjectOpened,project-opened,,notation
+voice-1,Voice 1,Use voice 1,UiCtxProjectOpened,project-opened,Ctrl+Alt+1,notation
+voice-2,Voice 2,Use voice 2,UiCtxProjectOpened,project-opened,Ctrl+Alt+2,notation
+voice-3,Voice 3,Use voice 3,UiCtxProjectOpened,project-opened,Ctrl+Alt+3,notation
+voice-4,Voice 4,Use voice 4,UiCtxProjectOpened,project-opened,Ctrl+Alt+4,notation
+voice-assignment-all-in-instrument,All voices on instrument,Use all voices on instrument,UiCtxProjectOpened,project-opened,Ctrl+Alt+0,notation
+voice-assignment-all-in-staff,All voices on staff,Use all voices on staff,UiCtxProjectOpened,project-opened,Ctrl+Alt+-,notation
+notation-context-menu,,,UiCtxProjectFocused,project-focused,"Shift+F10, Ctrl+Shift+F10",notation
+insert-staff-type-change,Staff type change,Insert staff type change,UiCtxProjectOpened,project-opened,,notation
+notation-popup-menu,,,UiCtxProjectFocused,project-focused,,notation
+standard-bend,Standard bend,Standard bend,UiCtxProjectFocused,project-opened,Alt+B,notation
+pre-bend,Pre-bend,Pre-bend,UiCtxProjectFocused,project-opened,,notation
+grace-note-bend,Grace note bend,Grace note bend,UiCtxProjectFocused,project-opened,Ctrl+Alt+B,notation
+slight-bend,Slight bend,Slight bend,UiCtxProjectFocused,project-opened,,notation
+dive,Dive,Dive,UiCtxProjectFocused,project-opened,,notation
+pre-dive,Pre-dive,Pre-dive,UiCtxProjectFocused,project-opened,,notation
+dip,Dip,Dip,UiCtxProjectFocused,project-opened,,notation
+scoop,Scoop,Scoop,UiCtxProjectFocused,project-opened,,notation
+hammer-on-pull-off,Hammer-on/pull-off,Add hammer-on/pull-off,UiCtxProjectFocused,project-opened,Alt+H,notation
+show-invisible,Show invisible,Show/hide invisible elements,UiCtxProjectOpened,project-opened,,notation
+show-unprintable,Show formatting,Show/hide formatting,UiCtxProjectOpened,project-opened,,notation
+show-frames,Show frames,Show/hide frames,UiCtxProjectOpened,project-opened,,notation
+show-pageborders,Show page margins,Show/hide page margins,UiCtxProjectOpened,project-opened,,notation
+show-soundflags,Show sound flags,Show/hide sound flags,UiCtxProjectOpened,project-opened,,notation
+show-irregular,Mark irregular measures,Mark irregular measures,UiCtxProjectOpened,project-opened,,notation
+action://notation/undo,Undo,Undo,UiCtxProjectOpened,disabled,,notation
+action://notation/redo,Redo,Redo,UiCtxProjectOpened,disabled,,notation
+show-element-bounding-rects,Show element bounding rectangles,Show/hide element bounding rectangles,UiCtxProjectOpened,project-opened,,notation
+color-element-shapes,Color element shapes,,UiCtxProjectOpened,project-opened,,notation
+show-segment-shapes,Show segment shapes,Show/hide segment shapes,UiCtxProjectOpened,project-opened,,notation
+color-segment-shapes,Color segment shapes,,UiCtxProjectOpened,project-opened,,notation
+show-skylines,Show skylines,Show/hide skylines,UiCtxProjectOpened,project-opened,,notation
+show-system-bounding-rects,Show system bounding rectangles,Show/hide system bounding rectangles,UiCtxProjectOpened,project-opened,,notation
+show-element-masks,Show element masks,Show/hide element masks,UiCtxProjectOpened,project-opened,,notation
+show-line-attach-points,Show line-attach points,Show/hide line-attach points,UiCtxProjectOpened,project-opened,,notation
+mark-empty-staff-visibility-overrides,Mark empty staff visibility overrides,Mark empty staff visibility overrides,UiCtxProjectOpened,project-opened,,notation
+mark-corrupted-measures,Mark corrupted measures,Mark corrupted measures,UiCtxProjectOpened,project-opened,,notation
+show-gap-rests,Show gap rests,Show gap rests,UiCtxProjectOpened,project-opened,,notation
+check-for-score-corruptions,Check for score corruptions,,UiCtxProjectOpened,project-opened,,notation
+edit-strings,,,UiCtxProjectOpened,project-opened,,notation
+play,Play,Play,UiCtxProjectOpened,project-focused,Space,playback
+play-from-selection,Play from selection,Play from selection,UiCtxProjectOpened,project-opened,Shift+Space,playback
+pause,Pause,Pause playback,UiCtxProjectOpened,project-focused,,playback
+pause-and-select,Pause and select,Pause and select playback position,UiCtxProjectOpened,project-opened,Ctrl+Space,playback
+stop,Stop,Stop playback,UiCtxProjectOpened,project-opened,,playback
+rewind,Rewind,Rewind,UiCtxProjectOpened,project-focused,,playback
+loop,Loop playback,Toggle ‘Loop playback’,UiCtxProjectOpened,project-focused,,playback
+metronome,Metronome,Toggle metronome playback,UiCtxProjectOpened,project-focused,,playback
+playback-setup,Playback setup,Open playback setup dialog,UiCtxProjectOpened,project-focused,,playback
+midi-on,Enable MIDI input,Toggle MIDI input,UiCtxAny,any,,playback
+midi-input-written-pitch,Written pitch,Input written pitch,UiCtxAny,any,,playback
+midi-input-sounding-pitch,Sounding pitch,Input sounding pitch,UiCtxAny,any,,playback
+repeat,Play repeats,Play repeats,UiCtxAny,project-focused,,playback
+play-chord-symbols,Play chord symbols,Play chord symbols,UiCtxAny,project-focused,,playback
+toggle-hear-playback-when-editing,Hear playback when editing,Toggle hear playback when editing,UiCtxAny,any,,playback
+pan,Pan score automatically,Pan score automatically during playback,UiCtxAny,any,,playback
+countin,Enable count-in when playing,Enable count-in when playing,UiCtxAny,any,,playback
+loop-in,Set loop marker left,Set loop marker left,UiCtxAny,project-focused,,playback
+loop-out,Set loop marker right,Set loop marker right,UiCtxAny,project-focused,,playback
+playback-reload-cache,Reload playback cache,,UiCtxAny,any,,playback
+clear-online-sounds-cache,Clear online sounds cache for this score,,UiCtxAny,any,,playback
+masterpalette,Master palette…,Open master palette,UiCtxProjectOpened,any,Shift+F9,palette
+palette-search,Palette search,Search palettes,UiCtxProjectOpened,any,Ctrl+F9,palette
+time-signature-properties,Time signature properties…,Time signature properties,UiCtxProjectOpened,project-opened,,palette
+customize-kit,Customize kit…,Customize kit,UiCtxProjectOpened,project-opened,,palette
+apply-current-palette-element,Apply current palette element,Apply current palette element,UiCtxProjectOpened,project-opened,,palette
+show-keys,Insert special characters…,Insert special characters,UiCtxProjectOpened,notation-text-editing,Shift+F2,palette
+instruments,Add/remove instruments…,Add/remove instruments,UiCtxProjectOpened,any,I,instruments
+change-instrument,Select instrument…,Select instrument,UiCtxProjectOpened,project-opened,,instruments
+nav-dev-show-controls,,,UiCtxAny,any,Ctrl+F1,navigation
+nav-next-section,,,UiCtxAny,any,"F6, `",navigation
+nav-prev-section,,,UiCtxAny,any,"Shift+F6, Shift+`",navigation
+nav-next-panel,,,UiCtxAny,any,Tab,navigation
+nav-prev-panel,,,UiCtxAny,any,Shift+Tab,navigation
+nav-next-tab,,,UiCtxAny,any,Ctrl+Tab,navigation
+nav-prev-tab,,,UiCtxAny,any,Ctrl+Shift+Tab,navigation
+nav-right,,,UiCtxAny,not-project-focused,Right,navigation
+nav-left,,,UiCtxAny,not-project-focused,Left,navigation
+nav-up,,,UiCtxAny,not-project-focused,Up,navigation
+nav-down,,,UiCtxAny,not-project-focused,Down,navigation
+nav-escape,,,UiCtxAny,disabled,,navigation
+nav-trigger-control,,,UiCtxAny,not-project-focused,"Return, Enter, Space",navigation
+nav-first-control,,,UiCtxAny,not-project-focused,Home,navigation
+nav-last-control,,,UiCtxAny,not-project-focused,End,navigation
+nav-nextrow-control,,,UiCtxAny,not-project-focused,PgDown,navigation
+nav-prevrow-control,,,UiCtxAny,not-project-focused,PgUp,navigation
+select-workspace,Select workspace,,UiCtxAny,any,,workspace
+configure-workspaces,Edit workspaces…,Edit workspaces,UiCtxAny,any,,workspace
+create-workspace,Create new workspace,,UiCtxAny,any,,workspace
+manage-plugins,Manage plugins…,Manage plugins…,UiCtxAny,any,,extensions
+extensions-show-apidump,Show API dump,,UiCtxAny,disabled,,extensions
+check-update,Check for update,,UiCtxAny,any,,update
+musesampler-check,Check MuseSampler,,UiCtxAny,any,,musesampler
+musesampler-reload,Reload MuseSampler,,UiCtxAny,any,,musesampler
+vst-use-oldview,Use old view,,UiCtxAny,disabled,,vst
+vst-use-newview,Use new view,,UiCtxAny,disabled,,vst
+action://audio/dev/use-workermode,Worker mode,,UiCtxAny,disabled,,audio
+action://audio/dev/use-drivermode,Driver mode,,UiCtxAny,disabled,,audio
+action://audio/dev/use-workerrpcmode,Worker RPC mode,,UiCtxAny,disabled,,audio
+multiwindows-dev-show-info,Multiinstances,,UiCtxAny,any,Ctrl+F3,multiwindows
+diagnostic-save-diagnostic-files,Save diagnostic files,,UiCtxAny,disabled,,diagnostics
+diagnostic-show-paths,Show paths…,Show paths,UiCtxAny,disabled,,diagnostics
+diagnostic-show-profiler,Show profiler…,Show profiler,UiCtxAny,disabled,,diagnostics
+diagnostic-show-graphicsinfo,Show graphics info…,Show graphics info,UiCtxAny,disabled,,diagnostics
+diagnostic-show-navigation-tree,Show navigation tree…,Show navigation tree,UiCtxAny,disabled,,diagnostics
+diagnostic-show-accessible-tree,Show accessibility tree…,Show accessibility tree,UiCtxAny,disabled,Ctrl+F2,diagnostics
+diagnostic-accessible-tree-dump,Dump accessibility tree to console,Dump accessibility tree to console,UiCtxAny,disabled,,diagnostics
+diagnostic-show-engraving-elements,Show engraving elements,Show engraving elements,UiCtxAny,disabled,,diagnostics
+diagnostic-show-engraving-undostack,Show engraving undo stack,Show engraving undo stack,UiCtxAny,disabled,,diagnostics
+diagnostic-show-engraving-style,Show engraving style options list,Show engraving style options list,UiCtxAny,disabled,,diagnostics
+diagnostic-show-actions,Show actions list,Show actions list,UiCtxAny,disabled,,diagnostics
+action://diagnostic/actions/query,Test query action,,UiCtxAny,disabled,,diagnostics
+action://diagnostic/actions/query_params1,Test query action with params 1,,UiCtxAny,disabled,,diagnostics
+action://diagnostic/actions/query_params2,Test query action with params 2,,UiCtxAny,disabled,,diagnostics
+autobot-show-scripts,Show scripts…,Show scripts,UiCtxAny,disabled,,autobot

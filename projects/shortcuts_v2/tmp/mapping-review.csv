@@ -1,0 +1,501 @@
+action_code,command_id,basis,call,action_title,command_title,action_description,command_description
+quit,command://app/quit,title+description,,Quit,Quit,Quit,Quit
+restart,command://app/restart,title+description,,Restart,Restart,,Restart
+fullscreen,command://app/fullscreen,title+description,,Full screen,Full screen,Full screen,Full screen
+dock-restore-default-layout,command://dock/restore-default-layout,title+description,,Restore the default layout,Restore default layout,Restore the default layout,Dock: Restore default layout
+toggle-transport,command://app/dock/toggle-playback,title+description,,Playback controls,Playback controls,Show/hide playback controls,Show/hide playback controls
+toggle-noteinput,command://app/dock/toggle-noteinput,title+description,,Note input,Note input,Show/hide note input toolbar,Show/hide note input toolbar
+toggle-palettes,command://app/dock/toggle-palettes,title+description,,Palettes,Palettes,Show/hide palettes,Show/hide palettes
+toggle-instruments,command://app/dock/toggle-instruments,title+description,,Layout,Layout,Show/hide layout panel,Show/hide layout panel
+inspector,command://app/dock/toggle-properties,title+description,,Properties,Properties,Show/hide properties,Show/hide properties
+toggle-selection-filter,command://app/dock/toggle-selection-filter,title+description,,Selection filter,Selection filter,Show/hide selection filter,Show/hide selection filter
+toggle-undo-history-panel,command://app/dock/toggle-undo-history,title+description,,History,History,Show/hide undo history,Show/hide undo history
+toggle-navigator,command://app/dock/toggle-navigator,title+description,,Navigator,Navigator,Show/hide navigator,Show/hide navigator
+toggle-braille-panel,command://app/dock/toggle-braille,title+description,,Braille,Braille,Show/hide braille panel,Show/hide braille panel
+toggle-timeline,command://app/dock/toggle-timeline,title+description,,Timeline,Timeline,Show/hide timeline,Show/hide timeline
+toggle-mixer,command://app/dock/toggle-mixer,title+description,,Mixer,Mixer,Show/hide mixer,Show/hide mixer
+toggle-piano-keyboard,command://app/dock/toggle-piano-keyboard,title+description,,Piano keyboard,Piano keyboard,Show/hide piano keyboard,Show/hide piano keyboard
+toggle-percussion-panel,command://app/dock/toggle-percussion,title+description,,Percussion,Percussion,Show/hide percussion panel,Show/hide percussion panel
+toggle-statusbar,command://app/dock/toggle-statusbar,title+description,,Status bar,Status bar,Show/hide status bar,Show/hide status bar
+preference-dialog,command://app/preferences,title+description,,Preferences…,Preferences…,Preferences,Preferences
+action://copy,command://notation/copy,title+description+call,copySelection,Copy,Copy,Copy,Copy the current notation element
+action://cut,command://notation/cut,title+description+call,cutSelection,Cut,Cut,Cut,Cut the current notation element
+action://paste,command://notation/paste/default,title+description+call,paste:Default,Paste,Paste,Paste,Paste the current notation element
+action://undo,command://notation/undo,title+description+call,undo,Undo,Undo,Undo,Undo the last notation operation
+action://redo,command://notation/redo,title+description+call,redo,Redo,Redo,Redo,Redo the last notation operation
+action://delete,command://notation/delete,title+description+call,deleteSelection,Delete,Delete,Delete,Delete the current notation element
+action://cancel,command://notation/cancel,call,resetState,,Cancel,,Cancel the current notation operation
+file-open,command://project/open,title+description,,Open…,Open…,Open,Open a project
+file-new,command://project/new,title+description,,New…,New…,New,Create a new project
+file-close,command://project/close,title+description,,Close,Close,Close,Close the project
+file-save,command://project/save,title+description,,Save,Save,Save,Save the project
+file-save-as,command://project/save/as,title+description,,Save as…,Save as…,Save as,Save the project as
+file-save-a-copy,command://project/save/copy,title+description,,Save a copy…,Save a copy…,Save a copy,Save a copy of the project
+file-save-selection,command://project/save/selection,title+description,,Save selection…,Save selection…,Save selection,Save the selection of the project
+file-save-to-cloud,command://project/save/cloud,title+description,,Save to cloud…,Save to cloud…,Save to cloud,Save the project to cloud
+file-publish,command://project/publish,title+description,,Publish to MuseScore.com…,Publish to MuseScore.com…,Publish to MuseScore.com,Publish the project to MuseScore.com
+file-share-audio,command://project/share-audio,title+description,,Share on Audio.com…,Share on Audio.com…,Share on Audio.com,Share the project on Audio.com
+file-export,command://project/export,title+description,,Export…,Export…,Export,Export the project
+file-convert-to-score,command://project/convert-to-score,title+description,,Convert file…,Convert file…,Convert file,Convert a file to a score
+project-properties,command://project/properties,title+description,,Project properties…,Project properties…,Project properties,Project properties
+print,command://project/print,title+description,,Print…,Print…,Print,Print the project
+clear-recent,command://project/clear-recent,title+description,,Clear list of recent files,Clear list of recent files,Clear list of recent files,Clear list of recent files
+action://notation/copy,command://notation/copy,title+description+call,copySelection,Copy,Copy,Copy,Copy the current notation element
+action://notation/cut,command://notation/cut,title+description+call,cutSelection,Cut,Cut,Cut,Cut the current notation element
+action://notation/paste,command://notation/paste/default,title+description+call,paste:Default,Paste,Paste,Paste,Paste the current notation element
+action://notation/delete,command://notation/delete,title+description+call,deleteSelection,Delete,Delete,Delete,Delete the current notation element
+action://notation/cancel,command://notation/cancel,call,resetState,,Cancel,,Cancel the current notation operation
+next-element,command://notation/select/next-item,title+description+call,select:NextItem,Next element,Next element,Select next element in score,Select next element in score
+prev-element,command://notation/select/prev-item,title+description+call,select:PrevItem,Previous element,Previous element,Select previous element in score,Select previous element in score
+notation-move-right,command://notation/move-horizontal/right,call,move-h:Right:Element,Next chord / Shift text right,Move right,Select next chord / move text right,Go to next notation element
+notation-move-left,command://notation/move-horizontal/left,call,move-h:Left:Element,Previous chord / Shift text left,Move left,Select previous chord / move text left,Go to previous notation element
+notation-move-right-quickly,command://notation/move-horizontal/right-quick,call,move-h:Right:Quick,Next measure / Shift text right quickly,Move right quickly,Go to next measure / move text right quickly,Go to next notation element quickly
+notation-move-left-quickly,command://notation/move-horizontal/left-quick,call,move-h:Left:Quick,Previous measure / Shift text left quickly,Move left quickly,Go to previous measure / move text left quickly,Go to previous notation element quickly
+up-chord,command://notation/select/up-note-in-chord,title+description+call,select:UpNoteInChord,Up note in chord,Up note in chord,Select note/rest above,Select note/rest above
+down-chord,command://notation/select/down-note-in-chord,title+description+call,select:DownNoteInChord,Down note in chord,Down note in chord,Select note/rest below,Select note/rest below
+top-chord,command://notation/select/top-note-in-chord,title+description+call,select:TopNoteInChord,Top note in chord,Top note in chord,Select top note in chord,Select top note in chord
+bottom-chord,command://notation/select/bottom-note-in-chord,title+description+call,select:BottomNoteInChord,Bottom note in chord,Bottom note in chord,Select bottom note in chord,Select bottom note in chord
+first-element,command://notation/select/first-item,title+description+call,select:FirstItem,First element,First element,Go to first element in score,Go to first element in score
+last-element,command://notation/select/last-item,title+description+call,select:LastItem,Last element,Last element,Go to last element in score,Go to last element in score
+move-up,command://notation/cross-staff-move/up,title+description+call,cross-staff:Up,Move to staff above,Move to staff above,Move selected note/rest to staff above,Move selected note/rest to staff above
+move-down,command://notation/cross-staff-move/down,title+description+call,cross-staff:Down,Move to staff below,Move to staff below,Move selected note/rest to staff below,Move selected note/rest to staff below
+next-track,command://notation/select/next-track,title+description+call,select:NextTrack,Next staff or voice,Next staff or voice,Go to next staff or voice,Go to next staff or voice
+prev-track,command://notation/select/prev-track,title+description+call,select:PrevTrack,Previous staff or voice,Previous staff or voice,Go to previous staff or voice,Go to previous staff or voice
+next-frame,command://notation/select/next-frame,title+description+call,select:NextFrame,Next frame,Next frame,Go to next frame,Go to next frame
+prev-frame,command://notation/select/prev-frame,title+description+call,select:PrevFrame,Previous frame,Previous frame,Go to previous frame,Go to previous frame
+next-system,command://notation/select/next-system,title+description+call,select:NextSystem,Next system,Next system,Go to next system,Go to next system
+prev-system,command://notation/select/prev-system,title+description+call,select:PrevSystem,Previous system,Previous system,Go to previous system,Go to previous system
+select-next-chord,command://notation/add-to-selection/next-chord,title+description+call,add-selection:NextChord,Add next chord to selection,Add next chord to selection,Add to selection: next note/rest,Add to selection: next note/rest
+select-prev-chord,command://notation/add-to-selection/prev-chord,title+description+call,add-selection:PrevChord,Add previous chord to selection,Add previous chord to selection,Add to selection: previous note/rest,Add to selection: previous note/rest
+move-left,command://notation/swap-chord-rest/left,title+description+call,swapChordRest:Left,Move chord/rest left,Move chord/rest left,Move chord/rest left,Move chord/rest left
+move-right,command://notation/swap-chord-rest/right,title+description+call,swapChordRest:Right,Move chord/rest right,Move chord/rest right,Move chord/rest right,Move chord/rest right
+toggle-snap-to-previous,command://notation/toggle-snap-to/prev,title+description+call,snap:Prev,Snap to previous,Snap to previous,Snap to previous,Snap to previous
+toggle-snap-to-next,command://notation/toggle-snap-to/next,title+description+call,snap:Next,Snap to next,Snap to next,Snap to next,Snap to next
+pitch-up,command://notation/change-pitch/up,title+call,pitch:Up:chromatic,Up,Pitch up,Move pitch/selection up,Pitch up the current note
+pitch-down,command://notation/change-pitch/down,title+call,pitch:Down:chromatic,Down,Pitch down,Move pitch/selection down,Pitch down the current note
+pitch-down-octave,command://notation/change-pitch/down-octave,title+description+call,pitch:Down:octave,Down octave,Pitch down octave,Move pitch down an octave,Pitch down the current note by an octave
+pitch-up-octave,command://notation/change-pitch/up-octave,title+description+call,pitch:Up:octave,Up octave,Pitch up octave,Move pitch up an octave,Pitch up the current note by an octave
+double-duration,command://notation/change-duration/double,title+description+call,dur-change:double,Double duration,Double duration,Double selected duration,Double selected duration
+half-duration,command://notation/change-duration/halve,title+description+call,dur-change:halve,Halve duration,Halve duration,Halve selected duration,Halve selected duration
+inc-duration-dotted,command://notation/change-duration/double-dotted,title+description+call,dur-change:double-dotted,Double selected duration (dotted),Double selected duration (dotted),Double selected duration (includes dotted values),Double selected duration (includes dotted values)
+dec-duration-dotted,command://notation/change-duration/halve-dotted,title+description+call,dur-change:halve-dotted,Halve selected duration (dotted),Halve selected duration (dotted),Halve selected duration (includes dotted values),Halve selected duration (includes dotted values)
+notation-paste-half,command://notation/paste/half,title+description+call,paste:Half,Paste half duration,Paste half duration,Paste half duration,Paste half duration
+notation-paste-double,command://notation/paste/double,title+description+call,paste:Double,Paste double duration,Paste double duration,Paste double duration,Paste double duration
+notation-paste-special,command://notation/paste/special,title+description+call,paste:Special,Paste special,Paste special,Paste special,Paste special
+notation-swap,command://notation/copy-paste-swap,title+description+call,swapSelection,Swap with clipboard,Swap with clipboard,Copy/paste: swap with clipboard,Copy/paste: swap with clipboard
+toggle-visible,command://notation/toggle-visible,title+description+call,toggleVisible,Toggle visibility of elements,Toggle visibility of elements,Toggle visibility of elements,Toggle visibility of elements
+notation-select-all,command://notation/select/all,title+description+call,select:All,Select all,Select all,Select all,Select all
+notation-select-section,command://notation/select/section,title+description+call,select:Section,Select section,Select section,Select section,Select section
+select-similar,command://notation/select/similar,title+description+call,select:Similar,Similar,Similar,Select similar elements,Select similar elements
+select-similar-staff,command://notation/select/similar-in-staff,title+description+call,select:SimilarInStaff,Similar on this staff,Similar on this staff,Select similar elements on the same staff,Select similar elements on the same staff
+select-similar-range,command://notation/select/similar-in-range,title+description+call,select:SimilarInRange,Similar in this range,Similar in this range,Select similar elements in the selected range,Select similar elements in the selected range
+select-dialog,command://notation/open-selection-options,call,openSelectionMoreOptions,More…,Selection options,Select similar elements with more options,Open selection options
+edit-style,command://notation/open-edit-style,title+description+call,openEditStyleDialog,Style…,Style…,Format style,Format style
+page-settings,command://notation/open-page-settings,title+description+call,openPageSettingsDialog,Page settings…,Page settings…,Page settings,Page settings
+load-style,command://notation/load-style,title+description+call,loadStyle,Load style…,Load style…,Load style,Load style
+save-style,command://notation/save-style,title+description+call,saveStyle,Save style…,Save style…,Save style,Save style
+transpose,command://notation/open-transpose,title+description+call,openTransposeDialog,Transpose…,Transpose…,Transpose,Transpose
+explode,command://notation/staff-implode-explode/explode,title+description+call,explodeSelectedStaff,Explode,Explode,Explode,Explode
+implode,command://notation/staff-implode-explode/implode,title+description+call,implodeSelectedStaff,Implode,Implode,Implode,Implode
+add-fretboard-diagram,command://notation/add-fretboard-diagram,title+description+call,addFretboardDiagram,Add fretboard diagram,Add fretboard diagram,Add fretboard diagram,Add fretboard diagram
+realize-chord-symbols,command://notation/open-realizechordsymbols,title+description+call,openRealizeChordSymbolsDialog,Realize chord symbols,Realize chord symbols,Realize chord symbols,Realize chord symbols
+extend-to-next-note,command://notation/extend-to-next-note,title+description+call,extendToNextNote,Extend to next note,Extend to next note,Extend to next note,Extend to next note
+time-delete,command://notation/remove-selected-range,title+description+call,removeSelectedRange,Remove selected range,Remove selected range,Delete selected measures,Delete selected measures
+slash-fill,command://notation/slash-fill,title+description+call,fillSelectionWithSlashes,Fill with slashes,Fill with slashes,Fill with slashes,Fill with slashes
+slash-rhythm,command://notation/slash-rhythm,title+description+call,replaceSelectedNotesWithSlashes,Toggle rhythmic slash notation,Toggle rhythmic slash notation,Toggle rhythmic slash notation,Toggle rhythmic slash notation
+pitch-spell,command://notation/pitch-spell,title+description+call,spellPitches,Optimize enharmonic spelling,Optimize enharmonic spelling,Optimize enharmonic spelling,Optimize enharmonic spelling
+pitch-spell-sharps,command://notation/respell-pitches/sharps,title+description+call,spellPitchesWithSharps,Respell pitches with sharps,Respell pitches with sharps,Respell pitches with sharps,Respell pitches with sharps
+pitch-spell-flats,command://notation/respell-pitches/flats,title+description+call,spellPitchesWithFlats,Respell pitches with flats,Respell pitches with flats,Respell pitches with flats,Respell pitches with flats
+reset-groupings,command://notation/regroup-rhythms,title+description+call,regroupNotesAndRests,Regroup rhythms,Regroup rhythms,Regroup rhythms,Regroup rhythms
+resequence-rehearsal-marks,command://notation/resequence-rehearsal-marks,title+description+call,resequenceRehearsalMarks,Resequence rehearsal marks,Resequence rehearsal marks,Resequence rehearsal marks,Resequence rehearsal marks
+unroll-repeats,command://notation/unroll-repeats,title+description+call,unrollRepeats,Unroll repeats,Unroll repeats,Unroll repeats,Unroll repeats
+copy-lyrics-to-clipboard,command://notation/copy-lyrics,title+description+call,copyLyrics,Copy lyrics to clipboard,Copy lyrics to clipboard,Copy lyrics,Copy lyrics
+del-empty-measures,command://notation/remove-empty-trailing-measures,title+description+call,removeEmptyTrailingMeasures,Remove empty trailing measures,Remove empty trailing measures,Remove empty trailing measures,Remove empty trailing measures
+parts,command://notation/open-parts,title+description+call,openPartsDialog,Parts,Parts…,Manage parts,Parts
+view-mode-page,command://notation/view/mode-page,title+description+call,view:setViewMode:PAGE,Page view,Page view,Display page view,Display page view
+view-mode-float,command://notation/view/mode-float,title+description+call,view:setViewMode:FLOAT,Floating,Floating,Floating,Display floating view
+view-mode-continuous,command://notation/view/mode-continuous,title+description+call,view:setViewMode:LINE,Continuous view (horizontal),Continuous view (horizontal),Display continuous view (horizontal),Display continuous view (horizontal)
+view-mode-single,command://notation/view/mode-single,title+description+call,view:setViewMode:SYSTEM,Continuous view (vertical),Continuous view (vertical),Display continuous view (vertical),Display continuous view (vertical)
+find,command://notation/view/show-search,call,view:showSearch,Find / Go to,Show search,Find / Go to,Show search
+staff-properties,command://notation/open-staff-properties,title+description+call,openStaffProperties,Staff/Part properties…,Instrument / Staff properties…,Staff/Part properties,Instrument / Staff properties
+staff-text-properties,command://notation/open-staff-text-properties,title+description+call,openStaffTextPropertiesDialog,Staff text properties…,Staff text properties…,Staff text properties,Staff text properties
+system-text-properties,command://notation/open-system-text-properties,title+description+call,openStaffTextPropertiesDialog,System text properties…,System text properties…,System text properties,System text properties
+measure-properties,command://notation/open-measure-properties,title+description+call,openMeasurePropertiesDialog,Measure properties…,Measure properties…,Measure properties,Measure properties
+measures-per-system,command://notation/open-breaks,title+description+call,openBreaksDialog,Measures per system…,Measures per system…,Measures per system,Measures per system
+voice-x12,command://notation/swap-voices/1-2,title+description+call,swapVoices:1:2,Exchange voice 1-2,Exchange voice 1-2,Exchange voice 1-2,Exchange voice 1-2
+voice-x13,command://notation/swap-voices/1-3,title+description+call,swapVoices:1:3,Exchange voice 1-3,Exchange voice 1-3,Exchange voice 1-3,Exchange voice 1-3
+voice-x14,command://notation/swap-voices/1-4,title+description+call,swapVoices:1:4,Exchange voice 1-4,Exchange voice 1-4,Exchange voice 1-4,Exchange voice 1-4
+voice-x23,command://notation/swap-voices/2-3,title+description+call,swapVoices:2:3,Exchange voice 2-3,Exchange voice 2-3,Exchange voice 2-3,Exchange voice 2-3
+voice-x24,command://notation/swap-voices/2-4,title+description+call,swapVoices:2:4,Exchange voice 2-4,Exchange voice 2-4,Exchange voice 2-4,Exchange voice 2-4
+voice-x34,command://notation/swap-voices/3-4,title+description+call,swapVoices:3:4,Exchange voice 3-4,Exchange voice 3-4,Exchange voice 3-4,Exchange voice 3-4
+system-break,command://notation/toggle-layout-break/system,title+description+call,layout-break:LINE,Add/remove system break,Add/remove system break,Add/remove system break,Add/remove system break
+page-break,command://notation/toggle-layout-break/page,title+description+call,layout-break:PAGE,Add/remove page break,Add/remove page break,Add/remove page break,Add/remove page break
+apply-system-lock,command://notation/apply-system-lock,title+description+call,applySystemLock,Add/remove system lock,Add/remove system lock,Add/remove system lock,Add/remove system lock
+move-measure-to-prev-system,command://notation/move-measure-to-system/previous,title+description+call,measure-system:Previous,Move measure to previous system,Move measure to previous system,Move measure to previous system,Move measure to previous system
+move-measure-to-next-system,command://notation/move-measure-to-system/next,title+description+call,measure-system:Next,Move measure to next system,Move measure to next system,Move measure to next system,Move measure to next system
+make-into-system,command://notation/make-into-system,title+description+call,makeIntoSystem,Create system from selection,Create system from selection,Create system from selection,Create system from selection
+section-break,command://notation/toggle-layout-break/section,title+description+call,layout-break:SECTION,Add/remove section break,Add/remove section break,Add/remove section break,Add/remove section break
+split-measure,command://notation/split-measure,title+description+call,splitSelectedMeasure,Split measure before selected note/rest,Split measure before selected note/rest,Split measure before selected note/rest,Split measure before selected note/rest
+join-measures,command://notation/join-measures,title+description+call,joinSelectedMeasures,Join selected measures,Join selected measures,Join selected measures,Join selected measures
+insert-measure,command://notation/insert-measure,title+description+call,boxes:Measure:BeforeSelection,Insert one measure before selection,Insert one measure before selection,Insert one measure before selection,Insert one measure before selection
+insert-measures,command://notation/insert-measures,title+description+call,boxes:Measure:BeforeSelection:prompt,Insert before selection…,Insert before selection…,Insert measures before selection,Insert measures before selection
+insert-measures-after-selection,command://notation/insert-measures-after-selection,title+description+call,boxes:Measure:AfterSelection:prompt,Insert after selection…,Insert after selection…,Insert measures after selection,Insert measures after selection
+insert-measures-at-start-of-score,command://notation/insert-measures-at-start-of-score,title+description+call,boxes:Measure:AtStartOfScore:prompt,Insert at start of score…,Insert at start of score…,Insert measures at start of score,Insert measures at start of score
+append-measure,command://notation/append-measure,title+description+call,boxes:Measure:AtEndOfScore,Insert one measure at end of score,Insert one measure at end of score,Insert one measure at end of score,Insert one measure at end of score
+append-measures,command://notation/append-measures,title+description+call,boxes:Measure:AtEndOfScore:prompt,Insert at end of score…,Insert at end of score…,Insert measures at end of score,Insert measures at end of score
+insert-hbox,command://notation/insert-hbox,title+description+call,boxes:Horizontal:BeforeSelection,Insert horizontal frame,Insert horizontal frame,Insert horizontal frame,Insert horizontal frame
+insert-vbox,command://notation/insert-vbox,title+description+call,boxes:Vertical:BeforeSelection,Insert vertical frame,Insert vertical frame,Insert vertical frame,Insert vertical frame
+insert-textframe,command://notation/insert-textframe,title+description+call,boxes:Text:BeforeSelection,Insert text frame,Insert text frame,Insert text frame,Insert text frame
+insert-fretframe,command://notation/insert-fretframe,title+description+call,boxes:Fret:BeforeSelection,Insert fretboard diagram legend,Insert fretboard diagram legend,Insert fretboard diagram legend,Insert fretboard diagram legend
+append-hbox,command://notation/append-hbox,title+description+call,boxes:Horizontal:AtEndOfScore,Horizontal frame,Horizontal frame,Insert horizontal frame at end of score,Insert horizontal frame at end of score
+append-vbox,command://notation/append-vbox,title+description+call,boxes:Vertical:AtEndOfScore,Vertical frame,Vertical frame,Insert vertical frame at end of score,Insert vertical frame at end of score
+append-textframe,command://notation/append-textframe,title+description+call,boxes:Text:AtEndOfScore,Text frame,Text frame,Insert text frame at end of score,Insert text frame at end of score
+append-fretframe,command://notation/append-fretframe,title+description+call,boxes:Fret:AtEndOfScore,Fretboard diagram legend,Fretboard diagram legend,Insert fretboard diagram legend at end of score,Insert fretboard diagram legend at end of score
+acciaccatura,command://notation/add-grace-note/acciaccatura,title+description+call,grace:ACCIACCATURA,Acciaccatura,Acciaccatura,Add grace note: acciaccatura,Add grace note: acciaccatura
+appoggiatura,command://notation/add-grace-note/appoggiatura,title+description+call,grace:APPOGGIATURA,Appoggiatura,Appoggiatura,Add grace note: appoggiatura,Add grace note: appoggiatura
+grace4,command://notation/add-grace-note/grace4,title+description+call,grace:GRACE4,Grace: quarter,Grace: quarter,Add grace note: quarter,Add grace note: quarter
+grace16,command://notation/add-grace-note/grace16,title+description+call,grace:GRACE16,Grace: 16th,Grace: 16th,Add grace note: 16th,Add grace note: 16th
+grace32,command://notation/add-grace-note/grace32,title+description+call,grace:GRACE32,Grace: 32nd,Grace: 32nd,Add grace note: 32nd,Add grace note: 32nd
+grace8after,command://notation/add-grace-note/grace8-after,title+description+call,grace:GRACE8_AFTER,Grace: 8th after,Grace: 8th after,Add grace note: eighth after,Add grace note: eighth after
+grace16after,command://notation/add-grace-note/grace16-after,title+description+call,grace:GRACE16_AFTER,Grace: 16th after,Grace: 16th after,Add grace note: 16th after,Add grace note: 16th after
+grace32after,command://notation/add-grace-note/grace32-after,title+description+call,grace:GRACE32_AFTER,Grace: 32nd after,Grace: 32nd after,Add grace note: 32nd after,Add grace note: 32nd after
+beam-auto,command://notation/set-beam/auto,title+description+call,beam:AUTO,Auto beam,Auto beam,Auto beam,Add beam: auto
+beam-none,command://notation/set-beam/none,title+call,beam:NONE,No beam,No beam,No beam,Add beam: none
+beam-break-left,command://notation/set-beam/begin,title+description+call,beam:BEGIN,Break beam left,Break beam left,Break beam left,Break beam left
+beam-break-inner-8th,command://notation/set-beam/begin16,title+description+call,beam:BEGIN16,Break inner beams (8th),Break inner beams (8th),Break inner beams (eighth),Break inner beams (eighth)
+beam-break-inner-16th,command://notation/set-beam/begin32,title+description+call,beam:BEGIN32,Break inner beams (16th),Break inner beams (16th),Break inner beams (16th),Break inner beams (16th)
+beam-join,command://notation/set-beam/mid,title+description+call,beam:MID,Join beams,Join beams,Join beams,Join beams
+add-brackets,command://notation/add-accidental-brackets/brackets,title+description+call,brackets:Brackets,Add brackets to accidental,Add brackets to accidental,Add brackets to accidental,Add brackets to accidental
+add-braces,command://notation/add-accidental-brackets/braces,title+description+call,brackets:Braces,Add braces to element,Add braces to element,Add braces to element,Add braces to element
+add-parentheses,command://notation/add-parentheses,title+description+call,parentheses,Add parentheses to element,Add parentheses to element,Add parentheses to element,Add parentheses to element
+interval1,command://notation/add-interval/1,title+description+call,interval:1,Unison,Unison,Enter interval: unison,Enter interval: unison
+interval2,command://notation/add-interval/2,title+description+call,interval:2,Second above,Second above,Enter interval: second above,Enter interval: second above
+interval3,command://notation/add-interval/3,title+description+call,interval:3,Third above,Third above,Enter interval: third above,Enter interval: third above
+interval4,command://notation/add-interval/4,title+description+call,interval:4,Fourth above,Fourth above,Enter interval: fourth above,Enter interval: fourth above
+interval5,command://notation/add-interval/5,title+description+call,interval:5,Fifth above,Fifth above,Enter interval: fifth above,Enter interval: fifth above
+interval6,command://notation/add-interval/6,title+description+call,interval:6,Sixth above,Sixth above,Enter interval: sixth above,Enter interval: sixth above
+interval7,command://notation/add-interval/7,title+description+call,interval:7,Seventh above,Seventh above,Enter interval: seventh above,Enter interval: seventh above
+interval8,command://notation/add-interval/8,title+description+call,interval:8,Octave above,Octave above,Enter interval: octave above,Enter interval: octave above
+interval9,command://notation/add-interval/9,title+description+call,interval:9,Ninth above,Ninth above,Enter interval: ninth above,Enter interval: ninth above
+interval10,command://notation/add-interval/10,title+description+call,interval:10,Tenth above,Tenth above,Enter interval: tenth above,Enter interval: tenth above
+interval-2,command://notation/add-interval/-2,title+description+call,interval:-2,Second below,Second below,Enter interval: second below,Enter interval: second below
+interval-3,command://notation/add-interval/-3,title+description+call,interval:-3,Third below,Third below,Enter interval: third below,Enter interval: third below
+interval-4,command://notation/add-interval/-4,title+description+call,interval:-4,Fourth below,Fourth below,Enter interval: fourth below,Enter interval: fourth below
+interval-5,command://notation/add-interval/-5,title+description+call,interval:-5,Fifth below,Fifth below,Enter interval: fifth below,Enter interval: fifth below
+interval-6,command://notation/add-interval/-6,title+description+call,interval:-6,Sixth below,Sixth below,Enter interval: sixth below,Enter interval: sixth below
+interval-7,command://notation/add-interval/-7,title+description+call,interval:-7,Seventh below,Seventh below,Enter interval: seventh below,Enter interval: seventh below
+interval-8,command://notation/add-interval/-8,title+description+call,interval:-8,Octave below,Octave below,Enter interval: octave below,Enter interval: octave below
+interval-9,command://notation/add-interval/-9,title+description+call,interval:-9,Ninth below,Ninth below,Enter interval: ninth below,Enter interval: ninth below
+interval-10,command://notation/add-interval/-10,title+description+call,interval:-10,Tenth below,Tenth below,Enter interval: tenth below,Enter interval: tenth below
+note-c,command://notation/add-note/next-chord/c,title+description+call,add-note:C:NextChord,C,C,Enter note C,Enter note C
+note-d,command://notation/add-note/next-chord/d,title+description+call,add-note:D:NextChord,D,D,Enter note D,Enter note D
+note-e,command://notation/add-note/next-chord/e,title+description+call,add-note:E:NextChord,E,E,Enter note E,Enter note E
+note-f,command://notation/add-note/next-chord/f,title+description+call,add-note:F:NextChord,F,F,Enter note F,Enter note F
+note-g,command://notation/add-note/next-chord/g,title+description+call,add-note:G:NextChord,G,G,Enter note G,Enter note G
+note-a,command://notation/add-note/next-chord/a,title+description+call,add-note:A:NextChord,A,A,Enter note A,Enter note A
+note-b,command://notation/add-note/next-chord/b,title+description+call,add-note:B:NextChord,B,B,Enter note B,Enter note B
+chord-c,command://notation/add-note/current-chord/c,title+description+call,add-note:C:CurrentChord,Add C to chord,Add C to chord,Add note C to chord,Add note C to chord
+chord-d,command://notation/add-note/current-chord/d,title+description+call,add-note:D:CurrentChord,Add D to chord,Add D to chord,Add note D to chord,Add note D to chord
+chord-e,command://notation/add-note/current-chord/e,title+description+call,add-note:E:CurrentChord,Add E to chord,Add E to chord,Add note E to chord,Add note E to chord
+chord-f,command://notation/add-note/current-chord/f,title+description+call,add-note:F:CurrentChord,Add F to chord,Add F to chord,Add note F to chord,Add note F to chord
+chord-g,command://notation/add-note/current-chord/g,title+description+call,add-note:G:CurrentChord,Add G to chord,Add G to chord,Add note G to chord,Add note G to chord
+chord-a,command://notation/add-note/current-chord/a,title+description+call,add-note:A:CurrentChord,Add A to chord,Add A to chord,Add note A to chord,Add note A to chord
+chord-b,command://notation/add-note/current-chord/b,title+description+call,add-note:B:CurrentChord,Add B to chord,Add B to chord,Add note B to chord,Add note B to chord
+insert-c,command://notation/add-note/insert-chord/c,title+description+call,add-note:C:InsertChord,Insert C,Insert C,,Insert C
+insert-d,command://notation/add-note/insert-chord/d,title+description+call,add-note:D:InsertChord,Insert D,Insert D,,Insert D
+insert-e,command://notation/add-note/insert-chord/e,title+description+call,add-note:E:InsertChord,Insert E,Insert E,,Insert E
+insert-f,command://notation/add-note/insert-chord/f,title+description+call,add-note:F:InsertChord,Insert F,Insert F,,Insert F
+insert-g,command://notation/add-note/insert-chord/g,title+description+call,add-note:G:InsertChord,Insert G,Insert G,,Insert G
+insert-a,command://notation/add-note/insert-chord/a,title+description+call,add-note:A:InsertChord,Insert A,Insert A,,Insert A
+insert-b,command://notation/add-note/insert-chord/b,title+description+call,add-note:B:InsertChord,Insert B,Insert B,,Insert B
+rest,command://notation/enter-rest,title+description+call,putRestToSelection,Rest,Enter rest,Enter rest,"Enter a rest of the current duration and advance; in duration and rhythm input, toggle rest mode"
+rest-TAB,command://notation/enter-rest-tab,title+description+call,putRestToSelection,Rest (TAB),Enter rest (TAB),Enter rest (TAB),"Enter a rest of the current duration and advance (TAB); in duration and rhythm input, toggle rest mode"
+fret-0,command://notation/add-fret/0,title+description+call,fret:0,Fret 0 (TAB),Fret 0 (TAB),Enter TAB: fret 0,Enter TAB: fret 0
+fret-1,command://notation/add-fret/1,title+description+call,fret:1,Fret 1 (TAB),Fret 1 (TAB),Enter TAB: fret 1,Enter TAB: fret 1
+fret-2,command://notation/add-fret/2,title+description+call,fret:2,Fret 2 (TAB),Fret 2 (TAB),Enter TAB: fret 2,Enter TAB: fret 2
+fret-3,command://notation/add-fret/3,title+description+call,fret:3,Fret 3 (TAB),Fret 3 (TAB),Enter TAB: fret 3,Enter TAB: fret 3
+fret-4,command://notation/add-fret/4,title+description+call,fret:4,Fret 4 (TAB),Fret 4 (TAB),Enter TAB: fret 4,Enter TAB: fret 4
+fret-5,command://notation/add-fret/5,title+description+call,fret:5,Fret 5 (TAB),Fret 5 (TAB),Enter TAB: fret 5,Enter TAB: fret 5
+fret-6,command://notation/add-fret/6,title+description+call,fret:6,Fret 6 (TAB),Fret 6 (TAB),Enter TAB: fret 6,Enter TAB: fret 6
+fret-7,command://notation/add-fret/7,title+description+call,fret:7,Fret 7 (TAB),Fret 7 (TAB),Enter TAB: fret 7,Enter TAB: fret 7
+fret-8,command://notation/add-fret/8,title+description+call,fret:8,Fret 8 (TAB),Fret 8 (TAB),Enter TAB: fret 8,Enter TAB: fret 8
+fret-9,command://notation/add-fret/9,title+description+call,fret:9,Fret 9 (TAB),Fret 9 (TAB),Enter TAB: fret 9,Enter TAB: fret 9
+fret-10,command://notation/add-fret/10,title+description+call,fret:10,Fret 10 (TAB),Fret 10 (TAB),Enter TAB: fret 10,Enter TAB: fret 10
+fret-11,command://notation/add-fret/11,title+description+call,fret:11,Fret 11 (TAB),Fret 11 (TAB),Enter TAB: fret 11,Enter TAB: fret 11
+fret-12,command://notation/add-fret/12,title+description+call,fret:12,Fret 12 (TAB),Fret 12 (TAB),Enter TAB: fret 12,Enter TAB: fret 12
+fret-13,command://notation/add-fret/13,title+description+call,fret:13,Fret 13 (TAB),Fret 13 (TAB),Enter TAB: fret 13,Enter TAB: fret 13
+fret-14,command://notation/add-fret/14,title+description,,Fret 14 (TAB),Fret 14 (TAB),Enter TAB: fret 14,Enter TAB: fret 14
+add-8va,command://notation/add-ottava/8va,title+description+call,ottava:OTTAVA_8VA,Ottava 8va alta,Ottava 8va alta,Add ottava 8va alta,Add ottava 8va alta
+add-8vb,command://notation/add-ottava/8vb,title+description+call,ottava:OTTAVA_8VB,Ottava 8va bassa,Ottava 8va bassa,Add ottava 8va bassa,Add ottava 8va bassa
+add-dynamic,command://notation/add-dynamic,title+description+call,toggleDynamicPopup,Dynamic,Dynamic,Add dynamic,Add dynamic
+add-hairpin,command://notation/add-hairpin/crescendo,title+description+call,hairpin:CRESC_HAIRPIN,Crescendo,Crescendo,Add hairpin: crescendo,Add hairpin: crescendo
+add-hairpin-reverse,command://notation/add-hairpin/diminuendo,title+description+call,hairpin:DIM_HAIRPIN,Diminuendo,Diminuendo,Add hairpin: diminuendo,Add hairpin: diminuendo
+add-noteline,command://notation/add-noteline,title+description+call,addAnchoredLineToSelectedNotes,Note-anchored line,Note-anchored line,Add note-anchored line,Add note-anchored line
+add-image,command://notation/add-image,title+description+call,addImage,Image,Image,,Add image
+title-text,command://notation/add-text/title,title+description+call,text:TITLE,Title,Title,Add text: title,Add text: title
+subtitle-text,command://notation/add-text/subtitle,title+description+call,text:SUBTITLE,Subtitle,Subtitle,Add text: subtitle,Add text: subtitle
+composer-text,command://notation/add-text/composer,title+description+call,text:COMPOSER,Composer,Composer,Add text: composer,Add text: composer
+poet-text,command://notation/add-text/lyricist,title+description+call,text:LYRICIST,Lyricist,Lyricist,Add text: lyricist,Add text: lyricist
+part-text,command://notation/add-text/part-name,title+description+call,text:INSTRUMENT_EXCERPT,Part name,Part name,Add text: part name,Add text: part name
+frame-text,command://notation/add-text/frame,title+description+call,text:FRAME,Text,Text,Add frame text,Add frame text
+system-text,command://notation/add-text/system,title+description+call,text:SYSTEM,System text,System text,Add text: system text,Add text: system text
+staff-text,command://notation/add-text/staff,title+description+call,text:STAFF,Staff text,Staff text,Add text: staff text,Add text: staff text
+expression-text,command://notation/add-text/expression,title+description+call,text:EXPRESSION,Expression text,Expression text,Add text: expression text,Add text: expression text
+rehearsalmark-text,command://notation/add-rehearsalmark,title+description+call,text:REHEARSAL_MARK,Rehearsal mark,Rehearsal mark,Add text: rehearsal mark,Add text: rehearsal mark
+instrument-change-text,command://notation/add-instrument-change,title+description+call,text:INSTRUMENT_CHANGE,Instrument change,Instrument change,Add text: instrument change,Add text: instrument change
+fingering-text,command://notation/add-fingering,title+description+call,text:FINGERING,Fingering,Fingering,Add text: fingering,Add text: fingering
+sticking-text,command://notation/add-sticking,title+description+call,text:STICKING,Sticking,Sticking,Add text: sticking,Add text: sticking
+chord-text,command://notation/add-chord-symbol,title+description+call,text:HARMONY_A,Chord symbol,Chord symbol,Add text: chord symbol,Add text: chord symbol
+roman-numeral-text,command://notation/add-text/roman-numeral,title+description+call,text:HARMONY_ROMAN,Roman numeral analysis,Roman numeral analysis,Add text: Roman numeral analysis,Add text: Roman numeral analysis
+nashville-number-text,command://notation/add-text/nashville-number,title+description+call,text:HARMONY_NASHVILLE,Nashville number,Nashville number,Add text: Nashville number,Add text: Nashville number
+lyrics,command://notation/add-lyrics,title+description+call,text:LYRICS_ODD,Lyrics,Lyrics,Add text: lyrics,Add text: lyrics
+figured-bass,command://notation/add-figured-bass,title+description+call,addFiguredBass,Figured bass,Figured bass,Add text: figured bass,Add text: figured bass
+tempo,command://notation/add-tempo,title+description+call,text:TEMPO,Tempo marking,Tempo marking,Add text: tempo marking,Add text: tempo marking
+duplet,command://notation/add-tuplet/duplet,title+call,tuplet:2,Duplet,Duplet,Enter tuplet: duplet,Add duplet
+triplet,command://notation/add-tuplet/triplet,title+call,tuplet:3,Triplet,Triplet,Enter tuplet: triplet,Add triplet
+quadruplet,command://notation/add-tuplet/quadruplet,title+call,tuplet:4,Quadruplet,Quadruplet,Enter tuplet: quadruplet,Add quadruplet
+quintuplet,command://notation/add-tuplet/quintuplet,title+call,tuplet:5,Quintuplet,Quintuplet,Enter tuplet: quintuplet,Add quintuplet
+sextuplet,command://notation/add-tuplet/sextuplet,title+call,tuplet:6,Sextuplet,Sextuplet,Enter tuplet: sextuplet,Add sextuplet
+septuplet,command://notation/add-tuplet/septuplet,title+call,tuplet:7,Septuplet,Septuplet,Enter tuplet: septuplet,Add septuplet
+octuplet,command://notation/add-tuplet/octuplet,title+call,tuplet:8,Octuplet,Octuplet,Enter tuplet: octuplet,Add octuplet
+nonuplet,command://notation/add-tuplet/nonuplet,title+call,tuplet:9,Nonuplet,Nonuplet,Enter tuplet: nonuplet,Add nonuplet
+tuplet-dialog,command://notation/open-tuplet-configure,title+call,openTupletOtherDialog,Other…,Other…,Enter tuplet: other,Show tuplet configure
+stretch-,command://notation/change-stretch/decrease,title+description+call,stretch:dec,Decrease layout stretch,Decrease layout stretch,Decrease layout stretch,Decrease layout stretch
+stretch+,command://notation/change-stretch/increase,title+description,,Increase layout stretch,Increase layout stretch,Increase layout stretch,Increase layout stretch
+reset-stretch,command://notation/stretch-reset,title+description+call,resetStretch,Reset layout stretch,Reset layout stretch,Reset layout stretch,Reset layout stretch
+reset-text-style-overrides,command://notation/reset-text-style-overrides,title+description+call,resetTextStyleOverrides,Reset text style overrides,Reset text style overrides,Reset all text style overrides to default,Reset all text style overrides to default
+reset-beammode,command://notation/reset-beams,title+description+call,resetBeamMode,Reset beams,Reset beams,Reset beams to default grouping,Reset beams to default grouping
+reset,command://notation/reset-shapes-and-positions,title+description+call,resetShapesAndPosition,Reset shapes and positions,Reset shapes and positions,Reset shapes and positions,Reset shapes and positions
+reset-to-default-layout,command://notation/reset-to-default-layout,title+description+call,resetToDefaultLayout,Reset entire score to default layout,Reset entire score to default layout,Reset entire score to default layout,Reset entire score to default layout
+zoomin,command://notation/view/zoom-in,title+description+call,view:zoomIn,Zoom in,Zoom in,Zoom in,Zoom in
+zoomout,command://notation/view/zoom-out,title+description+call,view:zoomOut,Zoom out,Zoom out,Zoom out,Zoom out
+zoom100,command://notation/view/zoom-to-100,title+description+call,view:setZoom:100,Zoom to 100%,Zoom to 100%,Zoom to 100%,Zoom to 100%
+zoom-page-width,command://notation/view/zoom-to-page-width,title+description+call,view:zoomToPageWidth,Zoom to page width,Zoom to page width,Zoom to page width,Zoom to page width
+zoom-whole-page,command://notation/view/zoom-to-whole-page,title+description+call,view:zoomToWholePage,Zoom to whole page,Zoom to whole page,Zoom to whole page,Zoom to whole page
+zoom-two-pages,command://notation/view/zoom-to-two-pages,title+description+call,view:zoomToTwoPages,Zoom to two pages,Zoom to two pages,Zoom to two pages,Zoom to two pages
+get-location,command://notation/show-location,call,showLocation,Accessibility: Get location,Show location,Accessibility: get location,Show current location in score
+edit-element,command://notation/edit-element,title+description,,Edit element,Edit element,Edit element,Edit current element
+select-prev-measure,command://notation/add-to-selection/prev-measure,call,add-selection:PrevMeasure,Select to beginning of measure,Add previous measure to selection,Select to beginning of measure,Add to selection: previous measure
+select-next-measure,command://notation/add-to-selection/next-measure,call,add-selection:NextMeasure,Select to end of measure,Add next measure to selection,Select to end of measure,Add to selection: next measure
+select-begin-line,command://notation/add-to-selection/begin-system,title+call,add-selection:BeginSystem,Select to beginning of line,Select to beginning of system,Select to beginning of line,Add to selection: beginning of system
+select-end-line,command://notation/add-to-selection/end-system,title+call,add-selection:EndSystem,Select to end of line,Select to end of system,Select to end of line,Add to selection: end of system
+select-begin-score,command://notation/add-to-selection/begin-score,title+description+call,add-selection:BeginScore,Select to beginning of score,Select to beginning of score,Select to beginning of score,Add to selection: beginning of score
+select-end-score,command://notation/add-to-selection/end-score,title+description+call,add-selection:EndScore,Select to end of score,Select to end of score,Select to end of score,Add to selection: end of score
+select-staff-above,command://notation/add-to-selection/above-staff,title+description+call,add-selection:AboveStaff,Add staff above to selection,Add staff above to selection,Add to selection: staff above,Add to selection: staff above
+select-staff-below,command://notation/add-to-selection/below-staff,title+description+call,add-selection:BelowStaff,Add staff below to selection,Add staff below to selection,Add to selection: staff below,Add to selection: staff below
+scr-prev,command://notation/view/prev-screen,title+description+call,view:previousScreen,Screen: Previous,Screen: Previous,Jump to previous screen,Jump to previous screen
+scr-next,command://notation/view/next-screen,title+description+call,view:nextScreen,Screen: Next,Screen: Next,Jump to next screen,Jump to next screen
+page-prev,command://notation/view/prev-page,title+description+call,view:previousPage,Page: Previous,Page: Previous,Jump to previous page,Jump to previous page
+page-next,command://notation/view/next-page,title+description+call,view:nextPage,Page: Next,Page: Next,Jump to next page,Jump to next page
+page-top,command://notation/view/top-of-first-page,title+description+call,view:startOfScore,Page: Top of first,Page: Top of first,Jump to top of first page,Jump to top of first page
+page-end,command://notation/view/bottom-of-last-page,title+description+call,view:endOfScore,Page: Bottom of last,Page: Bottom of last,Jump to bottom of last page,Jump to bottom of last page
+repeat-sel,command://notation/repeat-selection,title+description+call,repeatSelection,Repeat selection,Repeat selection,Repeat selection,Repeat selection
+toggle-score-lock,command://notation/toggle-score-lock,title+description+call,toggleScoreLock,Lock/unlock all systems,Lock/unlock all systems,Lock/unlock all systems,Lock/unlock all systems
+toggle-system-lock,command://notation/toggle-system-lock,title+description+call,toggleSystemLock,Lock/unlock selected system(s),Lock/unlock selected system(s),Lock/unlock selected system(s),Lock/unlock selected system(s)
+enh-both,command://notation/enharmonic-spell/both,title+description+call,enh:both,Change enharmonic spelling (concert and transposed pitch),Change enharmonic spelling (concert and transposed pitch),Change enharmonic spelling (concert and transposed pitch),Change enharmonic spelling (concert and transposed pitch)
+enh-current,command://notation/enharmonic-spell/current,title+description+call,enh:current,Change enharmonic spelling (current pitch mode only),Change enharmonic spelling (current pitch mode only),Change enharmonic spelling (current pitch mode only),Change enharmonic spelling (current pitch mode only)
+flip,command://notation/flip,title+description+call,flipSelection,Flip direction,Flip direction,Flip direction,Flip direction
+flip-horizontally,command://notation/flip-horizontally,title+description+call,flipSelectionHorizontally,Flip horizontally,Flip horizontally,Flip horizontally,Flip horizontally
+concert-pitch,command://notation/toggle-concert-pitch,title+description+call,toggleConcertPitch,Concert pitch,Concert pitch,Toggle concert pitch,Toggle concert pitch
+next-word,command://notation/text-navigate/next-word,title+description+call,text-nav:Next:Word,Next word,Edit next word,Go to next word,Go to edit next notation word
+next-text-element,command://notation/text-navigate/next-element,title+description+call,text-nav:Next:Element,Next text element,Edit next text element,Go to next text element,Go to edit next notation text element
+prev-text-element,command://notation/text-navigate/prev-element,title+description+call,text-nav:Prev:Element,Previous text element,Edit previous text element,Go to previous text element,Go to edit previous notation text element
+next-beat-TEXT,command://notation/text-navigate/next-beat,title+description+call,text-nav:Next:Beat,Advance cursor: next beat (chord symbols),Advance cursor: next beat (chord symbols),Advance cursor: next beat (chord symbols),Advance cursor: next beat (chord symbols)
+prev-beat-TEXT,command://notation/text-navigate/prev-beat,title+description+call,text-nav:Prev:Beat,Advance cursor: previous beat (chord symbols),Advance cursor: previous beat (chord symbols),Advance cursor: previous beat (chord symbols),Advance cursor: previous beat (chord symbols)
+advance-longa,command://notation/edittext-advance/longa,title+description+call,text-advance:longa,Advance cursor: longa (chord symbols/figured bass),Advance cursor: longa (chord symbols/figured bass),Advance cursor: longa (chord symbols/figured bass),Advance cursor: longa (chord symbols/figured bass)
+advance-breve,command://notation/edittext-advance/breve,title+description+call,text-advance:breve,Advance cursor: breve (chord symbols/figured bass),Advance cursor: breve (chord symbols/figured bass),Advance cursor: breve (chord symbols/figured bass),Advance cursor: breve (chord symbols/figured bass)
+advance-1,command://notation/edittext-advance/1,title+description+call,text-advance:whole,Advance cursor: whole note (chord symbols/figured bass),Advance cursor: whole note (chord symbols/figured bass),Advance cursor: whole note (chord symbols/figured bass),Advance cursor: whole note (chord symbols/figured bass)
+advance-2,command://notation/edittext-advance/2,title+description+call,text-advance:half,Advance cursor: half note (chord symbols/figured bass),Advance cursor: half note (chord symbols/figured bass),Advance cursor: half note (chord symbols/figured bass),Advance cursor: half note (chord symbols/figured bass)
+advance-4,command://notation/edittext-advance/4,title+description+call,text-advance:quarter,Advance cursor: quarter note (chord symbols/figured bass),Advance cursor: quarter note (chord symbols/figured bass),Advance cursor: quarter note (chord symbols/figured bass),Advance cursor: quarter note (chord symbols/figured bass)
+advance-8,command://notation/edittext-advance/8,title+description+call,text-advance:eighth,Advance cursor: eighth note (chord symbols/figured bass),Advance cursor: eighth note (chord symbols/figured bass),Advance cursor: eighth note (chord symbols/figured bass),Advance cursor: eighth note (chord symbols/figured bass)
+advance-16,command://notation/edittext-advance/16,title+description+call,text-advance:16th,Advance cursor: 16th note (chord symbols/figured bass),Advance cursor: 16th note (chord symbols/figured bass),Advance cursor: 16th note (chord symbols/figured bass),Advance cursor: 16th note (chord symbols/figured bass)
+advance-32,command://notation/edittext-advance/32,title+description+call,text-advance:32nd,Advance cursor: 32nd note (chord symbols/figured bass),Advance cursor: 32nd note (chord symbols/figured bass),Advance cursor: 32nd note (chord symbols/figured bass),Advance cursor: 32nd note (chord symbols/figured bass)
+advance-64,command://notation/edittext-advance/64,title+description+call,text-advance:64th,Advance cursor: 64th note (chord symbols/figured bass),Advance cursor: 64th note (chord symbols/figured bass),Advance cursor: 64th note (chord symbols/figured bass),Advance cursor: 64th note (chord symbols/figured bass)
+next-lyric-verse,command://notation/lyrics-navigate/next-verse,title+description+call,lyrics:NextVerse,Next lyric verse,Next lyric verse,Move text/go to next lyric verse,Move text/go to next lyric verse
+prev-lyric-verse,command://notation/lyrics-navigate/prev-verse,title+description+call,lyrics:PrevVerse,Previous lyric verse,Previous lyric verse,Move text/go to previous lyric verse,Move text/go to previous lyric verse
+next-syllable,command://notation/lyrics-navigate/next-syllable,title+description+call,lyrics:NextSyllable,Next syllable,Next syllable,Lyrics: enter hyphen,Lyrics: enter hyphen
+add-melisma,command://notation/editlyrics-add-melisma,title+description+call,addMelisma,Add extension line,Add extension line,Lyrics: enter extension line,Lyrics: enter extension line
+add-lyric-verse,command://notation/editlyrics-add-verse,title+description+call,addLyricsVerse,Add lyrics verse,Add lyrics verse,Add lyrics verse,Add lyrics verse
+text-b,command://notation/edittext/fontstyle/bold,call,text-style:Bold,Bold face,Toggle bold,Format text: bold,Toggle bold
+text-i,command://notation/edittext/fontstyle/italic,title+call,text-style:Italic,Italic,Toggle italic,Format text: italic,Toggle italic
+text-u,command://notation/edittext/fontstyle/underline,title+call,text-style:Underline,Underline,Toggle underline,Format text: underline,Toggle underline
+text-s,command://notation/edittext/fontstyle/strike,call,text-style:Strike,Strikethrough,Toggle strike,Format text: strikethrough,Toggle strike
+text-sub,command://notation/edittext/valign/subscript,title+call,text-valign:SubScript,Subscript,Toggle subscript,Format text: subscript,Toggle subscript
+text-sup,command://notation/edittext/valign/superscript,title+call,text-valign:SuperScript,Superscript,Toggle superscript,Format text: superscript,Toggle superscript
+pitch-up-diatonic,command://notation/change-pitch/up-diatonic,title+description+call,pitch:Up:diatonic,Diatonic pitch up,Diatonic pitch up,Move pitch up diatonically,Move pitch up diatonically
+pitch-down-diatonic,command://notation/change-pitch/down-diatonic,title+description+call,pitch:Down:diatonic,Diatonic pitch down,Diatonic pitch down,Move pitch down diatonically,Move pitch down diatonically
+top-staff,command://notation/select/top-staff,title+description+call,select:TopStaff,Go to top staff,Go to top staff,Go to top staff,Go to top staff
+empty-trailing-measure,command://notation/select/empty-trailing-measure,title+description+call,select:EmptyTrailingMeasure,Go to first empty trailing measure,Go to first empty trailing measure,Go to first empty trailing measure,Go to first empty trailing measure
+mirror-note,command://notation/mirror-notehead,title+description+call,execute:cmdMirrorNoteHead,Mirror notehead,Mirror notehead,Mirror notehead,Mirror notehead
+add-turn,command://notation/add-ornament/turn,title+description+call,ornament:TURN,Toggle turn,Toggle turn,Add ornament: turn,Add ornament: turn
+add-turn-inverted,command://notation/add-ornament/turn-inverted,title+description+call,ornament:TURN_INVERTED,Toggle inverted turn,Toggle inverted turn,Add ornament: inverted turn,Add ornament: inverted turn
+add-turn-slash,command://notation/add-ornament/turn-slash,title+description+call,ornament:TURN_SLASH,Toggle turn with slash,Toggle turn with slash,Add ornament: turn with slash,Add ornament: turn with slash
+add-turn-up,command://notation/add-ornament/turn-up,title+description+call,ornament:TURN_UP,Toggle vertical turn,Toggle turn up,Add ornament: vertical turn,Add ornament: turn up
+add-turn-inverted-up,command://notation/add-ornament/turn-inverted-up,title+description+call,ornament:TURN_INVERTED_UP,Toggle vertical inverted turn,Toggle vertical inverted turn,Add ornament: vertical inverted turn,Add ornament: vertical inverted turn
+add-trill,command://notation/add-ornament/trill,title+description+call,ornament:TRILL,Toggle trill,Toggle trill,Add ornament: trill,Add ornament: trill
+add-short-trill,command://notation/add-ornament/short-trill,title+description+call,ornament:SHORT_TRILL,Toggle short trill,Toggle short trill,Add ornament: short trill,Add ornament: short trill
+add-mordent,command://notation/add-ornament/mordent,title+description+call,ornament:MORDENT,Toggle mordent,Toggle mordent,Add ornament: mordent,Add ornament: mordent
+add-haydn,command://notation/add-ornament/haydn,title+description+call,ornament:HAYDN,Toggle Haydn ornament,Toggle Haydn ornament,Add ornament: Haydn ornament,Add ornament: Haydn ornament
+add-tremblement,command://notation/add-ornament/tremblement,title+description+call,ornament:TREMBLEMENT,Toggle tremblement,Toggle tremblement,Add ornament: tremblement,Add ornament: tremblement
+add-prall-mordent,command://notation/add-ornament/prall-mordent,title+description+call,ornament:PRALL_MORDENT,Toggle prall mordent,Toggle prall mordent,Add ornament: prall mordent,Add ornament: prall mordent
+add-shake,command://notation/add-ornament/shake,title+description+call,ornament:SHAKE,Toggle shake,Toggle shake,Add ornament: shake,Add ornament: shake
+add-shake-muffat,command://notation/add-ornament/shake-muffat,title+description+call,ornament:SHAKE_MUFFAT,Toggle shake (Muffat),Toggle shake (Muffat),Add ornament: shake (Muffat),Add ornament: shake (Muffat)
+add-tremblement-couperin,command://notation/add-ornament/tremblement-couperin,title+description+call,ornament:TREMBLEMENT_COUPERIN,Toggle tremblement appuyé (Couperin),Toggle tremblement appuyé (Couperin),Add ornament: tremblement appuyé (Couperin),Add ornament: tremblement appuyé (Couperin)
+add-up-bow,command://notation/toggle-bow/up,title+description+call,bow:UP,Toggle up bow,Toggle up bow,Add bowing: up bow,Add bowing: up bow
+add-down-bow,command://notation/toggle-bow/down,title+description+call,bow:DOWN,Toggle down bow,Toggle down bow,Add bowing: down bow,Add bowing: down bow
+clef-violin,command://notation/add-clef/violin,title+description,,Add treble clef,Add treble clef,Add clef: treble,Add clef: treble
+clef-bass,command://notation/add-clef/bass,title+description,,Add bass clef,Add bass clef,Add clef: bass,Add clef: bass
+transpose-up,command://notation/transpose-semitone/up,title+description+call,transpose:1,Transpose up,Transpose up,Transpose up a semitone,Transpose up a semitone
+transpose-down,command://notation/transpose-semitone/down,title+description+call,transpose:-1,Transpose down,Transpose down,Transpose down a semitone,Transpose down a semitone
+pitch-up-diatonic-alterations,command://notation/change-pitch/up-diatonic-keep-alterations,title+description+call,pitch:Up:diatonic-keep,Diatonic pitch up (keep degree alterations),Diatonic pitch up (keep degree alterations),Move pitch up diatonically (keep degree alterations),Move pitch up diatonically (keep degree alterations)
+pitch-down-diatonic-alterations,command://notation/change-pitch/down-diatonic-keep-alterations,title+description+call,pitch:Down:diatonic-keep,Diatonic pitch down (keep degree alterations),Diatonic pitch down (keep degree alterations),Move pitch down diatonically (keep degree alterations),Move pitch down diatonically (keep degree alterations)
+full-measure-rest,command://notation/add-full-measure-rest,title+description+call,execute:cmdFullMeasureRest,Full measure rest,Full measure rest,Insert full measure rest,Insert full measure rest
+toggle-mmrest,command://notation/toggle-mmrest,title+description+call,execute:cmdToggleMmrest,Toggle multimeasure rests,Toggle multimeasure rests,Toggle multimeasure rests,Toggle multimeasure rests
+toggle-hide-empty,command://notation/toggle-hide-empty-staves,title+description+call,execute:cmdToggleHideEmpty,Toggle empty staves,Toggle empty staves,Show/hide empty staves,Show/hide empty staves
+set-visible,command://notation/set-visible/on,title+description,,Set visible,Set visible,Make selected element(s) visible,Make selected element(s) visible
+unset-visible,command://notation/set-visible/off,title+description,,Set invisible,Set invisible,Make selected element(s) invisible,Make selected element(s) invisible
+toggle-autoplace,command://notation/toggle-autoplace/selection,title+description+call,autoplace:Selection,Toggle automatic placement for selected elements,Toggle automatic placement for selected elements,Toggle automatic placement for selected elements,Toggle automatic placement for selected elements
+autoplace-enabled,command://notation/toggle-autoplace/all,title+description+call,autoplace:All,Toggle automatic placement for entire score,Toggle automatic placement for all,Toggle automatic placement for entire score,Toggle automatic placement for all
+string-above,command://notation/change-pitch/string-above,title+description+call,pitch:Up:chromatic,String above (TAB),String above (TAB),Go to string above (TAB),Go to string above (TAB)
+string-below,command://notation/change-pitch/string-below,title+description+call,pitch:Down:chromatic,String below (TAB),String below (TAB),Go to string below (TAB),Go to string below (TAB)
+note-input,command://notation/toggle-note-input/default,title+description+call,toggleNoteInput:DEFAULT,Note input,Note input,Toggle note input mode,Toggle note input mode
+toggle-insert-mode,command://notation/toggle-note-input/toggle-insert-mode,title+description+call,toggleNoteInputInsert,Insert/overwrite,Insert/overwrite,Toggle note input mode: insert/overwrite,Toggle note input mode: insert/overwrite
+note-input-by-note-name,command://notation/toggle-note-input/by-note-name,title+description+call,toggleNoteInput:BY_NOTE_NAME,Input by note name,Note input by note name,Toggle note input mode: input by note name,Toggle note input mode by note name
+note-input-by-duration,command://notation/toggle-note-input/by-duration,title+description+call,toggleNoteInput:BY_DURATION,Input by duration,Note input by duration,Toggle note input mode: input by duration,Toggle note input mode by duration
+note-input-rhythm,command://notation/toggle-note-input/rhythm,title+description+call,toggleNoteInput:RHYTHM,Rhythm only (not pitch),Rhythm only (not pitch),Toggle note input mode: rhythm only (not pitch),Toggle note input mode: rhythm only (not pitch)
+note-input-repitch,command://notation/toggle-note-input/repitch,title+description+call,toggleNoteInput:REPITCH,Re-pitch existing notes,Re-pitch existing notes,Toggle note input mode: re-pitch existing notes,Toggle note input mode: re-pitch existing notes
+note-input-realtime-auto,command://notation/toggle-note-input/realtime-auto,title+description+call,toggleNoteInput:REALTIME_AUTO,Real-time (metronome),Real-time (metronome),Toggle note input mode: real-time (metronome),Toggle note input mode: real-time (metronome)
+note-input-realtime-manual,command://notation/toggle-note-input/realtime-manual,title+description+call,toggleNoteInput:REALTIME_MANUAL,Real-time (foot pedal),Real-time (foot pedal),Toggle note input mode: real-time (foot pedal),Toggle note input mode: real-time (foot pedal)
+note-input-timewise,command://notation/toggle-note-input/timewise,title+description+call,toggleNoteInput:TIMEWISE,Insert,Insert,Toggle note input mode: insert (increases measure duration),Toggle note input mode: insert (increases measure duration)
+realtime-advance,command://notation/realtime-advance,title+description+call,realtimeAdvance,Real-time advance,Real-time advance,Real-time advance,Real-time advance
+note-longa,command://notation/set-duration/longa,title+description+call,duration:longa,Longa,Longa,Set duration: longa,Set duration: longa
+note-breve,command://notation/set-duration/breve,call,duration:breve,Double whole note,Breve,Set duration: double whole note,Set duration: breve
+pad-note-1,command://notation/set-duration/whole,title+description+call,duration:whole,Whole note,Whole note,Set duration: whole note,Set duration: whole note
+pad-note-2,command://notation/set-duration/half,title+description+call,duration:half,Half note,Half note,Set duration: half note,Set duration: half note
+pad-note-4,command://notation/set-duration/quarter,title+description+call,duration:quarter,Quarter note,Quarter note,Set duration: quarter note,Set duration: quarter note
+pad-note-8,command://notation/set-duration/eighth,title+description+call,duration:eighth,Eighth note,Eighth note,Set duration: eighth note,Set duration: eighth note
+pad-note-16,command://notation/set-duration/16th,title+description+call,duration:16th,16th note,16th note,Set duration: 16th note,Set duration: 16th note
+pad-note-32,command://notation/set-duration/32nd,title+description+call,duration:32nd,32nd note,32nd note,Set duration: 32nd note,Set duration: 32nd note
+pad-note-64,command://notation/set-duration/64th,title+description+call,duration:64th,64th note,64th note,Set duration: 64th note,Set duration: 64th note
+pad-note-128,command://notation/set-duration/128th,title+description+call,duration:128th,128th note,128th note,Set duration: 128th note,Set duration: 128th note
+pad-note-256,command://notation/set-duration/256th,title+description+call,duration:256th,256th note,256th note,Set duration: 256th note,Set duration: 256th note
+pad-note-512,command://notation/set-duration/512th,title+description+call,duration:512th,512th note,512th note,Set duration: 512th note,Set duration: 512th note
+pad-note-1024,command://notation/set-duration/1024th,title+description+call,duration:1024th,1024th note,1024th note,Set duration: 1024th note,Set duration: 1024th note
+pad-note-1-TAB,command://notation/set-duration/whole,title+description+call,duration:whole,Whole note (TAB),Whole note,Set duration: whole note (TAB),Set duration: whole note
+pad-note-2-TAB,command://notation/set-duration/half,title+description+call,duration:half,Half note (TAB),Half note,Set duration: half note (TAB),Set duration: half note
+pad-note-4-TAB,command://notation/set-duration/quarter,title+description+call,duration:quarter,Quarter note (TAB),Quarter note,Set duration: quarter note (TAB),Set duration: quarter note
+pad-note-8-TAB,command://notation/set-duration/eighth,title+description+call,duration:eighth,Eighth note (TAB),Eighth note,Set duration: eighth note (TAB),Set duration: eighth note
+pad-note-16-TAB,command://notation/set-duration/16th,title+description+call,duration:16th,16th note (TAB),16th note,Set duration: 16th note (TAB),Set duration: 16th note
+pad-note-32-TAB,command://notation/set-duration/32nd,title+description+call,duration:32nd,32nd note (TAB),32nd note,Set duration: 32nd note (TAB),Set duration: 32nd note
+pad-note-64-TAB,command://notation/set-duration/64th,title+description+call,duration:64th,64th note (TAB),64th note,Set duration: 64th note (TAB),Set duration: 64th note
+pad-note-128-TAB,command://notation/set-duration/128th,title+description+call,duration:128th,128th note (TAB),128th note,Set duration: 128th note (TAB),Set duration: 128th note
+pad-note-256-TAB,command://notation/set-duration/256th,title+description+call,duration:256th,256th note (TAB),256th note,Set duration: 256th note (TAB),Set duration: 256th note
+pad-note-512-TAB,command://notation/set-duration/512th,title+description+call,duration:512th,512th note (TAB),512th note,Set duration: 512th note (TAB),Set duration: 512th note
+pad-note-1024-TAB,command://notation/set-duration/1024th,title+description+call,duration:1024th,1024th note (TAB),1024th note,Set duration: 1024th note (TAB),Set duration: 1024th note
+pad-dot,command://notation/toggle-dots/1,title+description+call,dots:1,Augmentation dot,Augmentation dot,Toggle duration dot,Toggle duration dot
+pad-dot2,command://notation/toggle-dots/2,title+description+call,dots:2,Double augmentation dot,Double augmentation dot,Toggle duration dot: double,Toggle duration dot: double
+pad-dot3,command://notation/toggle-dots/3,title+description+call,dots:3,Triple augmentation dot,Triple augmentation dot,Toggle duration dot: triple,Toggle duration dot: triple
+pad-dot4,command://notation/toggle-dots/4,title+description+call,dots:4,Quadruple augmentation dot,Quadruple augmentation dot,Toggle duration dot: quadruple,Toggle duration dot: quadruple
+pad-rest,command://notation/toggle-rest,title+description,,Rest,Rest,Toggle rest,"Toggle rest mode for the next note; outside note input, replace selected notes with rests"
+next-segment-element,command://notation/select/next-segment,title+description+call,select:NextSegment,Accessibility: Next segment element,Next segment element,Select next in-staff element,Select next segment element
+prev-segment-element,command://notation/select/prev-segment,title+description+call,select:PrevSegment,Accessibility: Previous segment element,Previous segment element,Select previous in-staff element,Select previous segment element
+flat,command://notation/toggle-flat,title+description+call,accidental:FLAT,Toggle flat,Toggle flat,Toggle accidental: flat,Toggle accidental: flat
+flat2,command://notation/toggle-flat2,title+description+call,accidental:FLAT2,Toggle double-flat,Toggle double-flat,Toggle accidental: double-flat,Toggle accidental: double-flat
+nat,command://notation/toggle-natural,title+description+call,accidental:NATURAL,Toggle natural,Toggle natural,Toggle accidental: natural,Toggle accidental: natural
+sharp,command://notation/toggle-sharp,title+description+call,accidental:SHARP,Toggle sharp,Toggle sharp,Toggle accidental: sharp,Toggle accidental: sharp
+sharp2,command://notation/toggle-sharp2,title+description+call,accidental:SHARP2,Toggle double-sharp,Toggle double-sharp,Toggle accidental: double-sharp,Toggle accidental: double-sharp
+tie,command://notation/toggle-tie,title+description+call,addTie,Tie,Tie,Add tied note,Add tied note
+lv,command://notation/toggle-laissez-vibrer,title+description+call,addLaissezVib,Laissez vibrer,Laissez vibrer,Add laissez vibrer,Add laissez vibrer
+add-slur,command://notation/add-slur,title+description+call,addSlur,Slur,Slur,Add slur,Add slur
+add-marcato,command://notation/toggle-articulation/marcato,title+description,,Marcato,Marcato,Add articulation: marcato,Add articulation: marcato
+add-sforzato,command://notation/toggle-articulation/sforzato,title+description,,Accent,Accent,Add articulation: accent,Add articulation: accent
+add-tenuto,command://notation/toggle-articulation/tenuto,title+description,,Tenuto,Tenuto,Add articulation: tenuto,Add articulation: tenuto
+add-staccato,command://notation/toggle-articulation/staccato,title+description,,Staccato,Staccato,Add articulation: staccato,Add articulation: staccato
+voice-1,command://notation/use-voice/1,title+description+call,voice:1,Voice 1,Voice 1,Use voice 1,Use voice 1
+voice-2,command://notation/use-voice/2,title+description+call,voice:2,Voice 2,Voice 2,Use voice 2,Use voice 2
+voice-3,command://notation/use-voice/3,title+description+call,voice:3,Voice 3,Voice 3,Use voice 3,Use voice 3
+voice-4,command://notation/use-voice/4,title+description+call,voice:4,Voice 4,Voice 4,Use voice 4,Use voice 4
+voice-assignment-all-in-instrument,command://notation/voice-assignment/all-in-instrument,title+description+call,voice-assign:ALL_VOICE_IN_INSTRUMENT,All voices on instrument,All voices on instrument,Use all voices on instrument,Use all voices on instrument
+voice-assignment-all-in-staff,command://notation/voice-assignment/all-in-staff,title+description+call,voice-assign:ALL_VOICE_IN_STAFF,All voices on staff,All voices on staff,Use all voices on staff,Use all voices on staff
+notation-context-menu,command://notation/view/context-menu-of-selection,call,view:contextMenu,,Context menu of selection,,Open context menu of selection
+standard-bend,command://notation/add-guitar-bend/bend,title+description+call,bend:BEND,Standard bend,Standard bend,Standard bend,Add standard bend
+pre-bend,command://notation/add-guitar-bend/pre-bend,title+description+call,bend:PRE_BEND,Pre-bend,Pre-bend,Pre-bend,Add pre-bend
+grace-note-bend,command://notation/add-guitar-bend/grace-note-bend,title+description+call,bend:GRACE_NOTE_BEND,Grace note bend,Grace note bend,Grace note bend,Add grace note bend
+slight-bend,command://notation/add-guitar-bend/slight-bend,title+description+call,bend:SLIGHT_BEND,Slight bend,Slight bend,Slight bend,Add slight bend
+dive,command://notation/add-guitar-bend/dive,title+description+call,bend:DIVE,Dive,Dive,Dive,Add dive
+pre-dive,command://notation/add-guitar-bend/pre-dive,title+description+call,bend:PRE_DIVE,Pre-dive,Pre-dive,Pre-dive,Add pre-dive
+dip,command://notation/add-guitar-bend/dip,title+description+call,bend:DIP,Dip,Dip,Dip,Add dip
+scoop,command://notation/add-guitar-bend/scoop,title+description+call,bend:SCOOP,Scoop,Scoop,Scoop,Add scoop
+hammer-on-pull-off,command://notation/add-hammer-on-pull-off,title+description+call,addHammerOnPullOff,Hammer-on/pull-off,Hammer-on/pull-off,Add hammer-on/pull-off,Add hammer-on/pull-off
+show-invisible,command://notation/show/invisible,title+description+call,scorecfg:ShowInvisibleElements,Show invisible,Show invisible,Show/hide invisible elements,Show/hide invisible elements
+show-unprintable,command://notation/show/unprintable,title+description+call,scorecfg:ShowUnprintableElements,Show formatting,Show formatting,Show/hide formatting,Show/hide formatting
+show-frames,command://notation/show/frames,title+description+call,scorecfg:ShowFrames,Show frames,Show frames,Show/hide frames,Show/hide frames
+show-pageborders,command://notation/show/pageborders,title+description+call,scorecfg:ShowPageMargins,Show page margins,Show page margins,Show/hide page margins,Show/hide page margins
+show-soundflags,command://notation/show/soundflags,title+description+call,scorecfg:ShowSoundFlags,Show sound flags,Show sound flags,Show/hide sound flags,Show/hide sound flags
+show-irregular,command://notation/show/irregular,title+description+call,scorecfg:MarkIrregularMeasures,Mark irregular measures,Mark irregular measures,Mark irregular measures,Mark irregular measures
+action://notation/undo,command://notation/undo,title+description+call,undo,Undo,Undo,Undo,Undo the last notation operation
+action://notation/redo,command://notation/redo,title+description+call,redo,Redo,Redo,Redo,Redo the last notation operation
+show-element-bounding-rects,command://notation/diagnostic/show-element-bounding-rects,title+description+call,debug:showElementBoundingRects,Show element bounding rectangles,Show element bounding rects,Show/hide element bounding rectangles,Diagnostic: Show element bounding rects
+color-element-shapes,command://notation/diagnostic/color-element-shapes,title+description+call,debug:colorElementShapes,Color element shapes,Color element shapes,,Diagnostic: Color element shapes
+show-segment-shapes,command://notation/diagnostic/show-segment-shapes,title+description+call,debug:showSegmentShapes,Show segment shapes,Show segment shapes,Show/hide segment shapes,Diagnostic: Show segment shapes
+color-segment-shapes,command://notation/diagnostic/color-segment-shapes,title+description+call,debug:colorSegmentShapes,Color segment shapes,Color segment shapes,,Diagnostic: Color segment shapes
+show-skylines,command://notation/diagnostic/show-skylines,title+description+call,debug:showSkylines,Show skylines,Show Skylines,Show/hide skylines,Diagnostic: Show Skylines
+show-system-bounding-rects,command://notation/diagnostic/show-system-bounding-rects,title+description+call,debug:showSystemBoundingRects,Show system bounding rectangles,Show system bounding rects,Show/hide system bounding rectangles,Diagnostic: Show system bounding rects
+show-element-masks,command://notation/diagnostic/show-element-masks,title+description+call,debug:showElementMasks,Show element masks,Show element masks,Show/hide element masks,Diagnostic: Show element masks
+show-line-attach-points,command://notation/diagnostic/show-line-attach-points,title+description+call,debug:showLineAttachPoints,Show line-attach points,Show line attach points,Show/hide line-attach points,Diagnostic: Show line attach points
+mark-empty-staff-visibility-overrides,command://notation/diagnostic/mark-empty-staff,title+description+call,debug:markEmptyStaffVisibilityOverrides,Mark empty staff visibility overrides,Mark empty staff,Mark empty staff visibility overrides,Diagnostic: Mark empty staff
+mark-corrupted-measures,command://notation/diagnostic/mark-corrupted-measures,title+description+call,debug:markCorruptedMeasures,Mark corrupted measures,Mark corrupted measures,Mark corrupted measures,Diagnostic: Mark corrupted measures
+show-gap-rests,command://notation/diagnostic/show-gap-rests,title+description+call,debug:showGapRests,Show gap rests,Show gap rests,Show gap rests,Diagnostic: Show gap rests
+check-for-score-corruptions,command://notation/diagnostic/check-for-score-corruptions,title+description,,Check for score corruptions,Check for score corruptions,,Diagnostic: Check for score corruptions
+edit-strings,command://notation/open-edit-strings,call,openEditStringsDialog,,Edit strings…,,Edit strings
+play,command://playback/toggle-play,title+call,playback:togglePlay,Play,Play toggle,Play,Toggle playback of current score
+play-from-selection,command://playback/play/selection,title+description+call,playFromSelection,Play from selection,Play from selection,Play from selection,Play from selection
+pause,command://playback/pause,title+description+call,pause:false,Pause,Pause,Pause playback,Pause playback
+pause-and-select,command://playback/pause/select,title+description+call,pause:true,Pause and select,Pause and select,Pause and select playback position,Pause and select playback position
+stop,command://playback/stop,title+description+call,playback:stop,Stop,Stop,Stop playback,Stop playback
+rewind,command://playback/rewind,title+description+call,playback:rewind,Rewind,Rewind,Rewind,Rewind
+loop,command://playback/toggle-loop,description+call,playback:toggleLoop,Loop playback,Loop toggle,Toggle ‘Loop playback’,Toggle loop playback
+metronome,command://playback/toggle-metronome,title+description+call,playback:toggleMetronome,Metronome,Metronome toggle,Toggle metronome playback,Toggle metronome playback
+playback-setup,command://playback/open-playback-setup,title+description+call,playback:setup,Playback setup,Playback setup,Open playback setup dialog,Show playback setup
+midi-on,command://playback/toggle-midi,description+call,playback:toggleMidi,Enable MIDI input,MIDI toggle,Toggle MIDI input,Toggle MIDI input
+midi-input-written-pitch,command://playback/midi-input-pitch/written,title+description+call,midi-pitch:Written,Written pitch,Written pitch,Input written pitch,Input written pitch
+midi-input-sounding-pitch,command://playback/midi-input-pitch/sounding,title+description+call,midi-pitch:Sounding,Sounding pitch,Sounding pitch,Input sounding pitch,Input sounding pitch
+repeat,command://playback/toggle-repeats,title+description+call,playback:toggleRepeats,Play repeats,Play repeats,Play repeats,Toggle play repeats
+play-chord-symbols,command://playback/toggle-chordsymbols,title+description+call,playback:toggleChordSymbols,Play chord symbols,Play chord symbols,Play chord symbols,Toggle play chord symbols
+toggle-hear-playback-when-editing,command://playback/toggle-hear-playback-when-editing,title+description+call,playback:toggleHear,Hear playback when editing,Hear playback when editing,Toggle hear playback when editing,Toggle hear playback when editing
+pan,command://playback/toggle-pan,title+description+call,playback:togglePan,Pan score automatically,Pan score automatically,Pan score automatically during playback,Toggle pan score automatically during playback
+countin,command://playback/toggle-countin,title+description+call,playback:toggleCountIn,Enable count-in when playing,Count-in when playing,Enable count-in when playing,Toggle count-in when playing
+loop-in,command://playback/set-loop/in,description+call,loop-boundary:LoopIn,Set loop marker left,Loop in,Set loop marker left,Set loop marker left
+loop-out,command://playback/set-loop/out,description+call,loop-boundary:LoopOut,Set loop marker right,Loop out,Set loop marker right,Set loop marker right
+playback-reload-cache,command://playback/reload-playback-cache,title+description+call,playback:reload,Reload playback cache,Reload playback cache,,Reload playback cache
+clear-online-sounds-cache,command://playback/clear-onlinesounds-cache,title+description,,Clear online sounds cache for this score,Clear online sounds cache,,Clear online sounds cache
+masterpalette,command://palette/toggle-master-palette,title+description,,Master palette…,Master palette…,Open master palette,Open master palette
+palette-search,command://palette/search,title+description,,Palette search,Palette search,Search palettes,Search palettes
+time-signature-properties,command://palette/open-time-signature-properties,title+description,,Time signature properties…,Time signature properties…,Time signature properties,Open time signature properties
+customize-kit,command://palette/open-customize-kit,title+description,,Customize kit…,Customize kit…,Customize kit,Open customize kit
+apply-current-palette-element,command://palette/apply-current-element,title+description,,Apply current palette element,Apply current palette element,Apply current palette element,Apply current palette element
+show-keys,command://palette/toggle-special-characters,title+description+call,palette:specialCharacters,Insert special characters…,Special characters…,Insert special characters,Open special characters
+instruments,command://instruments/select,title+description,,Add/remove instruments…,Add/remove instruments…,Add/remove instruments,Add/remove instruments
+change-instrument,command://instruments/change,title+description,,Select instrument…,Select instrument…,Select instrument,Select instrument
+nav-next-section,command://navigation/next-section,call,nav:NextSection,,Next section,,Navigate next section
+nav-prev-section,command://navigation/prev-section,call,nav:PrevSection,,Previous section,,Navigate previous section
+nav-next-panel,command://navigation/next-panel,call,nav:NextPanel,,Next panel,,Navigate next panel
+nav-prev-panel,command://navigation/prev-panel,call,nav:PrevPanel,,Previous panel,,Navigate previous panel
+nav-next-tab,command://navigation/next-tab,call,nav:NextTab,,Next tab,,Navigate next tab
+nav-prev-tab,command://navigation/prev-tab,call,nav:PrevTab,,Previous tab,,Navigate previous tab
+nav-right,command://navigation/right,call,nav:Right,,Right,,Navigate right
+nav-left,command://navigation/left,call,nav:Left,,Left,,Navigate left
+nav-up,command://navigation/up,call,nav:Up,,Up,,Navigate up
+nav-down,command://navigation/down,call,nav:Down,,Down,,Navigate down
+nav-escape,command://navigation/escape,call,nav:Escape,,Escape,,Navigate escape
+nav-trigger-control,command://navigation/trigger-control,call,nav:Trigger,,Trigger control,,Navigate trigger control
+nav-first-control,command://navigation/first-control,call,nav:FirstControl,,First control,,Navigate first control
+nav-last-control,command://navigation/last-control,call,nav:LastControl,,Last control,,Navigate last control
+nav-nextrow-control,command://navigation/nextrow-control,call,nav:NextRow,,Next row control,,Navigate next row control
+nav-prevrow-control,command://navigation/prevrow-control,call,nav:PrevRow,,Previous row control,,Navigate previous row control
+configure-workspaces,command://workspace/configure,title+description,,Edit workspaces…,Edit workspaces…,Edit workspaces,Edit workspaces
+create-workspace,command://workspace/create,title+description,,Create new workspace,Create new workspace,,Create new workspace
+check-update,command://update/check,title+description,,Check for update,Check for update,,Check for update
+musesampler-check,command://musesampler/check,title+description+call,musesampler:check,Check MuseSampler,Check,,Check MuseSampler
+musesampler-reload,command://musesampler/reload,title+description+call,musesampler:reload,Reload MuseSampler,Reload,,Reload MuseSampler
+diagnostic-save-diagnostic-files,command://diagnostics/save-files,title+description,,Save diagnostic files,Save diagnostic files,,Save diagnostic files
