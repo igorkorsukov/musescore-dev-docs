@@ -50,8 +50,8 @@ command://notation/select/first-item,First element,Go to first element in score,
 command://notation/select/last-item,Last element,Go to last element in score,Ctrl+End,notation
 command://notation/select/next-item,Next element,Select next element in score,Alt+Right,notation
 command://notation/select/prev-item,Previous element,Select previous element in score,Alt+Left,notation
-command://notation/select/next-segment,Next segment element,Select next segment element,Ctrl+Alt+Shift+Right,notation
-command://notation/select/prev-segment,Previous segment element,Select previous segment element,Ctrl+Alt+Shift+Left,notation
+command://notation/select/next-segment,Accessibility: Next segment element,Select next in-staff element,Ctrl+Alt+Shift+Right,notation
+command://notation/select/prev-segment,Accessibility: Previous segment element,Select previous in-staff element,Ctrl+Alt+Shift+Left,notation
 command://notation/select/next-track,Next staff or voice,Go to next staff or voice,,notation
 command://notation/select/prev-track,Previous staff or voice,Go to previous staff or voice,,notation
 command://notation/select/next-frame,Next frame,Go to next frame,,notation
@@ -76,14 +76,14 @@ command://notation/add-to-selection/next-measure,Add next measure to selection,A
 command://notation/add-to-selection/prev-measure,Add previous measure to selection,Add to selection: previous measure,Ctrl+Shift+Left,notation
 command://notation/add-to-selection/above-staff,Add staff above to selection,Add to selection: staff above,Shift+Up,notation
 command://notation/add-to-selection/below-staff,Add staff below to selection,Add to selection: staff below,Shift+Down,notation
-command://notation/add-to-selection/begin-system,Select to beginning of system,Add to selection: beginning of system,Shift+Home,notation
-command://notation/add-to-selection/end-system,Select to end of system,Add to selection: end of system,Shift+End,notation
+command://notation/add-to-selection/begin-system,Select to beginning of line,Select to beginning of line,Shift+Home,notation
+command://notation/add-to-selection/end-system,Select to end of line,Select to end of line,Shift+End,notation
 command://notation/add-to-selection/begin-score,Select to beginning of score,Add to selection: beginning of score,Ctrl+Shift+Home,notation
 command://notation/add-to-selection/end-score,Select to end of score,Add to selection: end of score,Ctrl+Shift+End,notation
-command://notation/open-selection-options,Selection options,Open selection options,,notation
-command://notation/show-location,Show location,Show current location in score,Shift+L,notation
+command://notation/open-selection-options,More…,Select similar elements with more options,,notation
+command://notation/show-location,Accessibility: Get location,Accessibility: get location,Shift+L,notation
 command://notation/toggle-note-input/default,Note input,Toggle note input mode,,notation
-command://notation/toggle-note-input/by-note-name,Note input by note name,Toggle note input mode by note name,N,notation
+command://notation/toggle-note-input/by-note-name,Input by note name,Toggle note input mode: input by note name,N,notation
 command://notation/toggle-note-input/by-duration,Note input by duration,Toggle note input mode by duration,M,notation
 command://notation/toggle-note-input/rhythm,Rhythm only (not pitch),Toggle note input mode: rhythm only (not pitch),,notation
 command://notation/toggle-note-input/repitch,Re-pitch existing notes,Toggle note input mode: re-pitch existing notes,Ctrl+Shift+I,notation
@@ -261,10 +261,10 @@ command://notation/edittext-advance/8,Advance cursor: eighth note (chord symbols
 command://notation/edittext-advance/16,Advance cursor: 16th note (chord symbols/figured bass),Advance cursor: 16th note (chord symbols/figured bass),Ctrl+3,notation
 command://notation/edittext-advance/32,Advance cursor: 32nd note (chord symbols/figured bass),Advance cursor: 32nd note (chord symbols/figured bass),Ctrl+2,notation
 command://notation/edittext-advance/64,Advance cursor: 64th note (chord symbols/figured bass),Advance cursor: 64th note (chord symbols/figured bass),Ctrl+1,notation
-command://notation/move-horizontal/right,Move right,Go to next notation element,Right,notation
-command://notation/move-horizontal/left,Move left,Go to previous notation element,Left,notation
-command://notation/move-horizontal/right-quick,Move right quickly,Go to next notation element quickly,Ctrl+Right,notation
-command://notation/move-horizontal/left-quick,Move left quickly,Go to previous notation element quickly,Ctrl+Left,notation
+command://notation/move-horizontal/right,Next chord / Shift text right,Select next chord / move text right,Right,notation
+command://notation/move-horizontal/left,Previous chord / Shift text left,Select previous chord / move text left,Left,notation
+command://notation/move-horizontal/right-quick,Next measure / Shift text right quickly,Go to next measure / move text right quickly,Ctrl+Right,notation
+command://notation/move-horizontal/left-quick,Previous measure / Shift text left quickly,Go to previous measure / move text left quickly,Ctrl+Left,notation
 command://notation/cross-staff-move/up,Move to staff above,Move selected note/rest to staff above,Ctrl+Shift+Up,notation
 command://notation/cross-staff-move/down,Move to staff below,Move selected note/rest to staff below,Ctrl+Shift+Down,notation
 command://notation/swap-chord-rest/left,Move chord/rest left,Move chord/rest left,Shift+Left,notation
@@ -291,10 +291,10 @@ command://notation/voice-assignment/all-in-instrument,All voices on instrument,U
 command://notation/voice-assignment/all-in-staff,All voices on staff,Use all voices on staff,Ctrl+Alt+6,notation
 command://notation/flip,Flip direction,Flip direction,X,notation
 command://notation/flip-horizontally,Flip horizontally,Flip horizontally,Alt+X,notation
-command://notation/enter-rest,Enter rest,"Enter a rest of the current duration and advance; in duration and rhythm input, toggle rest mode","0, Num+0",notation
-command://notation/text-navigate/next-word,Edit next word,Go to edit next notation word,Space,notation
-command://notation/text-navigate/next-element,Edit next text element,Go to edit next notation text element,Right,notation
-command://notation/text-navigate/prev-element,Edit previous text element,Go to edit previous notation text element,"Left, Shift+Space, Backspace",notation
+command://notation/enter-rest,Rest,Enter rest,"0, Num+0",notation
+command://notation/text-navigate/next-word,Next word,Go to next word,Space,notation
+command://notation/text-navigate/next-element,Next text element,Go to next text element,Right,notation
+command://notation/text-navigate/prev-element,Previous text element,Go to previous text element,"Left, Shift+Space, Backspace",notation
 command://notation/text-navigate/next-beat,Advance cursor: next beat (chord symbols),Advance cursor: next beat (chord symbols),;,notation
 command://notation/text-navigate/prev-beat,Advance cursor: previous beat (chord symbols),Advance cursor: previous beat (chord symbols),:,notation
 command://notation/lyrics-navigate/next-verse,Next lyric verse,Move text/go to next lyric verse,Down,notation
@@ -323,14 +323,14 @@ command://notation/split-measure,Split measure before selected note/rest,Split m
 command://notation/join-measures,Join selected measures,Join selected measures,,notation
 command://notation/open-edit-style,Style…,Format style,,notation
 command://notation/open-page-settings,Page settings…,Page settings,,notation
-command://notation/open-staff-properties,Instrument / Staff properties…,Instrument / Staff properties,,notation
+command://notation/open-staff-properties,Staff/Part properties…,Staff/Part properties,,notation
 command://notation/open-edit-strings,Edit strings…,Edit strings,,notation
 command://notation/open-breaks,Measures per system…,Measures per system,,notation
 command://notation/open-staff-text-properties,Staff text properties…,Staff text properties,,notation
 command://notation/open-system-text-properties,System text properties…,System text properties,,notation
 command://notation/open-measure-properties,Measure properties…,Measure properties,,notation
 command://notation/open-transpose,Transpose…,Transpose,,notation
-command://notation/open-parts,Parts…,Parts,,notation
+command://notation/open-parts,Parts,Manage parts,,notation
 command://notation/open-editgridsize,Grid size…,Grid size,,notation
 command://notation/open-realizechordsymbols,Realize chord symbols,Realize chord symbols,,notation
 command://notation/load-style,Load style…,Load style,,notation
@@ -400,9 +400,9 @@ command://notation/add-clef/bass,Add bass clef,Add clef: bass,,notation
 command://notation/set-visible/on,Set visible,Make selected element(s) visible,,notation
 command://notation/set-visible/off,Set invisible,Make selected element(s) invisible,,notation
 command://notation/toggle-autoplace/selection,Toggle automatic placement for selected elements,Toggle automatic placement for selected elements,,notation
-command://notation/toggle-autoplace/all,Toggle automatic placement for all,Toggle automatic placement for all,,notation
+command://notation/toggle-autoplace/all,Toggle automatic placement for entire score,Toggle automatic placement for entire score,,notation
 command://notation/add-full-measure-rest,Full measure rest,Insert full measure rest,"Ctrl+Shift+Del, Ctrl+Shift+Backspace",notation
-command://notation/enter-rest-tab,Enter rest (TAB),"Enter a rest of the current duration and advance (TAB); in duration and rhythm input, toggle rest mode",;,notation
+command://notation/enter-rest-tab,Rest (TAB),Enter rest (TAB),;,notation
 command://notation/add-guitar-bend/bend,Standard bend,Add standard bend,Alt+B,notation
 command://notation/add-guitar-bend/pre-bend,Pre-bend,Add pre-bend,,notation
 command://notation/add-guitar-bend/grace-note-bend,Grace note bend,Add grace note bend,Ctrl+Alt+B,notation
@@ -433,7 +433,7 @@ command://notation/view/prev-page,Page: Previous,Jump to previous page,Ctrl+PgUp
 command://notation/view/top-of-first-page,Page: Top of first,Jump to top of first page,Home,notation
 command://notation/view/bottom-of-last-page,Page: Bottom of last,Jump to bottom of last page,End,notation
 command://notation/view/context-menu-of-selection,Context menu of selection,Open context menu of selection,"Shift+F10, Ctrl+Shift+F10",notation
-command://notation/view/show-search,Show search,Show search,Ctrl+F,notation
+command://notation/view/show-search,Find / Go to,Find / Go to,Ctrl+F,notation
 command://notation/piano-keyboard/set-number-of-keys,Piano keyboard: Set number of keys,Set number of keys for piano keyboard,,notation
 command://notation/diagnostic/view-redraw,View redraw,Diagnostic: Redraw the view,,notation
 command://notation/diagnostic/show-element-bounding-rects,Show element bounding rects,Diagnostic: Show element bounding rects,,notation
@@ -449,34 +449,34 @@ command://notation/diagnostic/mark-corrupted-measures,Mark corrupted measures,Di
 command://notation/diagnostic/show-gap-rests,Show gap rests,Diagnostic: Show gap rests,,notation
 command://notation/diagnostic/show-origin-and-combined,Show origin and combined,Diagnostic: Show origin and combined,,notation
 command://notation/diagnostic/check-for-score-corruptions,Check for score corruptions,Diagnostic: Check for score corruptions,,notation
-command://playback/toggle-play,Play toggle,Toggle playback of current score,Space,playback
+command://playback/toggle-play,Play,Play,Space,playback
 command://playback/play,Play,Play the current score,,playback
 command://playback/play/selection,Play from selection,Play from selection,,playback
 command://playback/pause,Pause,Pause playback,,playback
 command://playback/pause/select,Pause and select,Pause and select playback position,,playback
 command://playback/stop,Stop,Stop playback,,playback
 command://playback/rewind,Rewind,Rewind,,playback
-command://playback/toggle-loop,Loop toggle,Toggle loop playback,,playback
-command://playback/set-loop/in,Loop in,Set loop marker left,,playback
-command://playback/set-loop/out,Loop out,Set loop marker right,,playback
-command://playback/toggle-metronome,Metronome toggle,Toggle metronome playback,,playback
+command://playback/toggle-loop,Loop playback,Toggle ‘Loop playback’,,playback
+command://playback/set-loop/in,Set loop marker left,Set loop marker left,,playback
+command://playback/set-loop/out,Set loop marker right,Set loop marker right,,playback
+command://playback/toggle-metronome,Metronome,Toggle metronome playback,,playback
 command://playback/open-playback-setup,Playback setup,Show playback setup,,playback
-command://playback/toggle-midi,MIDI toggle,Toggle MIDI input,,playback
+command://playback/toggle-midi,Enable MIDI input,Toggle MIDI input,,playback
 command://playback/midi-input-pitch/written,Written pitch,Input written pitch,,playback
 command://playback/midi-input-pitch/sounding,Sounding pitch,Input sounding pitch,,playback
 command://playback/toggle-repeats,Play repeats,Toggle play repeats,,playback
 command://playback/toggle-chordsymbols,Play chord symbols,Toggle play chord symbols,,playback
 command://playback/toggle-hear-playback-when-editing,Hear playback when editing,Toggle hear playback when editing,,playback
 command://playback/toggle-pan,Pan score automatically,Toggle pan score automatically during playback,,playback
-command://playback/toggle-countin,Count-in when playing,Toggle count-in when playing,,playback
-command://playback/clear-onlinesounds-cache,Clear online sounds cache,Clear online sounds cache,,playback
+command://playback/toggle-countin,Enable count-in when playing,Enable count-in when playing,,playback
+command://playback/clear-onlinesounds-cache,Clear online sounds cache for this score,,,playback
 command://playback/process-onlinesounds,Process online sounds,Process online sounds,,playback
 command://playback/reload-playback-cache,Reload playback cache,Reload playback cache,,playback
 command://playback/toggle-mixer-section,Toggle mixer section,Toggle mixer section,,playback
 command://playback/toggle-aux-send,Toggle aux send,Toggle aux send,,playback
 command://playback/toggle-aux-channel,Toggle aux channel,Toggle aux channel,,playback
 command://palette/toggle-master-palette,Master palette…,Open master palette,Shift+F9,palette
-command://palette/toggle-special-characters,Special characters…,Open special characters,Shift+F2,palette
+command://palette/toggle-special-characters,Insert special characters…,Insert special characters,Shift+F2,palette
 command://palette/open-time-signature-properties,Time signature properties…,Open time signature properties,,palette
 command://palette/open-customize-kit,Customize kit…,Open customize kit,,palette
 command://palette/search,Palette search,Search palettes,Ctrl+F9,palette
@@ -504,10 +504,10 @@ command://navigation/last-control,Last control,Navigate last control,End,navigat
 command://navigation/nextrow-control,Next row control,Navigate next row control,PgDown,navigation
 command://navigation/prevrow-control,Previous row control,Navigate previous row control,PgUp,navigation
 command://navigation/trigger-control,Trigger control,Navigate trigger control,"Return, Enter, Space",navigation
-command://dock/restore-default-layout,Restore default layout,Dock: Restore default layout,,dock
+command://dock/restore-default-layout,Restore the default layout,Restore the default layout,,dock
 command://workspace/configure,Edit workspaces…,Edit workspaces,,workspace
 command://workspace/create,Create new workspace,Create new workspace,,workspace
 command://update/check,Check for update,Check for update,,update
-command://musesampler/check,Check,Check MuseSampler,,musesampler
-command://musesampler/reload,Reload,Reload MuseSampler,,musesampler
+command://musesampler/check,Check MuseSampler,,,musesampler
+command://musesampler/reload,Reload MuseSampler,,,musesampler
 command://diagnostics/save-files,Save diagnostic files,Save diagnostic files,,diagnostics

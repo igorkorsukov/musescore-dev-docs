@@ -113,8 +113,8 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/select/last-item` | Last element | Go to last element in score | Ctrl+End |
 | `command://notation/select/next-item` | Next element | Select next element in score | Alt+Right |
 | `command://notation/select/prev-item` | Previous element | Select previous element in score | Alt+Left |
-| `command://notation/select/next-segment` | Next segment element | Select next segment element | Ctrl+Alt+Shift+Right |
-| `command://notation/select/prev-segment` | Previous segment element | Select previous segment element | Ctrl+Alt+Shift+Left |
+| `command://notation/select/next-segment` | Accessibility: Next segment element | Select next in-staff element | Ctrl+Alt+Shift+Right |
+| `command://notation/select/prev-segment` | Accessibility: Previous segment element | Select previous in-staff element | Ctrl+Alt+Shift+Left |
 | `command://notation/select/next-track` | Next staff or voice | Go to next staff or voice |  |
 | `command://notation/select/prev-track` | Previous staff or voice | Go to previous staff or voice |  |
 | `command://notation/select/next-frame` | Next frame | Go to next frame |  |
@@ -139,14 +139,14 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/add-to-selection/prev-measure` | Add previous measure to selection | Add to selection: previous measure | Ctrl+Shift+Left |
 | `command://notation/add-to-selection/above-staff` | Add staff above to selection | Add to selection: staff above | Shift+Up |
 | `command://notation/add-to-selection/below-staff` | Add staff below to selection | Add to selection: staff below | Shift+Down |
-| `command://notation/add-to-selection/begin-system` | Select to beginning of system | Add to selection: beginning of system | Shift+Home |
-| `command://notation/add-to-selection/end-system` | Select to end of system | Add to selection: end of system | Shift+End |
+| `command://notation/add-to-selection/begin-system` | Select to beginning of line | Select to beginning of line | Shift+Home |
+| `command://notation/add-to-selection/end-system` | Select to end of line | Select to end of line | Shift+End |
 | `command://notation/add-to-selection/begin-score` | Select to beginning of score | Add to selection: beginning of score | Ctrl+Shift+Home |
 | `command://notation/add-to-selection/end-score` | Select to end of score | Add to selection: end of score | Ctrl+Shift+End |
-| `command://notation/open-selection-options` | Selection options | Open selection options |  |
-| `command://notation/show-location` | Show location | Show current location in score | Shift+L |
+| `command://notation/open-selection-options` | More… | Select similar elements with more options |  |
+| `command://notation/show-location` | Accessibility: Get location | Accessibility: get location | Shift+L |
 | `command://notation/toggle-note-input/default` | Note input | Toggle note input mode |  |
-| `command://notation/toggle-note-input/by-note-name` | Note input by note name | Toggle note input mode by note name | N |
+| `command://notation/toggle-note-input/by-note-name` | Input by note name | Toggle note input mode: input by note name | N |
 | `command://notation/toggle-note-input/by-duration` | Note input by duration | Toggle note input mode by duration | M |
 | `command://notation/toggle-note-input/rhythm` | Rhythm only (not pitch) | Toggle note input mode: rhythm only (not pitch) |  |
 | `command://notation/toggle-note-input/repitch` | Re-pitch existing notes | Toggle note input mode: re-pitch existing notes | Ctrl+Shift+I |
@@ -324,10 +324,10 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/edittext-advance/16` | Advance cursor: 16th note (chord symbols/figured bass) | Advance cursor: 16th note (chord symbols/figured bass) | Ctrl+3 |
 | `command://notation/edittext-advance/32` | Advance cursor: 32nd note (chord symbols/figured bass) | Advance cursor: 32nd note (chord symbols/figured bass) | Ctrl+2 |
 | `command://notation/edittext-advance/64` | Advance cursor: 64th note (chord symbols/figured bass) | Advance cursor: 64th note (chord symbols/figured bass) | Ctrl+1 |
-| `command://notation/move-horizontal/right` | Move right | Go to next notation element | Right |
-| `command://notation/move-horizontal/left` | Move left | Go to previous notation element | Left |
-| `command://notation/move-horizontal/right-quick` | Move right quickly | Go to next notation element quickly | Ctrl+Right |
-| `command://notation/move-horizontal/left-quick` | Move left quickly | Go to previous notation element quickly | Ctrl+Left |
+| `command://notation/move-horizontal/right` | Next chord / Shift text right | Select next chord / move text right | Right |
+| `command://notation/move-horizontal/left` | Previous chord / Shift text left | Select previous chord / move text left | Left |
+| `command://notation/move-horizontal/right-quick` | Next measure / Shift text right quickly | Go to next measure / move text right quickly | Ctrl+Right |
+| `command://notation/move-horizontal/left-quick` | Previous measure / Shift text left quickly | Go to previous measure / move text left quickly | Ctrl+Left |
 | `command://notation/cross-staff-move/up` | Move to staff above | Move selected note/rest to staff above | Ctrl+Shift+Up |
 | `command://notation/cross-staff-move/down` | Move to staff below | Move selected note/rest to staff below | Ctrl+Shift+Down |
 | `command://notation/swap-chord-rest/left` | Move chord/rest left | Move chord/rest left | Shift+Left |
@@ -354,10 +354,10 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/voice-assignment/all-in-staff` | All voices on staff | Use all voices on staff | Ctrl+Alt+6 |
 | `command://notation/flip` | Flip direction | Flip direction | X |
 | `command://notation/flip-horizontally` | Flip horizontally | Flip horizontally | Alt+X |
-| `command://notation/enter-rest` | Enter rest | Enter a rest of the current duration and advance; in duration and rhythm input, toggle rest mode | 0, Num+0 |
-| `command://notation/text-navigate/next-word` | Edit next word | Go to edit next notation word | Space |
-| `command://notation/text-navigate/next-element` | Edit next text element | Go to edit next notation text element | Right |
-| `command://notation/text-navigate/prev-element` | Edit previous text element | Go to edit previous notation text element | Left, Shift+Space, Backspace |
+| `command://notation/enter-rest` | Rest | Enter rest | 0, Num+0 |
+| `command://notation/text-navigate/next-word` | Next word | Go to next word | Space |
+| `command://notation/text-navigate/next-element` | Next text element | Go to next text element | Right |
+| `command://notation/text-navigate/prev-element` | Previous text element | Go to previous text element | Left, Shift+Space, Backspace |
 | `command://notation/text-navigate/next-beat` | Advance cursor: next beat (chord symbols) | Advance cursor: next beat (chord symbols) | ; |
 | `command://notation/text-navigate/prev-beat` | Advance cursor: previous beat (chord symbols) | Advance cursor: previous beat (chord symbols) | : |
 | `command://notation/lyrics-navigate/next-verse` | Next lyric verse | Move text/go to next lyric verse | Down |
@@ -386,14 +386,14 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/join-measures` | Join selected measures | Join selected measures |  |
 | `command://notation/open-edit-style` | Style… | Format style |  |
 | `command://notation/open-page-settings` | Page settings… | Page settings |  |
-| `command://notation/open-staff-properties` | Instrument / Staff properties… | Instrument / Staff properties |  |
+| `command://notation/open-staff-properties` | Staff/Part properties… | Staff/Part properties |  |
 | `command://notation/open-edit-strings` | Edit strings… | Edit strings |  |
 | `command://notation/open-breaks` | Measures per system… | Measures per system |  |
 | `command://notation/open-staff-text-properties` | Staff text properties… | Staff text properties |  |
 | `command://notation/open-system-text-properties` | System text properties… | System text properties |  |
 | `command://notation/open-measure-properties` | Measure properties… | Measure properties |  |
 | `command://notation/open-transpose` | Transpose… | Transpose |  |
-| `command://notation/open-parts` | Parts… | Parts |  |
+| `command://notation/open-parts` | Parts | Manage parts |  |
 | `command://notation/open-editgridsize` | Grid size… | Grid size |  |
 | `command://notation/open-realizechordsymbols` | Realize chord symbols | Realize chord symbols |  |
 | `command://notation/load-style` | Load style… | Load style |  |
@@ -463,9 +463,9 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/set-visible/on` | Set visible | Make selected element(s) visible |  |
 | `command://notation/set-visible/off` | Set invisible | Make selected element(s) invisible |  |
 | `command://notation/toggle-autoplace/selection` | Toggle automatic placement for selected elements | Toggle automatic placement for selected elements |  |
-| `command://notation/toggle-autoplace/all` | Toggle automatic placement for all | Toggle automatic placement for all |  |
+| `command://notation/toggle-autoplace/all` | Toggle automatic placement for entire score | Toggle automatic placement for entire score |  |
 | `command://notation/add-full-measure-rest` | Full measure rest | Insert full measure rest | Ctrl+Shift+Del, Ctrl+Shift+Backspace |
-| `command://notation/enter-rest-tab` | Enter rest (TAB) | Enter a rest of the current duration and advance (TAB); in duration and rhythm input, toggle rest mode | ; |
+| `command://notation/enter-rest-tab` | Rest (TAB) | Enter rest (TAB) | ; |
 | `command://notation/add-guitar-bend/bend` | Standard bend | Add standard bend | Alt+B |
 | `command://notation/add-guitar-bend/pre-bend` | Pre-bend | Add pre-bend |  |
 | `command://notation/add-guitar-bend/grace-note-bend` | Grace note bend | Add grace note bend | Ctrl+Alt+B |
@@ -496,7 +496,7 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | `command://notation/view/top-of-first-page` | Page: Top of first | Jump to top of first page | Home |
 | `command://notation/view/bottom-of-last-page` | Page: Bottom of last | Jump to bottom of last page | End |
 | `command://notation/view/context-menu-of-selection` | Context menu of selection | Open context menu of selection | Shift+F10, Ctrl+Shift+F10 |
-| `command://notation/view/show-search` | Show search | Show search | Ctrl+F |
+| `command://notation/view/show-search` | Find / Go to | Find / Go to | Ctrl+F |
 | `command://notation/piano-keyboard/set-number-of-keys` | Piano keyboard: Set number of keys | Set number of keys for piano keyboard |  |
 | `command://notation/diagnostic/view-redraw` | View redraw | Diagnostic: Redraw the view |  |
 | `command://notation/diagnostic/show-element-bounding-rects` | Show element bounding rects | Diagnostic: Show element bounding rects |  |
@@ -519,27 +519,27 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 
 | id | title | description | shortcut |
 | --- | --- | --- | --- |
-| `command://playback/toggle-play` | Play toggle | Toggle playback of current score | Space |
+| `command://playback/toggle-play` | Play | Play | Space |
 | `command://playback/play` | Play | Play the current score |  |
 | `command://playback/play/selection` | Play from selection | Play from selection |  |
 | `command://playback/pause` | Pause | Pause playback |  |
 | `command://playback/pause/select` | Pause and select | Pause and select playback position |  |
 | `command://playback/stop` | Stop | Stop playback |  |
 | `command://playback/rewind` | Rewind | Rewind |  |
-| `command://playback/toggle-loop` | Loop toggle | Toggle loop playback |  |
-| `command://playback/set-loop/in` | Loop in | Set loop marker left |  |
-| `command://playback/set-loop/out` | Loop out | Set loop marker right |  |
-| `command://playback/toggle-metronome` | Metronome toggle | Toggle metronome playback |  |
+| `command://playback/toggle-loop` | Loop playback | Toggle ‘Loop playback’ |  |
+| `command://playback/set-loop/in` | Set loop marker left | Set loop marker left |  |
+| `command://playback/set-loop/out` | Set loop marker right | Set loop marker right |  |
+| `command://playback/toggle-metronome` | Metronome | Toggle metronome playback |  |
 | `command://playback/open-playback-setup` | Playback setup | Show playback setup |  |
-| `command://playback/toggle-midi` | MIDI toggle | Toggle MIDI input |  |
+| `command://playback/toggle-midi` | Enable MIDI input | Toggle MIDI input |  |
 | `command://playback/midi-input-pitch/written` | Written pitch | Input written pitch |  |
 | `command://playback/midi-input-pitch/sounding` | Sounding pitch | Input sounding pitch |  |
 | `command://playback/toggle-repeats` | Play repeats | Toggle play repeats |  |
 | `command://playback/toggle-chordsymbols` | Play chord symbols | Toggle play chord symbols |  |
 | `command://playback/toggle-hear-playback-when-editing` | Hear playback when editing | Toggle hear playback when editing |  |
 | `command://playback/toggle-pan` | Pan score automatically | Toggle pan score automatically during playback |  |
-| `command://playback/toggle-countin` | Count-in when playing | Toggle count-in when playing |  |
-| `command://playback/clear-onlinesounds-cache` | Clear online sounds cache | Clear online sounds cache |  |
+| `command://playback/toggle-countin` | Enable count-in when playing | Enable count-in when playing |  |
+| `command://playback/clear-onlinesounds-cache` | Clear online sounds cache for this score |  |  |
 | `command://playback/process-onlinesounds` | Process online sounds | Process online sounds |  |
 | `command://playback/reload-playback-cache` | Reload playback cache | Reload playback cache |  |
 | `command://playback/toggle-mixer-section` | Toggle mixer section | Toggle mixer section |  |
@@ -553,7 +553,7 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 | id | title | description | shortcut |
 | --- | --- | --- | --- |
 | `command://palette/toggle-master-palette` | Master palette… | Open master palette | Shift+F9 |
-| `command://palette/toggle-special-characters` | Special characters… | Open special characters | Shift+F2 |
+| `command://palette/toggle-special-characters` | Insert special characters… | Insert special characters | Shift+F2 |
 | `command://palette/open-time-signature-properties` | Time signature properties… | Open time signature properties |  |
 | `command://palette/open-customize-kit` | Customize kit… | Open customize kit |  |
 | `command://palette/search` | Palette search | Search palettes | Ctrl+F9 |
@@ -602,7 +602,7 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 
 | id | title | description | shortcut |
 | --- | --- | --- | --- |
-| `command://dock/restore-default-layout` | Restore default layout | Dock: Restore default layout |  |
+| `command://dock/restore-default-layout` | Restore the default layout | Restore the default layout |  |
 
 ### Workspace
 
@@ -627,8 +627,8 @@ These `command` values are in `shortcuts.json`, and none of them is a registered
 
 | id | title | description | shortcut |
 | --- | --- | --- | --- |
-| `command://musesampler/check` | Check | Check MuseSampler |  |
-| `command://musesampler/reload` | Reload | Reload MuseSampler |  |
+| `command://musesampler/check` | Check MuseSampler |  |  |
+| `command://musesampler/reload` | Reload MuseSampler |  |  |
 
 ### Diagnostics
 
