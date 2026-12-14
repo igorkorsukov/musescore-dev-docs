@@ -62,7 +62,7 @@ Each struct declares id, title, description, input, output when the command retu
 
 - Add an output to the commands that are real reads (the note-input state command is the pattern).
 - Do not send `tools/list_changed` when the selection changes. Leave the tool in the list.
-- Until section 2.1 chooses how preconditions are declared, make the handler return a specific reason (“no element selected”) instead of `NotAllowed`.
+- A failed MCP call returns a detailed description of why (“project is not open”, “no element selected”) instead of `NotAllowed`. That description is required. See [decisions](decisions.md). Section 2.1 still chooses where the text is kept.
 
 ### 1.6 Titles
 
@@ -80,15 +80,17 @@ Section 1.5 can ship the precise `Ret` either way.
 
 ### 2.2 Events
 
-The thread’s lean: state changes are events, not commands; scheme `event://`; `eventDispatcher` beside `commandDispatcher`; one handler for a command and many for an event; the service tells the controller, and the controller tells UI, shortcuts, API, and MCP. Do not fire them from the place the fact happens.
+The thread’s lean, for events inside the system: state changes are events, not commands; scheme `event://`; `eventDispatcher` beside `commandDispatcher`; one handler for a command and many for an event; the service tells the controller, and the controller tells the other clients. Do not fire them from the place the fact happens.
 
-Still to settle: `event://` or `notification://`; raw events or wrappers for extensions; MCP notifications or SEP-3415 (the SEP was not checked against the spec).
+For MCP, at this stage, that push is not sent. A call that cannot be completed returns a detailed description of why. Some commands may return the new state in the response to an action. See [decisions](decisions.md).
 
-### 2.3 Resources
+Still to settle, for events inside the system: `event://` or `notification://`; raw events or wrappers for extensions.
 
-The thread’s lean: a snapshot (selection, note input, score info) is a resource, an action stays a tool, and a push is an event. A resource may be computed. `get_rms(track, from, to)` is the example that may stay a tool.
+### 2.3 Returning state
 
-Still to settle: a `resourceDispatcher` in the system, or only a mark when a command is exposed through MCP. Which reads are which.
+Decided, for MCP. State is returned by a tool call, which is an ordinary command call. The scheme stays `command://`. No new URI scheme is added for a state request, because many commands can return state in the response to an action. See [decisions](decisions.md).
+
+The 2 December thread had leaned toward a resource for a snapshot, so `request_*_state` would leave `tools/list`. That lean is not the decision. Still open: whether a host also attaches some of these commands as MCP resources, and whether the system has a `resourceDispatcher` or only a mark at the MCP boundary. Grouping the reads is still open. See [State over MCP](../research/state-over-mcp.md).
 
 ### 2.4 The boundary
 
@@ -101,9 +103,9 @@ Still to settle: the name (gateway, port, facade, API, or a command/query/event 
 Build only what section 2 records.
 
 - Add `eventDispatcher` and the chosen scheme. Subscribe with `onEvent`. Publish from the module controller, not from arbitrary `Notification` sites that cross a layer.
-- Add resources the way section 2.3 records. Move read-only `request_*_state` tools onto that shape so they stop filling `tools/list`.
+- For MCP, return state on the command that was called, under `command://`, including when the command’s main work is an action. Declare that output. Do not add a scheme for reads, and do not move `request_*_state` off commands.
 - Keep the public methods and the `Notification` / `Channel` signals on the engine side of the boundary. Replace them only at the boundary.
-- When one client changes state, the other connected clients (desktop UI, MCP, extensions) hear it through events. That is the part of “MSS as an engine” this plan covers. Building the other UIs is out of scope.
+- When one client changes state, the other connected clients hear it through events, except MCP at this stage. MCP is not sent a state-change notification. A failed MCP call returns a detailed description of why, and some commands may return the new state in the response. Building the other UIs is out of scope.
 
 ## Done when
 
@@ -111,4 +113,4 @@ Build only what section 2 records.
 - Every static command is a typed declaration with an explicit availability flag. The default is `Disabled`.
 - A menu item that fixes a parameter is an alias or its own command.
 - A command that returns data declares that output. A command that cannot run returns a reason a client can show.
-- Events, resources, and the boundary name match written decisions, and engine code does not go through those dispatchers to talk to itself.
+- For MCP, a command that returns state uses `command://` and declares that output. A failed MCP call returns a detailed description of why. MCP is not sent a state-change notification. Events inside the system, and the boundary name, match written decisions, and engine code does not go through those dispatchers to talk to itself.

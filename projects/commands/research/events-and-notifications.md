@@ -118,7 +118,7 @@ Names that closed the thread:
 
 Not adopted as a decision. The last point everyone was on is:
 
-- Getters stay commands (`request`, not `get`).
+- Getters stay commands (`request`, not `get`). A later decision, about MCP, confirms the scheme: state is returned by a command call under `command://`, because an action can return state in its response. There is no separate URI scheme for a state request. See [decisions](../refs/decisions.md).
 - State changes are events, not commands.
 - Events are not registered on `commandDispatcher`.
 - The two dispatchers sit side by side: `commandDispatcher` and `eventDispatcher`.
@@ -129,5 +129,5 @@ Not adopted as a decision. The last point everyone was on is:
 
 - `event://` was preferred by the end, but the hook sketch used `notification://`. The scheme is not fixed.
 - Whether extensions see raw events or only wrappers.
-- How this maps onto MCP: tools for getters, and notifications or SEP-3415 events for state changes. SEP-3415 was mentioned from an AI conversation and was not verified here.
+- How state changes map onto MCP was settled for this stage: MCP is not sent a notification or an event that state has changed. A failed call returns a detailed description of why, and some commands may return the new state in the response to an action. See [decisions](../refs/decisions.md). SEP-3415 was mentioned from an AI conversation and was not verified here. The scheme questions above stay open for events inside the system.
 - Whether "one handler for a command, many for an event" is the rule, or only the working distinction.
