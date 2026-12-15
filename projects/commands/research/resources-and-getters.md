@@ -78,7 +78,8 @@ Not adopted as a decision.
 
 ## Still open
 
-- Which reads are resources and which stay tools. Analytics with arguments, such as RMS over a range, is the example that does not look like a plain snapshot.
+- Which reads are resources and which stay tools. The return path for MCP is no longer open: state comes back on a command under `command://`, including as the response to an action. See [decisions](../refs/decisions.md). What remains is whether any of those commands are also exposed as resources. Analytics with arguments, such as RMS over a range, is the example that does not look like a plain snapshot.
 - Whether "resource" is a system concept or only an MCP presentation of a command.
 - How much of today's `Notification` and `Channel` surface moves to events, and how much of today's service API moves to commands, once the boundary is drawn.
 - Selection-driven availability is a different problem from the tool list. A later note says not to push `tools/list_changed` on every selection change. See [Command preconditions](command-preconditions.md).
+- A later thread keeps resources as an optimization and makes a tool the read that works when a third-party host attaches nothing. See [State over MCP](state-over-mcp.md).

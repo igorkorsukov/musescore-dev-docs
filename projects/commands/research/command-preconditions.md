@@ -50,6 +50,7 @@ Not chosen.
 
 - Do not push a tool-list change on every selection change. Keep the tool and return an error the model can read.
 - Either declare the common preconditions, with text, and build that error in one place, or keep the rules in the state controller and the handlers and require the handlers to return a specific reason instead of `NotAllowed`.
+- The detailed description is now required for MCP. A call that cannot be completed says why, such as that the project is not open or that no element is selected. At this stage MCP is not sent a state-change notification. Some commands may return the new state in the response to an action. See [decisions](../refs/decisions.md). What remains here is where that text is kept.
 
 ## Still open
 
