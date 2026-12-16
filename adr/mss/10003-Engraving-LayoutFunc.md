@@ -1,4 +1,4 @@
-# 00003 Engraving: Layout Func
+# 10003 Engraving: Layout Func
 
 Date: 2023-09-08     
 Tags: engraving, layout   
@@ -24,7 +24,7 @@ Layout runs in two situations. One is a single element, for example a symbol in 
 
 Layout lives in its own function, outside the element.
 
-The function takes the engraving element as a constant and the layout data as mutable output. It reads the element. It leaves the element unchanged. Every value it calculates is written into the layout data. What layout data holds, and how it stays separate from the element's own properties, is described in [00002 Engraving: LayoutData](00002-Engraving-LayoutData.md).
+The function takes the engraving element as a constant and the layout data as mutable output. It reads the element. It leaves the element unchanged. Every value it calculates is written into the layout data. What layout data holds, and how it stays separate from the element's own properties, is described in [10002 Engraving: LayoutData](10002-Engraving-LayoutData.md).
 
 ```cpp
 void layoutBreath(const Breath* item, Breath::LayoutData* ldata, const LayoutConfiguration& conf);
@@ -44,7 +44,7 @@ An element that stands on its own has one function, and both callers use it. An 
 * The signature answers what the old method left implicit. The function reads the element and its arguments. It writes the layout data it was given.
 * Drawing use layout data that a layout call has already filled.
 * An element stays free of other elements that it needed only as layout input. The caller gathers that input and passes it in.
-* A preference stays on the element. The value layout resolves from it goes to layout data, as in [00002 Engraving: LayoutData](00002-Engraving-LayoutData.md).
+* A preference stays on the element. The value layout resolves from it goes to layout data, as in [10002 Engraving: LayoutData](10002-Engraving-LayoutData.md).
 * A palette and a score each have their own entry point. A function whose signature takes score context is called from score layout, where that context exists.
 * Layout of an element lives outside the element, and each call site passes the layout data explicitly. 
 * This approach also makes it possible to implement a multi-threaded layout.
