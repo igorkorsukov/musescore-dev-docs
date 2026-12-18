@@ -1,0 +1,94 @@
+module,tool,direction,name,type,cpp_type,required,minimum,maximum,values,description
+notation,notation.add-accidental-brackets,input,mode,string,AccidentalBracketsMode,yes,,,"brackets, braces",Brackets or braces
+notation,notation.add-boxes,input,type,string,BoxType,yes,,,"vertical, horizontal, measure, text, fret",Box type
+notation,notation.add-boxes,input,target,string,AddBoxesTarget,yes,,,"after-selection, before-selection, at-start-of-score, at-end-of-score",Target
+notation,notation.add-boxes,input,count,integer,int,no,,,,Count
+notation,notation.add-boxes,input,need-input-count,boolean,bool,no,,,,Need input count (interactive mode)
+notation,notation.add-clef,input,type,string,ClefType,yes,,,"G (treble clef), G15mb (treble clef 15ma bassa), G8vb (treble clef 8va bassa), G8va (treble clef 8va alta), G15ma (treble clef 15ma alta), G8vbo (double treble clef 8va bassa on 2nd line), G8vbp (treble clef optional 8va bassa), G1 (french violin clef), C1 (soprano clef), C2 (mezzo-soprano clef), C3 (alto clef), C4 (tenor clef), C5 (baritone clef (C clef)), C_19C (C clef, H shape (19th century)), C1_F18C (soprano clef (French, 18th century)), C3_F18C (alto clef (French, 18th century)), C4_F18C (tenor clef (French, 18th century)), C1_F20C (soprano clef (French, 20th century)), C3_F20C (alto clef (French, 20th century)), C4_F20C (tenor clef (French, 20th century)), F (bass clef), F15mb (bass clef 15ma bassa), F8vb (bass clef 8va bassa), F8va (bass clef 8va alta), F15ma (bass clef 15ma alta), F3 (baritone clef (F clef)), F5 (subbass clef), F_F18C (F clef (French, 18th century)), F_19C (F clef (19th century)), PERC (percussion), PERC2 (percussion 2), TAB (tablature), TAB4 (tablature 4 lines), TAB2 (tablature serif), TAB4_SERIF (tablature serif 4 lines), C4_8VB (tenor clef 8va bassa), G8vbc (G clef ottava bassa with C clef)",Clef type
+notation,notation.add-drum-note,input,pitch,integer,int,yes,0,127,,"Drum pitch (e.g. 35, 36, 37, 38, 39, 40, 41)"
+notation,notation.add-drum-note,input,mode,string,NoteAddingMode,yes,,,"to-current-chord (add to current chord), to-next-chord (add to next chord), insert-to-chord",Adding mode
+notation,notation.add-fret,input,num,integer,int,yes,0,14,,Number
+notation,notation.add-grace-note,input,type,string,GraceNoteType,yes,,,"normal, acciaccatura, appoggiatura, grace4, grace16, grace32, grace8-after, grace16-after, grace32-after",Grace note type
+notation,notation.add-guitar-bend,input,type,string,GuitarBendType,yes,,,"bend (standard bend), pre-bend, grace-note-bend, slight-bend, dive, pre-dive, dip, scoop",Guitar bend type
+notation,notation.add-hairpin,input,type,string,HairpinType,yes,,,"crescendo (crescendo hairpin), diminuendo (diminuendo hairpin), crescendo-line, diminuendo-line",Hairpin type
+notation,notation.add-interval,input,interval,integer,int,yes,-10,10,,"Interval from -10 to 10, excluding 0 and -1"
+notation,notation.add-note,input,note,string,NoteName,yes,,,"c (note C), d (note D), e (note E), f (note F), g (note G), a (note A), b (note B)",Note name
+notation,notation.add-note,input,mode,string,NoteAddingMode,no,,,"to-current-chord (add to current chord), to-next-chord (add to next chord), insert-to-chord",Adding mode
+notation,notation.add-ornament,input,type,string,OrnamentType,yes,,,"turn, turn-inverted, turn-slash, turn-up, turn-inverted-up, trill, short-trill, mordent, haydn, tremblement, prall-mordent, shake, shake-muffat, tremblement-couperin",Ornament type
+notation,notation.add-ottava,input,type,string,OttavaType,yes,,,"8va (8va alta), 8vb (8va bassa), 15ma (15ma alta), 15mb (15ma bassa), 22ma (22ma alta), 22mb (22ma bassa)",Ottava type
+notation,notation.add-text,input,type,string,TextStyleType,yes,,,"title, subtitle, composer, lyricist, instrument-excerpt, frame, system, staff, expression, rehearsalmark, instrument-change, fingering, sticking, chord, roman-numeral, nashville-number, lyrics, tempo",Text style type
+notation,notation.add-to-selection,input,target,string,SelectionTarget,yes,,,"first-item (select first item), last-item (select last item), next-item (select next item), prev-item (select previous item), next-segment (select next segment), prev-segment (select previous segment), next-chord (select next chord), prev-chord (select previous chord), next-measure (select next measure), prev-measure (select previous measure), next-track (select next track), prev-track (select previous track), next-frame (select next frame), prev-frame (select previous frame), next-system (select next system), prev-system (select previous system), above-staff (select above staff), below-staff (select below staff), up-note-in-chord (select up note in chord), down-note-in-chord (select down note in chord), top-note-in-chord (select top note in chord), bottom-note-in-chord (select bottom note in chord), top-staff (select top staff), notes-in-chord (select notes in chord), empty-trailing-measure (select empty trailing measure), similar (select similar), similar-in-staff (select similar in staff), similar-in-range (select similar in range), all (select all), section (select section), begin-system (select begin system), end-system (select end system), begin-score (select begin score), end-score (select end score)",Selection target
+notation,notation.add-tuplet,input,ratio,string,std::string,yes,,,,"Tuplet ratio (e.g. 3/2, 4/3, 5/4, 6/5, 7/6, 8/7, 9/8)"
+notation,notation.add-tuplet,input,number-type,string,TupletNumberType,no,,,"number (show number), relation (show relation), none (no text), default (default (from style))",Tuplet number type
+notation,notation.add-tuplet,input,bracket-type,string,TupletBracketType,no,,,"auto (auto bracket), show (show bracket), none (no bracket), default (default (from style))",Tuplet bracket type
+notation,notation.add-tuplet,input,auto-baselen,boolean,bool,no,,,,Auto base length
+notation,notation.add-tuplet,input,selected-duration-as,string,TupletSelectedDuration,no,,,"subdivision, tuplet-length, default (default (from configuration))",Use selected duration as subdivision or tuplet-length
+notation,notation.automation-delete,input,select-direction,string,HorizontalDirection,yes,,,"left, right",Direction of the node to select after deleting
+notation,notation.automation-navigate,input,direction,string,MoveDirection,yes,,,"left, right, up, down",Direction in which to move
+notation,notation.automation-navigate,input,to-top-bottom,boolean,bool,no,,,,"When moving up or down, move to the top or bottom staff"
+notation,notation.automation-nudge,input,direction,string,MoveDirection,yes,,,"left, right, up, down","Direction in which to nudge: up and down change the value, left and right change the position"
+notation,notation.automation-nudge,input,more,boolean,bool,no,,,,Nudge by a larger amount
+notation,notation.change-duration,input,mode,string,ChangeDurationMode,yes,,,"double, halve, double-dotted, halve-dotted",Change duration mode
+notation,notation.change-dynamic,input,delta,integer,int,yes,,,,"Delta (+1 increase, -1 decrease)"
+notation,notation.change-leading-space,input,direction,string,HorizontalDirection,yes,,,"left, right","Right increases the leading space, left decreases it"
+notation,notation.change-leading-space,input,step,string,HorizontalMoveStep,no,,,"element (next element), quick (quickly)",Step size: element (normal) or quick (larger)
+notation,notation.change-pitch,input,direction,string,VerticalDirection,yes,,,"up, down",Direction
+notation,notation.change-pitch,input,step,string,PitchStep,yes,,,"chromatic (chromatic step), octave, diatonic (diatonic step)",Pitch step
+notation,notation.change-pitch,input,alterations,string,DiatonicAlterationMode,no,,,"respell (respell from the key), keep-alterations (keep degree alterations)",How a diatonic step treats accidentals
+notation,notation.change-stretch,input,value,number,double,yes,,,,Stretch delta
+notation,notation.cross-staff-move,input,direction,string,VerticalDirection,yes,,,"up, down",Staff direction
+notation,notation.edittext-advance,input,duration,string,DurationType,yes,,,"longa, breve, whole, half, quarter, eighth, 16th, 32nd, 64th, 128th, 256th, 512th, 1024th",Duration to advance by
+notation,notation.edittext.fontstyle,input,style,string,FontStyle,yes,,,"bold, italic, underline, strike",Font style
+notation,notation.edittext.valign,input,align,string,VerticalAlignment,yes,,,"subscript, superscript",Vertical alignment
+notation,notation.enharmonic-spell,input,mode,string,EnharmonicSpellingMode,yes,,,"both (concert and transposed pitch), current (current pitch mode only)",Enharmonic spelling mode
+notation,notation.lyrics-navigate,input,action,string,LyricsNavigateAction,yes,,,"next-verse (next lyric verse), prev-verse (previous lyric verse), next-syllable",Lyrics navigation action
+notation,notation.move-horizontal,input,direction,string,HorizontalDirection,yes,,,"left, right",Direction
+notation,notation.move-horizontal,input,step,string,HorizontalMoveStep,yes,,,"element (next element), quick (quickly)",How far to move
+notation,notation.move-measure-to-system,input,direction,string,AdjacentDirection,yes,,,"previous, next",System direction
+notation,notation.move-system-to-page,input,direction,string,AdjacentDirection,yes,,,"previous, next",Page direction
+notation,notation.paste,input,type,string,PastingType,no,,,"default, half (half duration), double (double duration), special",Pasting type
+notation,notation.piano-keyboard.set-number-of-keys,input,keys,integer,Int,yes,,,,Number of keys
+notation,notation.request-noteinput-state,output,enabled,boolean,bool,yes,,,,Flag indicating whether the note input mode is enabled
+notation,notation.request-noteinput-state,output,method,string,NoteInputMethod,yes,,,"default (default note input method), by-note-name (input by note name), by-duration (input by duration), repitch, rhythm, realtime-auto, realtime-manual, timewise",The method used to input the note
+notation,notation.respell-pitches,input,mode,string,RespellPitchesMode,yes,,,"sharps, flats",Sharps or flats
+notation,notation.select,input,target,string,SelectionTarget,yes,,,"first-item (select first item), last-item (select last item), next-item (select next item), prev-item (select previous item), next-segment (select next segment), prev-segment (select previous segment), next-chord (select next chord), prev-chord (select previous chord), next-measure (select next measure), prev-measure (select previous measure), next-track (select next track), prev-track (select previous track), next-frame (select next frame), prev-frame (select previous frame), next-system (select next system), prev-system (select previous system), above-staff (select above staff), below-staff (select below staff), up-note-in-chord (select up note in chord), down-note-in-chord (select down note in chord), top-note-in-chord (select top note in chord), bottom-note-in-chord (select bottom note in chord), top-staff (select top staff), notes-in-chord (select notes in chord), empty-trailing-measure (select empty trailing measure), similar (select similar), similar-in-staff (select similar in staff), similar-in-range (select similar in range), all (select all), section (select section), begin-system (select begin system), end-system (select end system), begin-score (select begin score), end-score (select end score)",Selection target
+notation,notation.select,input,play-mode,string,PlayMode,no,,,"none (no play), note (play note), chord (play chord)",Play mode
+notation,notation.select-automation-type,input,type,string,AutomationLane,yes,,,"dynamics, tempo, volume, pan, master-volume, master-pan",Automation type
+notation,notation.set-beam,input,mode,string,BeamMode,yes,,,"auto, none, begin, begin16, begin32, mid",Beam mode
+notation,notation.set-duration,input,duration,string,DurationType,yes,,,"longa, breve, whole, half, quarter, eighth, 16th, 32nd, 64th, 128th, 256th, 512th, 1024th",Duration
+notation,notation.set-visible,input,visible,boolean,bool,yes,,,,Visible
+notation,notation.show,input,type,string,ScoreConfigType,yes,,,"invisible (invisible elements), unprintable (formatting), frames, pageborders (page margins), soundflags (sound flags), irregular (irregular measures)",Score display option
+notation,notation.staff-implode-explode,input,mode,string,StaffImplodeExplodeMode,yes,,,"explode, implode",Implode or explode
+notation,notation.swap-chord-rest,input,direction,string,SwapDirection,yes,,,"left, right",Direction to move the chord or rest
+notation,notation.swap-voices,input,voice-a,integer,int,yes,1,4,,First of the two voices to swap
+notation,notation.swap-voices,input,voice-b,integer,int,yes,1,4,,Second of the two voices to swap
+notation,notation.text-navigate,input,direction,string,TextMoveDirection,yes,,,"next, prev",Navigation direction
+notation,notation.text-navigate,input,mode,string,TextNavigationMode,no,,,"element, word, beat",Navigation mode
+notation,notation.toggle-accidental,input,type,string,AccidentalType,yes,,,"flat2 (double flat), flat, natural, sharp, sharp2 (double sharp)",Accidental type
+notation,notation.toggle-accidental,input,play-mode,string,PlayMode,no,,,"none (no play), note (play note), chord (play chord)",Play mode
+notation,notation.toggle-accidental,input,affect-note-input,boolean,bool,no,,,,Affect note input
+notation,notation.toggle-articulation,input,type,string,ArticulationType,yes,,,"marcato, sforzato (accent), tenuto, staccato",Articulation type
+notation,notation.toggle-autoplace,input,scope,string,AutoplaceScope,yes,,,"selection (selected elements), all",Automatic placement scope
+notation,notation.toggle-bow,input,type,string,BowType,yes,,,"up (up bow), down (down bow)",Bow type
+notation,notation.toggle-dots,input,dots,integer,int,yes,1,4,,Number of dots
+notation,notation.toggle-layout-break,input,type,string,LayoutBreakMode,yes,,,"system (system break), page (page break), section (section break)",Layout break type
+notation,notation.toggle-note-input,input,method,string,NoteInputMethod,yes,,,"default (default note input method), by-note-name (input by note name), by-duration (input by duration), repitch, rhythm, realtime-auto, realtime-manual, timewise",Note input method
+notation,notation.toggle-snap-to,input,direction,string,SnapDirection,yes,,,"prev (snap to the previous item), next (snap to the next item)",Direction of the adjacent item
+notation,notation.transpose-semitone,input,direction,string,TransposeDirection,yes,,,"up (transpose up), down (transpose down)",Transpose direction
+notation,notation.use-voice,input,voice,integer,int,yes,1,4,,Voice
+notation,notation.view.set-view-mode,input,view-mode,string,ViewMode,yes,,,"page (page view), float (floating view), continuous (continuous view (horizontal)), single (continuous view (vertical))",View mode
+notation,notation.view.zoom-to-percent,input,percent,integer,int,yes,,,,Percent
+notation,notation.voice-assignment,input,assignment,string,VoiceAssignment,yes,,,"all-in-instrument (all voices on instrument), all-in-staff (all voices on staff), current-voice-only",Voice assignment
+playback,playback.midi-input-pitch,input,pitch,string,MidiInputPitch,yes,,,"written (input written pitch), sounding (input sounding pitch)",MIDI input pitch
+playback,playback.pause,input,select,boolean,bool,no,,,,Select playback position
+playback,playback.play,input,selection,boolean,bool,no,,,,Play from selection
+playback,playback.rewind,input,position,number,double,no,,,,Playback position in seconds
+playback,playback.set-loop,input,type,string,LoopBoundaryType,yes,,,"loop-in (set loop marker left), loop-out (set loop marker right)",Loop boundary type
+playback,playback.toggle-aux-channel,input,auxchannel-index,integer,int,yes,,,,Aux channel index
+playback,playback.toggle-aux-send,input,auxsend-index,integer,int,yes,,,,Aux send index
+playback,playback.toggle-mixer-section,input,section,string,MixerSectionType,yes,,,"labels, sound, audio-fx, balance, volume, fader, mute-and-solo, title","Mixer section (labels, sound, audio-fx, balance, volume, fader, mute-and-solo, title)"
+project,project.open,input,url,string,std::string,no,,,,URL of the project to open (optional)
+project,project.open,input,display_name,string,std::string,no,,,,Display name of the project (optional)
+project,project.save,input,kind,string,SaveKind,no,,,"save, as (save as), at (save at), copy (save a copy), selection (save selection), cloud (save to cloud)",Save kind
+project,project.save,input,path,string,std::string,no,,,,Path of the project to save
+appshell,app.dock.toggle,input,panel,string,DockPanel,yes,,,"playback (playback controls), note-input (note input toolbar), palettes, instruments (layout panel), properties, selection-filter, undo-history, navigator, braille (braille panel), timeline, mixer, piano-keyboard, percussion (percussion panel), status-bar",Dock panel
