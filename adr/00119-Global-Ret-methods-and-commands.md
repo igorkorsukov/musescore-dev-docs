@@ -4,7 +4,7 @@ Date: 2026-12-29
 Tags: ret, errors, warnings, gui, api, mcp, commands
 Maintainers: Igor Korsukov
 
-## Status: Proposed
+## Status: Accepted
 
 ## Context
 
